@@ -1,0 +1,127 @@
+{
+ "document": {
+  "title": "Week A/B timetable",
+  "kind_guess": "timetable",
+  "summary": "Two-week timetable",
+  "quality": "ok",
+  "language": null
+ },
+ "facts": [],
+ "schedule": {
+  "label": "Autumn A/B",
+  "kind": "classes",
+  "timezone": "Europe/London",
+  "valid_from": "2026-09-28",
+  "valid_to": "2026-12-11",
+  "week1_monday": "2026-09-28",
+  "week1_source": "printed",
+  "cycle": {
+   "length": 2,
+   "labels": [
+    "A",
+    "B"
+   ],
+   "anchor_monday": null,
+   "anchor_slot": null
+  },
+  "except_dates": [],
+  "replaces_ref": null,
+  "weekly_pattern": true,
+  "truncated": false,
+  "has_parallel": false,
+  "entries": [
+   {
+    "weekday": 1,
+    "start": "09:00",
+    "end": "10:00",
+    "title": "Algorithms",
+    "short_title": null,
+    "kind": null,
+    "location": "S2.01",
+    "group": null,
+    "weeks": null,
+    "weeks_text": null,
+    "cycle_slot": "A",
+    "date_ranges": null,
+    "dates": null,
+    "time_printed": true,
+    "evidence": null,
+    "agreement": "both",
+    "alternatives": {
+     "location": "S2.11"
+    },
+    "check": null
+   },
+   {
+    "weekday": 1,
+    "start": "11:00",
+    "end": "12:00",
+    "title": "Databases",
+    "short_title": null,
+    "kind": null,
+    "location": "S2.02",
+    "group": null,
+    "weeks": null,
+    "weeks_text": null,
+    "cycle_slot": "B",
+    "date_ranges": null,
+    "dates": null,
+    "time_printed": true,
+    "evidence": null,
+    "agreement": "both",
+    "alternatives": null,
+    "check": null
+   },
+   {
+    "weekday": 2,
+    "start": "14:00",
+    "end": "15:00",
+    "title": "Networks Lab",
+    "short_title": null,
+    "kind": null,
+    "location": "L1",
+    "group": null,
+    "weeks": null,
+    "weeks_text": "Wks 1-5 & 7-11",
+    "cycle_slot": null,
+    "date_ranges": null,
+    "dates": null,
+    "time_printed": true,
+    "evidence": null,
+    "agreement": "both",
+    "alternatives": null,
+    "check": "weeks"
+   },
+   {
+    "weekday": 3,
+    "start": "10:00",
+    "end": "11:00",
+    "title": "Statistics",
+    "short_title": null,
+    "kind": null,
+    "location": "N0.01",
+    "group": null,
+    "weeks": null,
+    "weeks_text": null,
+    "cycle_slot": "C",
+    "date_ranges": null,
+    "dates": null,
+    "time_printed": true,
+    "evidence": null,
+    "agreement": "both",
+    "alternatives": null,
+    "check": null
+   }
+  ]
+ },
+ "readers": {
+  "first": "gemini",
+  "second": "openai",
+  "agreement": 1.0,
+  "ms": [
+   1,
+   2
+  ],
+  "dropped_by_validation": 0
+ }
+}

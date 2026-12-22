@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock lens and phone</title>
+<link rel="stylesheet" href="/app.css">
+<script type="module" src="/__mock/mock.js"></script>
+</head>
+<body>
+<div class="page"><main class="screen">
+  <h1 class="title">Mock lens and phone</h1>
+  <p class="meta">Development only. Stands in for the glasses and the iPhone app against the mock API.</p>
+  <div class="card mt16">
+    <p class="label">Lens</p>
+    <p class="state tnum" id="lens">—</p>
+    <div class="actions"><button class="primary" type="button" data-do="start">Show a code on the lens</button></div>
+  </div>
+  <ul class="group mt16">
+    <li><div class="row"><button class="text" type="button" data-do="approve">Approve the claimed code</button></div></li>
+    <li><div class="row"><button class="text danger" type="button" data-do="decline">Decline the claimed code</button></div></li>
+    <li><div class="row"><button class="text" type="button" data-do="add-note">Save a note (as the glasses would)</button></div></li>
+    <li><div class="row"><button class="text" type="button" data-do="add-device">Pair another pair of glasses</button></div></li>
+    <li><div class="row"><button class="text" type="button" data-do="fail-next">Make the next API call fail (503)</button></div></li>
+    <li><div class="row"><button class="text danger" type="button" data-do="expire-sessions">Expire every session</button></div></li>
+  </ul>
+  <p class="status mut" id="out" role="status"></p>
+  <pre class="meta" id="state"></pre>
+</main></div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "role": "model",
+    "parts": [
+     {
+      "text": "{\"doc\": {\"ti\": \"Dentist appointment letter\", \"kg\": \"letter\", \"su\": \"Check-up booked at Riverside Dental.\", \"q\": \"ok\", \"lang\": \"en\"}, \"facts\": [{\"x\": \"Dentist check-up at Riverside Dental on 9 Oct 2026 at 10:00\", \"k\": \"plan\", \"p\": null, \"w\": \"2026-10-09\", \"ev\": \"Friday 9 October, 10:00\", \"r\": null}], \"sch\": null}"
+     }
+    ]
+   },
+   "finishReason": "STOP"
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 1800,
+  "candidatesTokenCount": 900
+ },
+ "modelVersion": "gemini-3.8-flash"
+}

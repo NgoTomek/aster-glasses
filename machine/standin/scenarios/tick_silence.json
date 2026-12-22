@@ -1,0 +1,8 @@
+{
+  "about": "The gateway goes quiet. Ticks come every 20 s; 50 s after hello-ok the first socket sends nothing at all for 70 s, not even ticks. The bridge closes it and reconnects once 2 ticks (40 s) pass without a frame, and not while the ticks come; the next socket is normal. The tick is 20 s, not the default 30 s, so the 70 s silence outlasts the watchdog by a wide margin when the test scales time down.",
+  "hello": {"tick_interval_ms": 20000},
+  "connections": [
+    {"timeline": [{"after_ms": 50000, "silence_ms": 70000}]},
+    {}
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_programme_parallel",
+  "files": [
+    "tt_programme_parallel.png"
+  ],
+  "tests": "Lab Group A/B/C in the same slot, 40 entries: has_parallel, hide a group",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 programme timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": "2026-09-28",
+    "week1_source": "printed",
+    "weekly_pattern": true,
+    "has_parallel": true,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Engineering Mathematics",
+        "location": "Harland Building S2.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 1,
+        "start": "11:00",
+        "end": "12:00",
+        "title": "Mechanics",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Electrical Circuits",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "13:00",
+        "title": "Materials",
+        "location": "Harland Building S2.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Engineering Mathematics",
+        "location": "Harland Building S2.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 3,
+        "start": "11:00",
+        "end": "12:00",
+        "title": "Thermodynamics",
+        "location": "Mercer Hall 2.40",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 4,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Mechanics",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 4,
+        "start": "12:00",
+        "end": "13:00",
+        "title": "Design and Manufacture",
+        "location": "Quay Building K0.18",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Electrical Circuits",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 5,
+        "start": "11:00",
+        "end": "12:00",
+        "title": "Thermodynamics",
+        "location": "Mercer Hall 2.40",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 1,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Mechanics Lab",
+        "location": "Harland Building 6.01",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 1,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Mechanics Lab",
+        "location": "Harland Building 6.02",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 1,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Mechanics Lab",
+        "location": "Harland Building 6.03",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Mechanics Tutorial",
+        "location": "Quay Building 1.11",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Mechanics Tutorial",
+        "location": "Quay Building 1.12",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Mechanics Tutorial",
+        "location": "Quay Building 1.13",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 2,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Mathematics Tutorial",
+        "location": "Quay Building 2.11",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 2,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Mathematics Tutorial",
+        "location": "Quay Building 2.12",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 2,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Mathematics Tutorial",
+        "location": "Quay Building 2.13",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Circuits Lab",
+        "location": "Harland Building 5.01",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Circuits Lab",
+        "location": "Harland Building 5.02",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Circuits Lab",
+        "location": "Harland Building 5.03",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 3,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Materials Lab",
+        "location": "Harland Building 4.11",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 3,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Materials Lab",
+        "location": "Harland Building 4.12",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 3,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Materials Lab",
+        "location": "Harland Building 4.13",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "CAD Tutorial",
+        "location": "Quay Building 3.01",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "CAD Tutorial",
+        "location": "Quay Building 3.02",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 3,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "CAD Tutorial",
+        "location": "Quay Building 3.03",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Thermodynamics Lab",
+        "location": "Harland Building 6.11",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Thermodynamics Lab",
+        "location": "Harland Building 6.12",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Thermodynamics Lab",
+        "location": "Harland Building 6.13",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Design Tutorial",
+        "location": "Quay Building 1.21",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Design Tutorial",
+        "location": "Quay Building 1.22",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Design Tutorial",
+        "location": "Quay Building 1.23",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 5,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Workshop Practice",
+        "location": "Engineering Workshop W1",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 5,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Workshop Practice",
+        "location": "Engineering Workshop W2",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 5,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Workshop Practice",
+        "location": "Engineering Workshop W3",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "group": "Lab Group C"
+      },
+      {
+        "weekday": 5,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Mathematics Tutorial",
+        "location": "Quay Building 2.21",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group A"
+      },
+      {
+        "weekday": 5,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Mathematics Tutorial",
+        "location": "Quay Building 2.22",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group B"
+      },
+      {
+        "weekday": 5,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Mathematics Tutorial",
+        "location": "Quay Building 2.23",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "group": "Lab Group C"
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

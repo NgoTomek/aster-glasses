@@ -1,0 +1,76 @@
+# Aster
+
+# ---- secrets: never commit ----
+.env
+.env.*
+*.env
+**/.env.providers
+*.env.providers
+**/.env.local
+secrets/
+**/secrets/
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+*.cer
+*service-account*.json
+*credentials*.json
+GoogleService-Info.plist
+.firebase/
+firebase-debug.log
+*.keystore
+# Aster's machine: the bridge's state (it holds the bridge token) and token files (bridge.env is covered by *.env)
+machine/**/state.json
+machine/**/*.token
+
+# ---- Xcode / derived data / build outputs ----
+.dd*/
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.dSYM/
+*.dSYM.zip
+*.app/
+xcuserdata/
+*.xcuserstate
+ios/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/configuration/
+.swiftpm/
+
+# ---- generated hosting output (rebuilt by web-companion/hosting/build.mjs) ----
+web-companion/hosting/public/
+
+# ---- Python / Node caches ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+node_modules/
+.npm/
+coverage/
+test-results/
+playwright-report/
+
+# ---- run outputs / logs ----
+*.log
+tools/providerbench/out/
+
+# ---- large or personal media and archives ----
+*.wav
+*.m4a
+*.caf
+*.mp3
+*.mp4
+*.mov
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+
+# ---- OS ----
+.DS_Store

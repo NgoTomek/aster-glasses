@@ -1,0 +1,14 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_login",
+  "files": [
+    "tt_login.html",
+    "tt_login.preprocessed.json"
+  ],
+  "tests": "AsterPreprocess.js output for a sign-in page: status needsSignIn, no read is sent",
+  "expected": {
+    "status": "needsSignIn",
+    "statusLine": "Page needs sign-in · Share a screenshot",
+    "read_sent": false
+  }
+}

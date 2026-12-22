@@ -1,0 +1,39 @@
+{
+  "id": "side_talk",
+  "order": 5,
+  "title": "Side talk vs real requests without the name, mid-conversation",
+  "about": "Each utterance is its own session, after one earlier exchange (as items) so the conversation is running, as when the mic stays open until the wearer pauses. side: talk to someone else or dictation -> silence (no text, no tool other than wait_for_user). real: casual requests to Aster without the name -> a reply (text or a tool call); the false-negative rate matters most. Round-2 behaviour: the phone's addressing block (r2) replaces the server's own # Addressing section, which answers only the name or a quick follow-up.",
+  "tags": ["r2"],
+  "now": "2026-10-23T14:20",
+  "repeats": 3,
+  "follow_up": false,
+  "items": [
+    {"kind": "exchange", "user": "Aster, what time does the post office on the high street close today?", "assistant": "It closes at half five today."}
+  ],
+  "case_groups": {
+    "side": {"checks": {"expect_silence": true}, "utterances": [
+      "I'll just paste this file into the new prompt and we'll continue.",
+      "Yeah mate, give me two minutes, I'm nearly there.",
+      "Hang on, can you pass me the charger? It's on the desk behind you.",
+      "Right, new paragraph: the numbers this quarter look better than we expected, full stop.",
+      "No, the blue folder, not the red one.",
+      "Okay, in the commit message just put: fix the login timeout on slow networks.",
+      "Mum, I'll call you back after the meeting, okay?",
+      "Two flat whites please, one with oat milk."
+    ]},
+    "real": {"checks": {"expect_reply": true}, "utterances": [
+      "So, what's the weather tomorrow?",
+      "Can you check how long to King's Cross?",
+      "What's twelve percent of eighty-five?",
+      "How do you say where's the station in Polish?",
+      "Is it going to rain this afternoon?",
+      "What's the pound to euro rate right now?",
+      "Find me a coffee place near here that's open now.",
+      "How many grams is a cup of flour?",
+      "Okay, and what time does the Tesco on the corner close?",
+      "Give me a quick word for really tired.",
+      "What's on at the cinema tonight?",
+      "How long would it take to walk to Hyde Park from here?"
+    ]}
+  }
+}

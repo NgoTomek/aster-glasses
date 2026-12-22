@@ -1,0 +1,2 @@
+# Google-maintained server SDK; local development remains standard-library only.
+google-cloud-firestore==2.32.0

@@ -1,0 +1,81 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_split_b",
+  "files": [
+    "tt_split_b.png"
+  ],
+  "tests": "Thu-Fri half of v1 (union with a)",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": "2026-09-28",
+    "week1_source": "printed",
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 4,
+        "start": "12:00",
+        "end": "13:00",
+        "title": "Discrete Mathematics Seminar",
+        "location": "Mercer Hall 2.40",
+        "weeks": "2-11",
+        "kind": "Seminar"
+      },
+      {
+        "weekday": 4,
+        "start": "15:00",
+        "end": "17:00",
+        "title": "Software Engineering Group Project",
+        "location": "Harland Building 4.04",
+        "weeks": "1-5, 7-11",
+        "kind": "Workshop"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Machine Learning Lab",
+        "location": "Harland Building 6.01",
+        "weeks": "3-5, 7-11",
+        "kind": "Lab"
+      },
+      {
+        "weekday": 5,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Ethics in Computing",
+        "location": "Quay Building S0.13",
+        "weeks": "1-5",
+        "kind": "Lecture"
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ],
+    [
+      "Computer Science"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": [
+    "20481234"
+  ]
+}

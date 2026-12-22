@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="mrbd-web-app-capable" content="yes">
+  <title>Aster · Your glasses assistant</title>
+  <link rel="stylesheet" href="/glasses.css?v=069e5304727fb3b2">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/aster-icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#c8e9dd">
+</head>
+<body>
+  <main class="wearer-shell">
+    <section class="glass" aria-label="Aster browser display">
+      <header class="glass-top">
+        <span class="wordmark">aster</span>
+        <span id="connection" class="connection" role="status">Connecting</span>
+        <button id="quiet" class="quiet-toggle" type="button" aria-pressed="false" hidden>Quiet</button>
+      </header>
+      <div id="pairing" class="pairing-view">
+        <p class="card-label">Web setup</p>
+        <h1 id="pair-heading">One small step.</h1>
+        <p id="pair-code" class="pair-code" aria-label="Pairing code" hidden></p>
+        <p id="pair-copy" class="pair-copy">Getting a pairing code…</p>
+        <div id="approval" class="approval-controls" hidden>
+          <button id="approve" class="retry-button" type="button">Approve</button>
+          <button id="reject" class="reject-button" type="button">Reject</button>
+        </div>
+        <button id="refresh-code" class="refresh-code" type="button">New code</button>
+        <button id="retry" class="retry-button" type="button" hidden>Try again</button>
+      </div>
+      <div id="paired" class="paired-view" hidden>
+        <div id="assistant" class="assistant-view" hidden>
+          <div id="assistant-body" class="assistant-body"></div>
+          <form id="assistant-form" class="assistant-composer" hidden>
+            <p id="assistant-compose-label" class="card-label">Ask Aster</p>
+            <label for="assistant-question" class="assistant-question-label">Your question</label>
+            <textarea id="assistant-question" name="question" rows="3" maxlength="2000" placeholder="Select to write or dictate" autocomplete="off" spellcheck="true" required></textarea>
+            <p class="assistant-input-hint">Pinch the input to open the native composer.</p>
+            <p id="assistant-context-notice" class="assistant-context-notice"></p>
+            <div id="assistant-options" class="assistant-options" hidden>
+              <label id="assistant-web-toggle" class="assistant-option" hidden><input id="assistant-web-search" type="checkbox"><span>Search the web</span></label>
+              <label id="assistant-saved-toggle" class="assistant-option" hidden><input id="assistant-use-saved" type="checkbox"><span>Use my saved notes</span></label>
+            </div>
+            <p id="assistant-compose-notice" class="assistant-notice" role="status"></p>
+            <div class="assistant-controls"><button id="assistant-send" class="primary-command" type="submit">Ask Aster</button><button id="assistant-compose-home" type="button" data-assistant-action="home">Home</button></div>
+          </form>
+        </div>
+        <div id="notice" class="connection-notice" role="status" hidden></div>
+        <div id="card" class="card"></div>
+        <div id="quiet-view" class="quiet-view" hidden>
+          <p class="card-label">Quiet</p>
+          <p class="quiet-copy">Your place is kept.</p>
+        </div>
+        <footer class="glass-bottom">
+          <p id="position" class="position"></p>
+          <div class="display-controls" role="group" aria-label="Display controls">
+            <button id="previous" type="button" data-command="up" aria-label="Previous">‹</button>
+            <button id="select" class="primary-command" type="button" data-command="select">Select</button>
+            <button id="next" type="button" data-command="down" aria-label="Next">›</button>
+            <button id="details" class="detail-command" type="button" data-command="details" hidden>Details</button>
+            <button id="undo" class="undo-command" type="button" data-command="undo" hidden>Undo</button>
+            <button id="companion-home" class="detail-command" type="button" hidden>Home</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+    <p class="browser-note">Browser display · hardware input is not connected</p>
+  </main>
+  <script type="module" src="/glasses.bundle.js?v=b8d68c038e23629f"></script>
+</body>
+</html>

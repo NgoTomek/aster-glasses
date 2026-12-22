@@ -1,0 +1,6119 @@
+{
+  "version": 2,
+  "set_library": {
+    "v1": {
+      "set": {
+        "id": "b20d57bc-b892-559c-a20b-08a1ef3b9124",
+        "label": "Autumn 2026",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": "2026-09-28",
+        "anchored": true,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "fc5a985d-1f8e-58e6-8f48-0d2725fc0823"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "789efe40-6a5f-5d16-8334-935ff7f77fdb",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Algorithms and Data Structures",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "108415a6-9bd4-521c-b204-3334ff8bbc1e",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Algorithms Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "2-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "873eeaee-186f-5e22-a445-a371c45e229d",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Computer Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a97bc06b-f89b-5ceb-b649-aa9a847f4a09",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Computer Systems Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "9b3fbceb-c7fc-5f59-bb5d-230f838be312",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Discrete Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S-2.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "19e3f004-42a8-5290-95bd-44a014bd562d",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Machine Learning",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "c7b7c98a-1d3f-5a15-9423-090f0f527e9f",
+          "weekday": 4,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Discrete Mathematics Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              11
+            ]
+          ],
+          "weeksText": "2-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "6c6ed892-d6f3-5c37-98a1-365bb4ff73e3",
+          "weekday": 4,
+          "start": "15:00",
+          "end": "17:00",
+          "title": "Software Engineering Group Project",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b4cac2f5-5206-5eb0-8a0f-ab215b9a1531",
+          "weekday": 5,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Machine Learning Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              3,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "3-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "7fe7691e-ade3-5eb5-8665-9f4dc958e260",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Ethics in Computing",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S0.13",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ]
+          ],
+          "weeksText": "1-5",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "v2": {
+      "set": {
+        "id": "3a4704e8-3d33-5acc-b04b-a58899129aec",
+        "label": "Autumn 2026",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": "2026-09-28",
+        "anchored": true,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "4c2870fe-ee73-5fd1-a6b6-7f6732b916eb"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-10-14T12:00:00Z",
+        "updatedAt": "2026-10-14T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "ac9ceee8-dddc-5415-93cb-e2945e764789",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Algorithms and Data Structures",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "658f7bf1-7af5-5e87-8c30-12c02c92fcc0",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Algorithms Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "2-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "34d75c20-ad5d-59f9-a68b-3a8bb35b2b0d",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Computer Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "e6b3c046-59f9-54c9-b343-14f915a779a9",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Computer Systems Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "19f3cce9-53d7-5742-b941-649cf6056e01",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Discrete Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S-2.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "5a5255aa-63d0-5d49-8ed1-70c9a7fb9157",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Machine Learning",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "d0fa3fef-9619-596a-8de2-5d42f9cf9294",
+          "weekday": 4,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Discrete Mathematics Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              11
+            ]
+          ],
+          "weeksText": "2-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "81f4e27f-b356-553d-8b6c-3b780ef47d83",
+          "weekday": 4,
+          "start": "15:00",
+          "end": "17:00",
+          "title": "Software Engineering Group Project",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "77f89059-6c34-5fcf-9020-941ee8491226",
+          "weekday": 5,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Machine Learning Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Quay Building 3.02",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              3,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "3-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "f15b5120-c2b2-50cf-8f04-e07c51f45a30",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Ethics in Computing",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall G.05",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ]
+          ],
+          "weeksText": "1-5",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "tt_week_ab_anchored": {
+      "set": {
+        "id": "72d63f32-17b3-5ef5-a272-46ca4e830390",
+        "label": "Autumn term 2026 timetable",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": null,
+        "anchored": false,
+        "cycle": {
+          "length": 2,
+          "labels": [
+            "A",
+            "B"
+          ],
+          "anchorMonday": "2026-09-28",
+          "anchorSlot": 0
+        },
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "90400469-7d85-5ee8-96db-5571e3e8eaaf"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "c332b48c-ce55-525b-a16e-518afe405502",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Contract Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "5ead922d-726c-59e7-9965-5fccd9e187cf",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "14:00",
+          "title": "Contract Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.05",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "cf6826ca-9e66-5550-bce1-967d35c3ad76",
+          "weekday": 3,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Criminal Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "becb8a14-eb70-51a2-8fa5-1f999ee130f4",
+          "weekday": 4,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Legal Skills",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "dea5cf53-e2e8-5254-aee6-0ebbb90d11dc",
+          "weekday": 5,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Criminal Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.07",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "56f2226d-8ba4-5399-abca-0c6d456cbcab",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Public Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "2427dc0c-1685-5173-aebb-76cd892cb1eb",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Public Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.05",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "e4c637c3-e425-5cc9-8746-708c751f0673",
+          "weekday": 3,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Tort Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.02",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "3d0fee0d-db78-5a92-a0cd-ca43b080b876",
+          "weekday": 4,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Moot Court Practice",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Law Building G.10",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "4b7ddb86-3a72-5ab9-8f20-9f0bfe1eeb78",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Tort Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.07",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "tt_week_ab": {
+      "set": {
+        "id": "b5dd01cf-79aa-57de-9552-6113c9e2c2da",
+        "label": "Autumn term 2026 timetable",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": null,
+        "anchored": false,
+        "cycle": {
+          "length": 2,
+          "labels": [
+            "A",
+            "B"
+          ],
+          "anchorMonday": null,
+          "anchorSlot": null
+        },
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "1432d3d7-8bb4-58f6-8803-2f182373b5a1"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "420ccccc-55ad-50b8-9a2f-aff12682e9f7",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Contract Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "97763a3d-47ae-5cae-ba47-32751b889e1f",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "14:00",
+          "title": "Contract Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.05",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "346a4dd2-0bca-5524-95ec-5be2f66f8e48",
+          "weekday": 3,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Criminal Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "8ef59001-20df-5d64-995b-5865d6daaabf",
+          "weekday": 4,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Legal Skills",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "4b97bbdf-a539-5cd0-adef-54b354ea65de",
+          "weekday": 5,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Criminal Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.07",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 0,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "bd3dd92e-ec91-5825-811e-afdf6efb4e6e",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Public Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "921b70e5-6830-5762-b86d-28e6e80f6576",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Public Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.05",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "5e960164-c65b-5210-94ba-9133eba7122c",
+          "weekday": 3,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Tort Law",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Law Building 1.02",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "cf2f251b-4023-5874-8315-3c7e7387c0aa",
+          "weekday": 4,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Moot Court Practice",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Law Building G.10",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "797ec32a-ee04-5dad-818e-eeb14ed0594b",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Tort Law Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Law Building 2.07",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": 1,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "tt_weeks_dates": {
+      "set": {
+        "id": "b30ad390-ce69-5601-a9e1-8cce2eb60d86",
+        "label": "Autumn term 2026 timetable",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": null,
+        "anchored": false,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "bd42b5f1-e291-57f0-98d3-555171c5efcc"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "836c0d78-db91-509f-8916-0814a1539435",
+          "weekday": 1,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Marketing Principles",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "28/9-26/10, 9/11-7/12",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-09-28",
+              "to": "2026-10-26"
+            },
+            {
+              "from": "2026-11-09",
+              "to": "2026-12-07"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "4c7372a9-ca72-5ba8-9435-806d7e3f101f",
+          "weekday": 2,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Accounting Fundamentals",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "29/9-27/10, 10/11-8/12",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-09-29",
+              "to": "2026-10-27"
+            },
+            {
+              "from": "2026-11-10",
+              "to": "2026-12-08"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "5eb36c25-9389-5511-80bf-fcab43b42e3e",
+          "weekday": 2,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Accounting Workshop",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "6/10-27/10, 10/11-8/12",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-10-06",
+              "to": "2026-10-27"
+            },
+            {
+              "from": "2026-11-10",
+              "to": "2026-12-08"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b346cb33-a4bd-5747-8c52-938640349168",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Business Economics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "30/9-28/10, 11/11-9/12",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-09-30",
+              "to": "2026-10-28"
+            },
+            {
+              "from": "2026-11-11",
+              "to": "2026-12-09"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "6a427e02-2d2d-583f-bf17-7b7581a9476c",
+          "weekday": 4,
+          "start": "13:00",
+          "end": "14:00",
+          "title": "Business Economics Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Quay Building S0.13",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "8/10-29/10, 12/11-10/12",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-10-08",
+              "to": "2026-10-29"
+            },
+            {
+              "from": "2026-11-12",
+              "to": "2026-12-10"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "85e6e30b-83bf-5713-b654-297c248fd59a",
+          "weekday": 4,
+          "start": "15:00",
+          "end": "17:00",
+          "title": "Management and Organisations",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "1/10-29/10",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-10-01",
+              "to": "2026-10-29"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "06fbc006-4af4-5e91-b999-b2535cae1e38",
+          "weekday": 5,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Personal Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Mercer Hall G.05",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": "2/10-30/10, 13/11-11/12",
+          "cycleSlot": null,
+          "dateRanges": [
+            {
+              "from": "2026-10-02",
+              "to": "2026-10-30"
+            },
+            {
+              "from": "2026-11-13",
+              "to": "2026-12-11"
+            }
+          ],
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "tt_scientia_unanchored": {
+      "set": {
+        "id": "3fa49eb9-bfd2-5ef2-8e34-d1f991767e39",
+        "label": "Semester 1 2026/27 timetable",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-10-05",
+        "validTo": "2026-12-18",
+        "validToSource": "printed",
+        "week1Monday": null,
+        "anchored": false,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "e5b6a87b-218b-5946-9ba9-f8c7331ab216"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-30T12:00:00Z",
+        "updatedAt": "2026-09-30T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "1ef20817-d696-58c1-8a97-f576a12a8ca1",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Database Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              9,
+              19
+            ]
+          ],
+          "weeksText": "Wks 9–19",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "4842f662-392f-51a3-9ef7-4f591cde04e5",
+          "weekday": 1,
+          "start": "13:00",
+          "end": "14:00",
+          "title": "Database Systems Practical",
+          "shortTitle": null,
+          "kind": "Practical",
+          "location": "Harland Building 6.03",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              10,
+              14
+            ],
+            [
+              16,
+              19
+            ]
+          ],
+          "weeksText": "Wks 10–14, 16–19",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a2f8813f-c6e7-5e12-96fb-1fc2be0530ae",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "13:00",
+          "title": "Human-Computer Interaction",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              9,
+              14
+            ],
+            [
+              16,
+              19
+            ]
+          ],
+          "weeksText": "Wks 9–14, 16–19",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "69bab4e4-1729-5176-a66e-b9ccf146d23f",
+          "weekday": 3,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Operating Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              9,
+              19
+            ]
+          ],
+          "weeksText": "Wks 9–19",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "639bd17e-ceb9-5cd5-a7e6-94ed7ee3e0d7",
+          "weekday": 4,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Operating Systems Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Mercer Hall 2.12",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              10,
+              19
+            ]
+          ],
+          "weeksText": "Wks 10–19",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "31f72936-1645-572d-9c5d-576c62674f65",
+          "weekday": 4,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Compilers",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              9,
+              14
+            ]
+          ],
+          "weeksText": "Wks 9–14",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "29732288-ea64-58af-bf8d-f42e3e6fb1ca",
+          "weekday": 5,
+          "start": "12:00",
+          "end": "15:00",
+          "title": "Team Software Project",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              9,
+              14
+            ],
+            [
+              16,
+              19
+            ]
+          ],
+          "weeksText": "Wks 9–14, 16–19",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "c302f161-c37f-502b-b739-3e5a17923f49",
+          "weekday": 5,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Personal Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building S0.13",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "weeksText": "Wks 9, 12, 17",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "v1_capped": {
+      "set": {
+        "id": "cecad10b-8124-53f8-a069-816ea17b87f4",
+        "label": "Autumn 2026",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2027-01-11",
+        "validToSource": "cap",
+        "week1Monday": null,
+        "anchored": false,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "46122487-925e-54e6-a0ca-e7c4c6e6caa6"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "758a48ec-c573-5efe-9213-c0bbb8a16a87",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Algorithms and Data Structures",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "9b378b6b-53ee-5d25-90b1-497a0e6f42eb",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Algorithms Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "90d9c218-f265-589a-bba5-5c0f9cf0d51d",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Computer Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "c38bc0be-cd0b-5d9e-9833-4198148167ca",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Computer Systems Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a4e64495-76e5-5dde-ab72-fda8adfcc0b6",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Discrete Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S-2.18",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "bc0c8300-15c3-59c3-b2a6-ad1d0bc78272",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Machine Learning",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "ad79c7dc-e3f0-5a1e-bba1-71fac7c628d8",
+          "weekday": 4,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Discrete Mathematics Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "ec394387-b734-5133-ad53-4c29bee5dec8",
+          "weekday": 4,
+          "start": "15:00",
+          "end": "17:00",
+          "title": "Software Engineering Group Project",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "73dcf406-d7ad-57fa-a6c9-6f21dd4a1bfe",
+          "weekday": 5,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Machine Learning Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "2f76353a-2545-5519-8e99-1d582c9e2a27",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Ethics in Computing",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S0.13",
+          "notes": null,
+          "group": null,
+          "weeks": null,
+          "weeksText": null,
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "tt_programme_parallel": {
+      "set": {
+        "id": "e4a31c91-b43e-5af3-9c2a-c97762b19006",
+        "label": "Autumn term 2026 programme timetable",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": "2026-09-28",
+        "anchored": true,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": true,
+        "hiddenGroups": [
+          "Lab Group B",
+          "Lab Group C"
+        ],
+        "documentIds": [
+          "604c455c-b3a6-57c5-a773-04872eca80d0"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "dc182c7e-ffa7-5747-806d-2e22ce9248e7",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Engineering Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "c373cd1b-5197-52c1-8fa8-054e19b19ec2",
+          "weekday": 1,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Mechanics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "d3462d5e-5869-558c-bc5d-e86c97189624",
+          "weekday": 2,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Electrical Circuits",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "7ca0fc2d-8f66-5d77-bda3-21c27b455fe1",
+          "weekday": 2,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Materials",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "bea7a674-6317-54fe-b185-142ee599d650",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Engineering Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "201095d7-1e96-556f-896a-73bf12952e16",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Thermodynamics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "51cb68da-7617-55b6-9bb5-8c9ad0488602",
+          "weekday": 4,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Mechanics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "741424d1-40bf-5d81-8b74-2555725aa7b7",
+          "weekday": 4,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Design and Manufacture",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "502a2c91-2e40-5629-95ac-e47457799de8",
+          "weekday": 5,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Electrical Circuits",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "05eda773-8f28-5b11-a7b5-e35daf4350cf",
+          "weekday": 5,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Thermodynamics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "410c44e9-951e-54af-9eff-04dcc22dcc3e",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Mechanics Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "61a90911-18a5-587f-8e8e-63885db07695",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Mechanics Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.02",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "9f87f1b4-5e08-59b0-a6cc-b3f3dd87b672",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Mechanics Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.03",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b0acd271-10a9-5a8a-a0da-0072c6f08f19",
+          "weekday": 1,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Mechanics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 1.11",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "54689075-6750-5a4d-b895-32b4bffe1ac2",
+          "weekday": 1,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Mechanics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 1.12",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "5403bd8a-a4be-597c-afc8-7905b9827e98",
+          "weekday": 1,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Mechanics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 1.13",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a9e5ae36-9bf8-51be-9f12-899372ec5ee4",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Mathematics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 2.11",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b51be477-8902-522a-ad84-4fe9b98b6fad",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Mathematics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 2.12",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "751900fb-9aa0-5d7c-9379-78eafee5a223",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Mathematics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 2.13",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "ba909d36-0e0f-5315-9d9b-b76a0328bf51",
+          "weekday": 2,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Circuits Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 5.01",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "29dfe25e-3fdc-5615-a743-fcbc66453c0b",
+          "weekday": 2,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Circuits Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 5.02",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "06e45dda-05ba-5a14-aeea-92e314e0ebf3",
+          "weekday": 2,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Circuits Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 5.03",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "9b6c496b-6feb-5789-8771-ce38becf241b",
+          "weekday": 3,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Materials Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 4.11",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "e7128d83-ee1c-5941-b2af-1b348892455a",
+          "weekday": 3,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Materials Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 4.12",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "7ec6a308-59ea-5252-8f7d-219069d787ed",
+          "weekday": 3,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Materials Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 4.13",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "4290147e-b559-501a-9301-6051c52177db",
+          "weekday": 3,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "CAD Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 3.01",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "1c3034ac-f61d-57ff-8f58-9a9bcf7c6f3c",
+          "weekday": 3,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "CAD Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 3.02",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "82272634-9de2-57e4-8b32-6fa2b2db2b1f",
+          "weekday": 3,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "CAD Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 3.03",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "71e67968-7728-5422-a0d1-d58297b623da",
+          "weekday": 4,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Thermodynamics Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.11",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a45ffb93-70b7-5abd-bd3d-dd465929c8a9",
+          "weekday": 4,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Thermodynamics Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.12",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "71fb6a15-901b-5bae-b6b1-0768aa672791",
+          "weekday": 4,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Thermodynamics Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.13",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b62ed0ef-b8af-56aa-bf4a-750403d7c535",
+          "weekday": 4,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Design Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 1.21",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "4014bc39-c92b-5869-9877-ecc7fc5dcf15",
+          "weekday": 4,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Design Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 1.22",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "062c947d-6126-53cd-bca6-938af7f47c67",
+          "weekday": 4,
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Design Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 1.23",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "88ee5dc8-87c2-550d-8d89-eb7e54f43114",
+          "weekday": 5,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Workshop Practice",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Engineering Workshop W1",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "527f0e77-2fa9-5799-9137-735856ab537d",
+          "weekday": 5,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Workshop Practice",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Engineering Workshop W2",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "5cc76695-2d3d-56b4-ad08-60c422c0a2c0",
+          "weekday": 5,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Workshop Practice",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Engineering Workshop W3",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "435ed2a1-c6bc-5e0d-b44b-636d7b03ba2a",
+          "weekday": 5,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Mathematics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 2.21",
+          "notes": null,
+          "group": "Lab Group A",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b229577d-d986-5697-ba17-e9eafd33640a",
+          "weekday": 5,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Mathematics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 2.22",
+          "notes": null,
+          "group": "Lab Group B",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "12ee5d37-ca03-53bd-a149-38be335a9911",
+          "weekday": 5,
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Mathematics Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building 2.23",
+          "notes": null,
+          "group": "Lab Group C",
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "tt_gridlines_only": {
+      "set": {
+        "id": "06860f0d-5855-5165-8a33-cfdf89103ad7",
+        "label": "Autumn term 2026 timetable",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": "2026-09-28",
+        "anchored": true,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "1deeedbe-f8e2-5fc6-a95d-87ccb46c1dd1"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "9d829b03-ce77-51ab-bcb1-8fdb3dd70fe6",
+          "weekday": 1,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Organic Chemistry",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "f0bf2e9e-21bd-5230-ba3d-d7bfc41710f2",
+          "weekday": 1,
+          "start": "13:00",
+          "end": "16:00",
+          "title": "Organic Chemistry Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "51b378fe-c549-5f7b-9df7-a089739fd814",
+          "weekday": 2,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Physical Chemistry",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "c9058659-1b99-54e2-b77e-291603b3a998",
+          "weekday": 2,
+          "start": "11:30",
+          "end": "13:00",
+          "title": "Spectroscopy",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "e612df38-fbce-5e46-a5a0-1763858a2fa6",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Inorganic Chemistry",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "b8116a6b-2ba6-568f-b552-31c61e99a557",
+          "weekday": 4,
+          "start": "14:00",
+          "end": "15:30",
+          "title": "Chemistry Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building S0.13",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "de860670-b2d9-52d5-af5f-f884e5586ffb",
+          "weekday": 4,
+          "start": "15:30",
+          "end": "17:00",
+          "title": "Analytical Chemistry",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "d30e32dc-7098-5f20-953e-96f6caa0ab6b",
+          "weekday": 5,
+          "start": "10:00",
+          "end": "13:00",
+          "title": "Inorganic Chemistry Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.03",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": false,
+          "check": true,
+          "checkReason": "notPrinted",
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "v1_week3_override": {
+      "set": {
+        "id": "efbadfb2-90a5-53dd-9259-74993a8b82ff",
+        "label": "Week 3 changes",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-10-12",
+        "validTo": "2026-10-16",
+        "validToSource": "printed",
+        "week1Monday": "2026-09-28",
+        "anchored": true,
+        "cycle": null,
+        "exceptDates": [],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "60f95c81-0f27-592b-bcf5-d3838fc08e98"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-10-14T12:00:00Z",
+        "updatedAt": "2026-10-14T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "dfca867a-ab47-55cb-bce4-34e3678c5a0d",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Algorithms and Data Structures",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "0e342587-144d-59d1-8054-85d007ef923f",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Algorithms Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "2-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "8c16301c-81c8-5253-806c-d1860c06f8c5",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Computer Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "6a78b718-a56d-54d1-9b89-3822abc6b352",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Computer Systems Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "ee9d6470-29d5-526c-976a-9bcb30fe201c",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Discrete Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S-2.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "793bdc33-fe59-52c1-ae6b-55956219cc04",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Machine Learning",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "de90d66c-1d59-5ee0-a3d5-12ca56f00a3d",
+          "weekday": 4,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Discrete Mathematics Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              11
+            ]
+          ],
+          "weeksText": "2-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "6438e9d2-f350-505a-9d5f-4ba42c4c7cb8",
+          "weekday": 4,
+          "start": "15:00",
+          "end": "17:00",
+          "title": "Software Engineering Group Project",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "1f120987-5bd2-5f5a-9ff9-79bd87fbcf0c",
+          "weekday": 5,
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Machine Learning Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Quay Building 3.02",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              3,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "3-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "7705be03-308a-56d3-9726-f17e07321408",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Ethics in Computing",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall G.05",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ]
+          ],
+          "weeksText": "1-5",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    },
+    "v1_except": {
+      "set": {
+        "id": "c951efe1-4115-5038-aac5-3703e6b9caf3",
+        "label": "Autumn 2026",
+        "kind": "classes",
+        "timezone": "Europe/London",
+        "validFrom": "2026-09-28",
+        "validTo": "2026-12-11",
+        "validToSource": "printed",
+        "week1Monday": "2026-09-28",
+        "anchored": true,
+        "cycle": null,
+        "exceptDates": [
+          "2026-10-05"
+        ],
+        "hasParallel": false,
+        "hiddenGroups": [],
+        "documentIds": [
+          "0df810cc-e068-5a1d-bdb6-7053aefed105"
+        ],
+        "importOrigin": "share",
+        "status": "active",
+        "replacedBy": null,
+        "replacedAt": null,
+        "weekdayCoverage": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "truncated": false,
+        "createdAt": "2026-09-21T12:00:00Z",
+        "updatedAt": "2026-09-21T12:00:00Z",
+        "version": 1
+      },
+      "entries": [
+        {
+          "id": "4f6613e7-780b-5168-9fd0-ff8819f1bc88",
+          "weekday": 1,
+          "start": "09:00",
+          "end": "11:00",
+          "title": "Algorithms and Data Structures",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building S2.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "bbc121f5-9968-57aa-85ad-4695d241f914",
+          "weekday": 1,
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Algorithms Tutorial",
+          "shortTitle": null,
+          "kind": "Tutorial",
+          "location": "Quay Building K0.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "2-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "50458ec7-e314-5996-b789-71bc0bfa043e",
+          "weekday": 2,
+          "start": "10:00",
+          "end": "12:00",
+          "title": "Computer Systems",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Mercer Hall 1.70",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "22023ea1-15a3-5de8-81b9-3761528b56d6",
+          "weekday": 2,
+          "start": "13:00",
+          "end": "15:00",
+          "title": "Computer Systems Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a1045a16-0c06-5e62-b79e-e29d1910f2ae",
+          "weekday": 3,
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Discrete Mathematics",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S-2.18",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              11
+            ]
+          ],
+          "weeksText": "1-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "c33a0099-8b16-54f3-ba4c-7a815410f82b",
+          "weekday": 3,
+          "start": "11:00",
+          "end": "13:00",
+          "title": "Machine Learning",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Harland Building N0.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "455c6076-8d31-5e36-8830-e2ac4deea49c",
+          "weekday": 4,
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Discrete Mathematics Seminar",
+          "shortTitle": null,
+          "kind": "Seminar",
+          "location": "Mercer Hall 2.40",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              2,
+              11
+            ]
+          ],
+          "weeksText": "2-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "a1cdbedd-11d1-5991-9c50-941e5fa0894e",
+          "weekday": 4,
+          "start": "15:00",
+          "end": "17:00",
+          "title": "Software Engineering Group Project",
+          "shortTitle": null,
+          "kind": "Workshop",
+          "location": "Harland Building 4.04",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "1-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "e554895c-26be-5120-8485-a3a6e5c213dc",
+          "weekday": 5,
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Machine Learning Lab",
+          "shortTitle": null,
+          "kind": "Lab",
+          "location": "Harland Building 6.01",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              3,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "weeksText": "3-5, 7-11",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        },
+        {
+          "id": "e8bb5d69-31f1-5171-8987-21462b69b825",
+          "weekday": 5,
+          "start": "14:00",
+          "end": "16:00",
+          "title": "Ethics in Computing",
+          "shortTitle": null,
+          "kind": "Lecture",
+          "location": "Quay Building S0.13",
+          "notes": null,
+          "group": null,
+          "weeks": [
+            [
+              1,
+              5
+            ]
+          ],
+          "weeksText": "1-5",
+          "cycleSlot": null,
+          "dateRanges": null,
+          "dates": null,
+          "timePrinted": true,
+          "check": false,
+          "checkReason": null,
+          "latestNoteId": null,
+          "edited": false,
+          "agreement": "both"
+        }
+      ]
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1-next-thu",
+      "say": "what's my next class",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-10-08T11:20:00+01:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-10-08T12:00:00+01:00",
+          "end": "2026-10-08T13:00:00+01:00",
+          "title": "Discrete Mathematics Seminar",
+          "short_title": null,
+          "location": "Mercer Hall 2.40",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S2-free-thu-2pm",
+      "say": "am I free Thursday 2pm",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "free",
+        "start": "2026-10-08T14:00:00+01:00"
+      },
+      "expected": {
+        "free": true,
+        "conflicts": [],
+        "free_from": "13:00",
+        "free_until": "15:00",
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S3-tomorrow-fri-wk2",
+      "say": "what's on tomorrow",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-09",
+        "now": "2026-10-08T20:00:00+01:00"
+      },
+      "expected": {
+        "date": "2026-10-09",
+        "items": [
+          {
+            "start": "2026-10-09T14:00:00+01:00",
+            "end": "2026-10-09T16:00:00+01:00",
+            "title": "Ethics in Computing",
+            "short_title": null,
+            "location": "Quay Building S0.13",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S4-reading-week-mon",
+      "say": "what's my next class",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-11-02T08:00:00+00:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-11-03T10:00:00+00:00",
+          "end": "2026-11-03T12:00:00+00:00",
+          "title": "Computer Systems",
+          "short_title": null,
+          "location": "Mercer Hall 1.70",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S5-dst-monday",
+      "say": "what's on today",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-26",
+        "now": "2026-10-26T07:00:00+00:00"
+      },
+      "expected": {
+        "date": "2026-10-26",
+        "items": [
+          {
+            "start": "2026-10-26T09:00:00+00:00",
+            "end": "2026-10-26T11:00:00+00:00",
+            "title": "Algorithms and Data Structures",
+            "short_title": null,
+            "location": "Harland Building S2.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-26T14:00:00+00:00",
+            "end": "2026-10-26T15:00:00+00:00",
+            "title": "Algorithms Tutorial",
+            "short_title": null,
+            "location": "Quay Building K0.18",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S6-after-term",
+      "say": "what's my next class",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-12-14T09:00:00+00:00",
+        "filter": "class"
+      },
+      "expected": {
+        "next": null,
+        "term_over": true,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S7-calendar-clash",
+      "say": "am I free Thursday half four",
+      "sets": [
+        "v1"
+      ],
+      "calendar": [
+        {
+          "title": "Dentist",
+          "start": "2026-10-08T16:30:00+01:00",
+          "end": "2026-10-08T17:00:00+01:00",
+          "location": "Hill Street Dental"
+        }
+      ],
+      "notes": null,
+      "question": {
+        "kind": "free",
+        "start": "2026-10-08T16:30:00+01:00",
+        "minutes": 30
+      },
+      "expected": {
+        "free": false,
+        "conflicts": [
+          {
+            "start": "2026-10-08T15:00:00+01:00",
+            "end": "2026-10-08T17:00:00+01:00",
+            "title": "Software Engineering Group Project",
+            "short_title": null,
+            "location": "Harland Building 4.04",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-08T16:30:00+01:00",
+            "end": "2026-10-08T17:00:00+01:00",
+            "title": "Dentist",
+            "short_title": null,
+            "location": "Hill Street Dental",
+            "source": "calendar",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "free_from": null,
+        "free_until": null,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S8-now-during-class",
+      "say": "what am I in right now",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "now",
+        "now": "2026-10-07T11:40:00+01:00"
+      },
+      "expected": {
+        "now": [
+          {
+            "start": "2026-10-07T11:00:00+01:00",
+            "end": "2026-10-07T13:00:00+01:00",
+            "title": "Machine Learning",
+            "short_title": null,
+            "location": "Harland Building N0.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "next": {
+          "start": "2026-10-08T12:00:00+01:00",
+          "end": "2026-10-08T13:00:00+01:00",
+          "title": "Discrete Mathematics Seminar",
+          "short_title": null,
+          "location": "Mercer Hall 2.40",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S9-replaced-friday",
+      "say": "what's my next class (after the v2 import)",
+      "sets": [
+        "v2"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-10-16T09:00:00+01:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-10-16T11:00:00+01:00",
+          "end": "2026-10-16T12:00:00+01:00",
+          "title": "Machine Learning Lab",
+          "short_title": null,
+          "location": "Quay Building 3.02",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S10-calendar-duplicate-merges",
+      "say": "what's on today",
+      "sets": [
+        "v1"
+      ],
+      "calendar": [
+        {
+          "title": "Discrete Mathematics Seminar",
+          "start": "2026-10-08T12:00:00+01:00",
+          "end": "2026-10-08T13:00:00+01:00",
+          "location": "Mercer Hall 2.40"
+        }
+      ],
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-08",
+        "now": "2026-10-08T08:00:00+01:00"
+      },
+      "expected": {
+        "date": "2026-10-08",
+        "items": [
+          {
+            "start": "2026-10-08T12:00:00+01:00",
+            "end": "2026-10-08T13:00:00+01:00",
+            "title": "Discrete Mathematics Seminar",
+            "short_title": null,
+            "location": "Mercer Hall 2.40",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": true,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-08T15:00:00+01:00",
+            "end": "2026-10-08T17:00:00+01:00",
+            "title": "Software Engineering Group Project",
+            "short_title": null,
+            "location": "Harland Building 4.04",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S11-week-ab-anchored",
+      "say": "what's my week (week of 12 Oct; Week A anchored on 28 Sep)",
+      "sets": [
+        "tt_week_ab_anchored"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "week",
+        "date": "2026-10-13",
+        "now": "2026-10-12T08:00:00+01:00"
+      },
+      "expected": {
+        "week_of": "2026-10-12",
+        "items": [
+          {
+            "start": "2026-10-12T09:00:00+01:00",
+            "end": "2026-10-12T11:00:00+01:00",
+            "title": "Contract Law",
+            "short_title": null,
+            "location": "Law Building 1.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-13T13:00:00+01:00",
+            "end": "2026-10-13T14:00:00+01:00",
+            "title": "Contract Law Seminar",
+            "short_title": null,
+            "location": "Law Building 2.05",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-14T10:00:00+01:00",
+            "end": "2026-10-14T12:00:00+01:00",
+            "title": "Criminal Law",
+            "short_title": null,
+            "location": "Law Building 1.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-15T14:00:00+01:00",
+            "end": "2026-10-15T16:00:00+01:00",
+            "title": "Legal Skills",
+            "short_title": null,
+            "location": "Mercer Hall 2.40",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-16T11:00:00+01:00",
+            "end": "2026-10-16T12:00:00+01:00",
+            "title": "Criminal Law Seminar",
+            "short_title": null,
+            "location": "Law Building 2.07",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S12-week-ab-unanchored",
+      "say": "what's on Tuesday (no anchor: both slots, hedged)",
+      "sets": [
+        "tt_week_ab"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-13",
+        "now": "2026-10-13T08:00:00+01:00"
+      },
+      "expected": {
+        "date": "2026-10-13",
+        "items": [
+          {
+            "start": "2026-10-13T10:00:00+01:00",
+            "end": "2026-10-13T12:00:00+01:00",
+            "title": "Public Law Seminar",
+            "short_title": null,
+            "location": "Law Building 2.05",
+            "source": "timetable",
+            "hedged": true,
+            "reason": "cycle",
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-13T13:00:00+01:00",
+            "end": "2026-10-13T14:00:00+01:00",
+            "title": "Contract Law Seminar",
+            "short_title": null,
+            "location": "Law Building 2.05",
+            "source": "timetable",
+            "hedged": true,
+            "reason": "cycle",
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S13-date-range-outside",
+      "say": "what's on Tuesday 3 Nov (between the two printed date ranges)",
+      "sets": [
+        "tt_weeks_dates"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-11-03",
+        "now": "2026-11-03T08:00:00+00:00"
+      },
+      "expected": {
+        "date": "2026-11-03",
+        "items": [],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S14-unanchored-weeks",
+      "say": "what's my next class (week numbers printed, week 1 unknown)",
+      "sets": [
+        "tt_scientia_unanchored"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-10-06T08:00:00+01:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-10-06T10:00:00+01:00",
+          "end": "2026-10-06T13:00:00+01:00",
+          "title": "Human-Computer Interaction",
+          "short_title": null,
+          "location": "Mercer Hall 1.70",
+          "source": "timetable",
+          "hedged": true,
+          "reason": "weeks",
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S15-cap-no-end-date",
+      "say": "what's my next class (week 13 of an open-ended set)",
+      "sets": [
+        "v1_capped"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-12-15T09:00:00+00:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-12-15T10:00:00+00:00",
+          "end": "2026-12-15T12:00:00+00:00",
+          "title": "Computer Systems",
+          "short_title": null,
+          "location": "Mercer Hall 1.70",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": true
+      }
+    },
+    {
+      "id": "S16-hidden-group",
+      "say": "what's on Tuesday (Lab Groups B and C hidden)",
+      "sets": [
+        "tt_programme_parallel"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-06",
+        "now": "2026-10-06T08:00:00+01:00"
+      },
+      "expected": {
+        "date": "2026-10-06",
+        "items": [
+          {
+            "start": "2026-10-06T09:00:00+01:00",
+            "end": "2026-10-06T10:00:00+01:00",
+            "title": "Electrical Circuits",
+            "short_title": null,
+            "location": "Mercer Hall 1.70",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-06T10:00:00+01:00",
+            "end": "2026-10-06T11:00:00+01:00",
+            "title": "Mathematics Tutorial",
+            "short_title": null,
+            "location": "Quay Building 2.11",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-06T12:00:00+01:00",
+            "end": "2026-10-06T13:00:00+01:00",
+            "title": "Materials",
+            "short_title": null,
+            "location": "Harland Building S2.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-06T14:00:00+01:00",
+            "end": "2026-10-06T16:00:00+01:00",
+            "title": "Circuits Lab",
+            "short_title": null,
+            "location": "Harland Building 5.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S17-hedged-not-printed",
+      "say": "what's my next class (gridlines only, no printed times)",
+      "sets": [
+        "tt_gridlines_only"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-10-05T08:00:00+01:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-10-05T10:00:00+01:00",
+          "end": "2026-10-05T12:00:00+01:00",
+          "title": "Organic Chemistry",
+          "short_title": null,
+          "location": "Harland Building S2.01",
+          "source": "timetable",
+          "hedged": true,
+          "reason": "notPrinted",
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S18-latest-note",
+      "say": "what's my next class (said the seminar moved to 1.12)",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": [
+        {
+          "id": "3f17f528-06cb-50cd-87a8-e5ce470f2003",
+          "text": "Machine learning lab is in 6.01",
+          "createdAt": "2026-09-20T09:00:00Z",
+          "source": "autoLearned"
+        },
+        {
+          "id": "561f6e06-25a2-5488-85ef-221080599ccb",
+          "text": "My seminar moved to 1.12",
+          "createdAt": "2026-10-05T10:00:00Z",
+          "source": "autoLearned"
+        },
+        {
+          "id": "33d63066-0756-5d57-a094-88adabab3b2b",
+          "text": "Computer Systems Lab now in K0.18",
+          "createdAt": "2026-10-05T11:00:00Z",
+          "source": "phoneTyped"
+        }
+      ],
+      "question": {
+        "kind": "next",
+        "now": "2026-10-08T11:20:00+01:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-10-08T12:00:00+01:00",
+          "end": "2026-10-08T13:00:00+01:00",
+          "title": "Discrete Mathematics Seminar",
+          "short_title": null,
+          "location": "Mercer Hall 2.40",
+          "source": "timetable",
+          "hedged": true,
+          "reason": "note",
+          "note": {
+            "id": "561f6e06-25a2-5488-85ef-221080599ccb",
+            "room": "1.12",
+            "time": null
+          },
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S19-thursday-2pm-asked-thursday-3pm",
+      "say": "am I free Thursday 2pm (asked Thursday 15:00)",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-08T15:00:00+01:00",
+        "args": {
+          "ask": "free",
+          "day": "thursday",
+          "time": "2pm"
+        }
+      },
+      "expected": {
+        "resolved": "Thu 15 Oct 14:00",
+        "free": true,
+        "free_from": "13:00",
+        "free_until": "15:00",
+        "items": [],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S20-now-at-9-min",
+      "say": "lens dashboard 9 minutes into Algorithms and Data Structures",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "dashboard",
+        "now": "2026-10-05T09:09:00+01:00"
+      },
+      "expected": {
+        "label": "Now",
+        "hero": {
+          "start": "2026-10-05T09:00:00+01:00",
+          "end": "2026-10-05T11:00:00+01:00",
+          "title": "Algorithms and Data Structures",
+          "short_title": null,
+          "location": "Harland Building S2.01",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "running": null,
+        "events": [
+          {
+            "start": "2026-10-05T09:00:00+01:00",
+            "end": "2026-10-05T11:00:00+01:00",
+            "title": "Algorithms and Data Structures",
+            "short_title": null,
+            "location": "Harland Building S2.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-05T14:00:00+01:00",
+            "end": "2026-10-05T15:00:00+01:00",
+            "title": "Algorithms Tutorial",
+            "short_title": null,
+            "location": "Quay Building K0.18",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "day_summary": {
+          "count": 2,
+          "ends": "15:00",
+          "free": [
+            "11:00",
+            "14:00"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S20b-next-at-11-min",
+      "say": "lens dashboard 11 minutes into Algorithms and Data Structures",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "dashboard",
+        "now": "2026-10-05T09:11:00+01:00"
+      },
+      "expected": {
+        "label": "Next",
+        "hero": {
+          "start": "2026-10-05T14:00:00+01:00",
+          "end": "2026-10-05T15:00:00+01:00",
+          "title": "Algorithms Tutorial",
+          "short_title": null,
+          "location": "Quay Building K0.18",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "running": {
+          "title": "Algorithms and Data Structures",
+          "until": "11:00"
+        },
+        "events": [
+          {
+            "start": "2026-10-05T09:00:00+01:00",
+            "end": "2026-10-05T11:00:00+01:00",
+            "title": "Algorithms and Data Structures",
+            "short_title": null,
+            "location": "Harland Building S2.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-05T14:00:00+01:00",
+            "end": "2026-10-05T15:00:00+01:00",
+            "title": "Algorithms Tutorial",
+            "short_title": null,
+            "location": "Quay Building K0.18",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "day_summary": {
+          "count": 2,
+          "ends": "15:00",
+          "free": [
+            "11:00",
+            "14:00"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S20c-merged-cap-ranking",
+      "say": "lens dashboard on a busy Wednesday morning",
+      "sets": [
+        "v1"
+      ],
+      "calendar": [
+        {
+          "title": "Gym",
+          "start": "2026-10-07T08:00:00+01:00",
+          "end": "2026-10-07T08:45:00+01:00",
+          "location": null
+        },
+        {
+          "title": "Coffee with Sam",
+          "start": "2026-10-07T09:00:00+01:00",
+          "end": "2026-10-07T09:30:00+01:00",
+          "location": "Union Café"
+        },
+        {
+          "title": "Society call",
+          "start": "2026-10-07T11:00:00+01:00",
+          "end": "2026-10-07T11:30:00+01:00",
+          "location": null
+        },
+        {
+          "title": "Library slot",
+          "start": "2026-10-07T14:00:00+01:00",
+          "end": "2026-10-07T15:00:00+01:00",
+          "location": "Main Library"
+        },
+        {
+          "title": "Dinner",
+          "start": "2026-10-07T18:30:00+01:00",
+          "end": "2026-10-07T20:00:00+01:00",
+          "location": null
+        },
+        {
+          "title": "Five-a-side",
+          "start": "2026-10-07T20:30:00+01:00",
+          "end": "2026-10-07T21:30:00+01:00",
+          "location": null
+        },
+        {
+          "title": "Open day volunteering",
+          "start": "2026-10-07T00:00:00+01:00",
+          "end": "2026-10-08T00:00:00+01:00",
+          "location": null,
+          "allDay": true
+        }
+      ],
+      "notes": null,
+      "question": {
+        "kind": "dashboard",
+        "now": "2026-10-07T07:30:00+01:00"
+      },
+      "expected": {
+        "label": "Next",
+        "hero": {
+          "start": "2026-10-07T08:00:00+01:00",
+          "end": "2026-10-07T08:45:00+01:00",
+          "title": "Gym",
+          "short_title": null,
+          "location": null,
+          "source": "calendar",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "running": null,
+        "events": [
+          {
+            "start": "2026-10-07T00:00:00+01:00",
+            "end": "2026-10-08T00:00:00+01:00",
+            "title": "Open day volunteering",
+            "short_title": null,
+            "location": null,
+            "source": "calendar",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": true
+          },
+          {
+            "start": "2026-10-07T08:00:00+01:00",
+            "end": "2026-10-07T08:45:00+01:00",
+            "title": "Gym",
+            "short_title": null,
+            "location": null,
+            "source": "calendar",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-07T09:00:00+01:00",
+            "end": "2026-10-07T10:00:00+01:00",
+            "title": "Discrete Mathematics",
+            "short_title": null,
+            "location": "Quay Building S-2.18",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-07T09:00:00+01:00",
+            "end": "2026-10-07T09:30:00+01:00",
+            "title": "Coffee with Sam",
+            "short_title": null,
+            "location": "Union Café",
+            "source": "calendar",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-07T11:00:00+01:00",
+            "end": "2026-10-07T13:00:00+01:00",
+            "title": "Machine Learning",
+            "short_title": null,
+            "location": "Harland Building N0.01",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-07T11:00:00+01:00",
+            "end": "2026-10-07T11:30:00+01:00",
+            "title": "Society call",
+            "short_title": null,
+            "location": null,
+            "source": "calendar",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "day_summary": {
+          "count": 8,
+          "ends": "21:30",
+          "free": [
+            "10:00",
+            "11:00"
+          ]
+        }
+      }
+    },
+    {
+      "id": "S21-tool-half-four",
+      "say": "am I free half four",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-08T10:00:00+01:00",
+        "args": {
+          "ask": "free",
+          "time": "half four",
+          "minutes": 30
+        }
+      },
+      "expected": {
+        "resolved": "Thu 8 Oct 16:30",
+        "free": false,
+        "free_from": null,
+        "free_until": null,
+        "items": [
+          {
+            "start": "2026-10-08T15:00:00+01:00",
+            "end": "2026-10-08T17:00:00+01:00",
+            "title": "Software Engineering Group Project",
+            "location": "Harland Building 4.04",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S22-tool-tomorrow",
+      "say": "what's on tomorrow",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-08T20:00:00+01:00",
+        "args": {
+          "ask": "day",
+          "day": "tomorrow"
+        }
+      },
+      "expected": {
+        "resolved": "Fri 9 Oct",
+        "items": [
+          {
+            "start": "2026-10-09T14:00:00+01:00",
+            "end": "2026-10-09T16:00:00+01:00",
+            "title": "Ethics in Computing",
+            "location": "Quay Building S0.13",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S23-tool-garbage-day",
+      "say": "what's on blursday",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-08T20:00:00+01:00",
+        "args": {
+          "ask": "day",
+          "day": "blursday"
+        }
+      },
+      "expected": {
+        "error": "which_day"
+      }
+    },
+    {
+      "id": "S24-tool-next-lab",
+      "say": "when is my next lab",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-08T11:20:00+01:00",
+        "args": {
+          "ask": "next",
+          "query": "lab"
+        }
+      },
+      "expected": {
+        "resolved": "Thu 8 Oct 11:20",
+        "items": [
+          {
+            "start": "2026-10-13T13:00:00+01:00",
+            "end": "2026-10-13T15:00:00+01:00",
+            "title": "Computer Systems Lab",
+            "location": "Harland Building 6.01",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S25-tool-find-ethics",
+      "say": "when is ethics",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-05T08:00:00+01:00",
+        "args": {
+          "ask": "find",
+          "query": "ethics"
+        }
+      },
+      "expected": {
+        "resolved": "Mon 5 Oct 08:00",
+        "items": [
+          {
+            "start": "2026-10-09T14:00:00+01:00",
+            "end": "2026-10-09T16:00:00+01:00",
+            "title": "Ethics in Computing",
+            "location": "Quay Building S0.13",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-16T14:00:00+01:00",
+            "end": "2026-10-16T16:00:00+01:00",
+            "title": "Ethics in Computing",
+            "location": "Quay Building S0.13",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S26-tool-week",
+      "say": "what's my week",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-28T09:00:00+00:00",
+        "args": {
+          "ask": "week"
+        }
+      },
+      "expected": {
+        "resolved": "week of Mon 26 Oct",
+        "items": [
+          {
+            "start": "2026-10-26T09:00:00+00:00",
+            "end": "2026-10-26T11:00:00+00:00",
+            "title": "Algorithms and Data Structures",
+            "location": "Harland Building S2.01",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-26T14:00:00+00:00",
+            "end": "2026-10-26T15:00:00+00:00",
+            "title": "Algorithms Tutorial",
+            "location": "Quay Building K0.18",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-27T10:00:00+00:00",
+            "end": "2026-10-27T12:00:00+00:00",
+            "title": "Computer Systems",
+            "location": "Mercer Hall 1.70",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-27T13:00:00+00:00",
+            "end": "2026-10-27T15:00:00+00:00",
+            "title": "Computer Systems Lab",
+            "location": "Harland Building 6.01",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-28T09:00:00+00:00",
+            "end": "2026-10-28T10:00:00+00:00",
+            "title": "Discrete Mathematics",
+            "location": "Quay Building S-2.18",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-28T11:00:00+00:00",
+            "end": "2026-10-28T13:00:00+00:00",
+            "title": "Machine Learning",
+            "location": "Harland Building N0.01",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-29T12:00:00+00:00",
+            "end": "2026-10-29T13:00:00+00:00",
+            "title": "Discrete Mathematics Seminar",
+            "location": "Mercer Hall 2.40",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-29T15:00:00+00:00",
+            "end": "2026-10-29T17:00:00+00:00",
+            "title": "Software Engineering Group Project",
+            "location": "Harland Building 4.04",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S27-week-override",
+      "say": "what's on Friday of week 3 (week-3 changes sheet)",
+      "sets": [
+        "v1",
+        "v1_week3_override"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-16",
+        "now": "2026-10-16T08:00:00+01:00"
+      },
+      "expected": {
+        "date": "2026-10-16",
+        "items": [
+          {
+            "start": "2026-10-16T11:00:00+01:00",
+            "end": "2026-10-16T12:00:00+01:00",
+            "title": "Machine Learning Lab",
+            "short_title": null,
+            "location": "Quay Building 3.02",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          },
+          {
+            "start": "2026-10-16T14:00:00+01:00",
+            "end": "2026-10-16T16:00:00+01:00",
+            "title": "Ethics in Computing",
+            "short_title": null,
+            "location": "Mercer Hall G.05",
+            "source": "timetable",
+            "hedged": false,
+            "reason": null,
+            "note": null,
+            "in_calendar": false,
+            "all_day": false
+          }
+        ],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S28-except-date",
+      "say": "what's on Monday 5 Oct (cancelled day)",
+      "sets": [
+        "v1_except"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "day",
+        "date": "2026-10-05",
+        "now": "2026-10-05T08:00:00+01:00"
+      },
+      "expected": {
+        "date": "2026-10-05",
+        "items": [],
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S15b-cap-week-12",
+      "say": "what's my next class (week 12 of an open-ended set: no notice yet)",
+      "sets": [
+        "v1_capped"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "next",
+        "now": "2026-12-07T09:00:00+00:00"
+      },
+      "expected": {
+        "next": {
+          "start": "2026-12-07T14:00:00+00:00",
+          "end": "2026-12-07T15:00:00+00:00",
+          "title": "Algorithms Tutorial",
+          "short_title": null,
+          "location": "Quay Building K0.18",
+          "source": "timetable",
+          "hedged": false,
+          "reason": null,
+          "note": null,
+          "in_calendar": false,
+          "all_day": false
+        },
+        "term_over": false,
+        "no_end_date": false
+      }
+    },
+    {
+      "id": "S29-tool-free-now",
+      "say": "am I free now",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-07T11:40:00+01:00",
+        "args": {
+          "ask": "free"
+        }
+      },
+      "expected": {
+        "resolved": "Wed 7 Oct 11:40",
+        "free": false,
+        "free_from": null,
+        "free_until": null,
+        "items": [
+          {
+            "start": "2026-10-07T11:00:00+01:00",
+            "end": "2026-10-07T13:00:00+01:00",
+            "title": "Machine Learning",
+            "location": "Harland Building N0.01",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S30-tool-day-weekday-today",
+      "say": "what's on Thursday (asked Thursday 15:00)",
+      "sets": [
+        "v1"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2026-10-08T15:00:00+01:00",
+        "args": {
+          "ask": "day",
+          "day": "thu"
+        }
+      },
+      "expected": {
+        "resolved": "Thu 8 Oct",
+        "items": [
+          {
+            "start": "2026-10-08T12:00:00+01:00",
+            "end": "2026-10-08T13:00:00+01:00",
+            "title": "Discrete Mathematics Seminar",
+            "location": "Mercer Hall 2.40",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          },
+          {
+            "start": "2026-10-08T15:00:00+01:00",
+            "end": "2026-10-08T17:00:00+01:00",
+            "title": "Software Engineering Group Project",
+            "location": "Harland Building 4.04",
+            "source": "timetable",
+            "hedged": false,
+            "note": null
+          }
+        ],
+        "term_over": false,
+        "no_end_date": false,
+        "none_reason": null
+      }
+    },
+    {
+      "id": "S31-cap-term-over",
+      "say": "what's my next class (after the 16-week cap)",
+      "sets": [
+        "v1_capped"
+      ],
+      "calendar": null,
+      "notes": null,
+      "question": {
+        "kind": "tool",
+        "now": "2027-01-12T09:00:00+00:00",
+        "args": {
+          "ask": "next"
+        }
+      },
+      "expected": {
+        "resolved": "Tue 12 Jan 09:00",
+        "items": [],
+        "term_over": true,
+        "no_end_date": true,
+        "none_reason": "term_over"
+      }
+    }
+  ],
+  "parser": [
+    {
+      "args": {
+        "ask": "free",
+        "day": "thursday",
+        "time": "2pm"
+      },
+      "now": "2026-10-08T15:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-15T14:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T15:00:00+01:00",
+        "resolved": "Thu 15 Oct 14:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "day": "thursday",
+        "time": "2pm"
+      },
+      "now": "2026-10-08T13:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T14:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T13:00:00+01:00",
+        "resolved": "Thu 8 Oct 14:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "half four"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T16:30:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Thu 8 Oct 16:30"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "2"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T14:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Thu 8 Oct 14:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "06:30"
+      },
+      "now": "2026-10-08T05:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T06:30:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T05:00:00+01:00",
+        "resolved": "Thu 8 Oct 06:30"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "6:30"
+      },
+      "now": "2026-10-08T05:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T18:30:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T05:00:00+01:00",
+        "resolved": "Thu 8 Oct 18:30"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "7"
+      },
+      "now": "2026-10-08T05:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T07:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T05:00:00+01:00",
+        "resolved": "Thu 8 Oct 07:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "9am",
+        "day": "tomorrow"
+      },
+      "now": "2026-10-08T22:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-09T09:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T22:00:00+01:00",
+        "resolved": "Fri 9 Oct 09:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "1.30pm",
+        "day": "fri"
+      },
+      "now": "2026-10-08T22:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-09T13:30:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T22:00:00+01:00",
+        "resolved": "Fri 9 Oct 13:30"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "noon",
+        "day": "2026-10-20"
+      },
+      "now": "2026-10-08T22:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-20T12:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T22:00:00+01:00",
+        "resolved": "Tue 20 Oct 12:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "quarter to five"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T16:45:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Thu 8 Oct 16:45"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "quarter past three"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T15:15:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Thu 8 Oct 15:15"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "12am"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-09T00:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Fri 9 Oct 00:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "13:00",
+        "day": "today"
+      },
+      "now": "2026-10-08T15:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T13:00:00+01:00",
+        "minutes": 60,
+        "now": "2026-10-08T15:00:00+01:00",
+        "resolved": "Thu 8 Oct 13:00"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "25:00"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "error": "which_day"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "teatime"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "error": "which_day"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "day": "friday"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "error": "which_day"
+      }
+    },
+    {
+      "args": {
+        "ask": "day",
+        "day": "next monday"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "day",
+        "date": "2026-10-12",
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Mon 12 Oct"
+      }
+    },
+    {
+      "args": {
+        "ask": "day",
+        "day": "2026-02-30"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "error": "which_day"
+      }
+    },
+    {
+      "args": {
+        "ask": "day"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "day",
+        "date": "2026-10-08",
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Thu 8 Oct"
+      }
+    },
+    {
+      "args": {
+        "ask": "week",
+        "day": "monday"
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "week",
+        "date": "2026-10-12",
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "week of Mon 12 Oct"
+      }
+    },
+    {
+      "args": {
+        "ask": "free",
+        "time": "half four",
+        "minutes": 900
+      },
+      "now": "2026-10-08T10:00:00+01:00",
+      "expected": {
+        "kind": "free",
+        "start": "2026-10-08T16:30:00+01:00",
+        "minutes": 600,
+        "now": "2026-10-08T10:00:00+01:00",
+        "resolved": "Thu 8 Oct 16:30"
+      }
+    }
+  ],
+  "times": [
+    {
+      "text": "2pm",
+      "expected": [
+        14,
+        0
+      ]
+    },
+    {
+      "text": "2",
+      "expected": [
+        14,
+        0
+      ]
+    },
+    {
+      "text": "half four",
+      "expected": [
+        16,
+        30
+      ]
+    },
+    {
+      "text": "half past 4",
+      "expected": [
+        16,
+        30
+      ]
+    },
+    {
+      "text": "06:30",
+      "expected": [
+        6,
+        30
+      ]
+    },
+    {
+      "text": "6:30",
+      "expected": [
+        18,
+        30
+      ]
+    },
+    {
+      "text": "12pm",
+      "expected": [
+        12,
+        0
+      ]
+    },
+    {
+      "text": "12am",
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "noon",
+      "expected": [
+        12,
+        0
+      ]
+    },
+    {
+      "text": "midnight",
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "9.15am",
+      "expected": [
+        9,
+        15
+      ]
+    },
+    {
+      "text": "quarter to one",
+      "expected": [
+        12,
+        45
+      ]
+    },
+    {
+      "text": "eleven",
+      "expected": [
+        11,
+        0
+      ]
+    },
+    {
+      "text": "21:45",
+      "expected": [
+        21,
+        45
+      ]
+    },
+    {
+      "text": "13pm",
+      "expected": null
+    },
+    {
+      "text": "9:75",
+      "expected": null
+    },
+    {
+      "text": "",
+      "expected": null
+    },
+    {
+      "text": "soon",
+      "expected": null
+    }
+  ],
+  "note_values": [
+    {
+      "text": "My seminar moved to 1.12",
+      "expected": {
+        "room": "1.12",
+        "time": null
+      }
+    },
+    {
+      "text": "ML lab now at 2pm",
+      "expected": {
+        "room": null,
+        "time": "14:00"
+      }
+    },
+    {
+      "text": "Room changed to S-2.18 at 13:30",
+      "expected": {
+        "room": "S-2.18",
+        "time": "13:30"
+      }
+    },
+    {
+      "text": "seminar moved",
+      "expected": {
+        "room": null,
+        "time": null
+      }
+    },
+    {
+      "text": "Lab is 3.02 from now",
+      "expected": {
+        "room": "3.02",
+        "time": null
+      }
+    },
+    {
+      "text": "the 9.30 lecture",
+      "expected": {
+        "room": "9.30",
+        "time": null
+      }
+    }
+  ]
+}

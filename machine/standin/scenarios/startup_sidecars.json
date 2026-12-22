@@ -1,0 +1,10 @@
+{
+  "about": "A gateway still starting. The first socket never gets connect.challenge; the second gets it late (6 s, inside the bridge's 15 s) and its connect is answered UNAVAILABLE startup-sidecars with retryAfterMs 1500 (inside the package's 100-2000 ms clamp); the third is up. The bridge waits for the challenge, backs off once, then waits retryAfterMs instead of its backoff, and connects.",
+  "connections": [
+    {"challenge_after_ms": null},
+    {"challenge_after_ms": 6000,
+     "connect_error": {"code": "UNAVAILABLE", "message": "gateway sidecars are starting",
+                       "details": {"reason": "startup-sidecars"}, "retryable": true, "retryAfterMs": 1500}},
+    {}
+  ]
+}

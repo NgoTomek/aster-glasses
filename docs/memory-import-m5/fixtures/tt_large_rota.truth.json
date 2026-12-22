@@ -1,0 +1,1599 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_large_rota",
+  "files": [
+    "tt_large_rota.pdf"
+  ],
+  "tests": "130 dated shifts on 6 pages: 120+ bench case, deadlines, overnight shifts",
+  "issued": "2026-10-01",
+  "at": "2026-10-01T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "rota"
+    ]
+  },
+  "schedule": {
+    "label": "Union Café and Bar rota",
+    "label_contains": [
+      "rota"
+    ],
+    "kind": "work",
+    "timezone": "Europe/London",
+    "valid_from": "2026-10-05",
+    "valid_to": "2027-04-04",
+    "week1_monday": null,
+    "week1_source": null,
+    "weekly_pattern": false,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-05"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-06"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-07"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-09"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-10"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-12"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-14"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-15"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-16"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-18"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-20"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-21"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-22"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-24"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-25"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-26"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-27"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-29"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-30"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-10-31"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-02"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-03"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-04"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-06"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-09"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-11"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-12"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-13"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-15"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-17"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-18"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-19"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-21"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-22"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-23"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-24"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-26"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-27"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-28"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-11-30"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-01"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-02"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-04"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-05"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-07"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-09"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-10"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-11"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-13"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-15"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-16"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-17"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-19"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-20"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-26"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-28"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-29"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-04"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-06"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-07"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-08"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-13"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-14"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-18"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-21"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-22"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-25"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-27"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-01"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-03"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-04"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-05"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-07"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-10"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-11"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-15"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-16"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-18"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-19"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-20"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-22"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-23"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-24"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-26"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-02-27"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-01"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-03"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-04"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-05"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-09"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-10"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-11"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-13"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-15"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-16"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-18"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-19"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-20"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-22"
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-23"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-24"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-26"
+        ]
+      },
+      {
+        "weekday": 6,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-27"
+        ]
+      },
+      {
+        "weekday": 1,
+        "start": "07:30",
+        "end": "13:30",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-29"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "18:00",
+        "end": "23:30",
+        "title": "Bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-03-31"
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "22:00",
+        "title": "Events shift",
+        "location": "Union Hall",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-04-01"
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "12:00",
+        "end": "18:00",
+        "title": "Café shift",
+        "location": "Union Café",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-04-02"
+        ]
+      },
+      {
+        "weekday": 7,
+        "start": "22:00",
+        "end": "02:00",
+        "title": "Late bar shift",
+        "location": "Union Bar",
+        "weeks": null,
+        "kind": "Shift",
+        "dates": [
+          "2027-04-04"
+        ]
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

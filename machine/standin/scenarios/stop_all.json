@@ -1,0 +1,40 @@
+{
+  "about": "Stop everything (design 4.11 stop_all): Aster's jobs keep running (a STEP line, no final) beside someone else's running session, with one enabled and one disabled cron job. Expects every running session aborted, his own too, and the enabled cron job paused; resume enables it again.",
+  "sessions": [
+    {
+      "key": "agent:main:telegram-7",
+      "label": "Telegram · Casey",
+      "status": "running",
+      "runId": "run-telegram-7"
+    }
+  ],
+  "cron": [
+    {
+      "id": "cron-morning-digest",
+      "name": "Morning digest",
+      "enabled": true
+    },
+    {
+      "id": "cron-old-reminder",
+      "name": "Old reminder",
+      "enabled": false
+    }
+  ],
+  "on_create": [
+    {
+      "after_ms": 150,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "state": "delta",
+          "deltaText": "STEP: Skyscanner · searching\n",
+          "replace": false
+        }
+      }
+    }
+  ]
+}

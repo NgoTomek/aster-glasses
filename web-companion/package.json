@@ -1,0 +1,10 @@
+{
+  "name": "aster-web-page",
+  "private": true,
+  "type": "module",
+  "description": "Aster web page (glasses pairing and workspace status). Static files; no build step, no dependencies.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node tools/dev-server.mjs"
+  }
+}

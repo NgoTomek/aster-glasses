@@ -1,0 +1,122 @@
+{
+  "about": "The machine asks a question (design 4.11 question_airports): one STEP line, then an ask_user record with three options and OpenClaw's own Other option (isOther) that waits for question.resolve; the final depends on the label chosen.",
+  "on_create": [
+    {
+      "after_ms": 150,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "state": "delta",
+          "deltaText": "STEP: Google Flights · checking airports\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 250,
+      "question": {
+        "id": "airports",
+        "questions": [
+          {
+            "questionId": "airports",
+            "header": "Airports",
+            "question": "Which London airports are OK?",
+            "options": [
+              {
+                "label": "Any"
+              },
+              {
+                "label": "Heathrow only"
+              },
+              {
+                "label": "Not Luton"
+              }
+            ],
+            "isOther": true
+          }
+        ]
+      }
+    }
+  ],
+  "on_answer": {
+    "Heathrow only": [
+      {
+        "after_ms": 150,
+        "send": {
+          "type": "event",
+          "event": "chat",
+          "payload": {
+            "sessionKey": "{key}",
+            "runId": "{runId}",
+            "seq": 2,
+            "state": "final",
+            "stopReason": "end_turn",
+            "message": {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ASTER_RESULT {\"hero\":\"£112\",\"label\":\"British Airways · Mon 2 Nov 08:15 LHR\",\"rows\":[],\"summary\":\"Cheapest direct from Heathrow: British Airways 08:15, £112.\",\"sources\":[],\"confidence\":\"checked\",\"private\":false}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "Any": [
+      {
+        "after_ms": 150,
+        "send": {
+          "type": "event",
+          "event": "chat",
+          "payload": {
+            "sessionKey": "{key}",
+            "runId": "{runId}",
+            "seq": 2,
+            "state": "final",
+            "stopReason": "end_turn",
+            "message": {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ASTER_RESULT {\"hero\":\"£84\",\"label\":\"Ryanair · Mon 2 Nov 07:10 STN\",\"rows\":[{\"label\":\"easyJet 9:40 LGW\",\"value\":\"£91\"}],\"summary\":\"Cheapest direct: Ryanair 07:10 from Stansted, £84.\",\"sources\":[{\"name\":\"Google Flights\",\"url\":\"https://www.google.com/travel/flights\"}],\"confidence\":\"checked\",\"private\":false}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "Not Luton": [
+      {
+        "after_ms": 150,
+        "send": {
+          "type": "event",
+          "event": "chat",
+          "payload": {
+            "sessionKey": "{key}",
+            "runId": "{runId}",
+            "seq": 2,
+            "state": "final",
+            "stopReason": "end_turn",
+            "message": {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ASTER_RESULT {\"hero\":\"£84\",\"label\":\"Ryanair · Mon 2 Nov 07:10 STN\",\"rows\":[{\"label\":\"easyJet 9:40 LGW\",\"value\":\"£91\"}],\"summary\":\"Cheapest direct: Ryanair 07:10 from Stansted, £84.\",\"sources\":[{\"name\":\"Google Flights\",\"url\":\"https://www.google.com/travel/flights\"}],\"confidence\":\"checked\",\"private\":false}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

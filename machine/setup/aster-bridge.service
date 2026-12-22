@@ -1,0 +1,25 @@
+# Aster bridge: aster-api <-> OpenClaw on Aster's machine (design §6.5). Installed by machine-setup.sh.
+[Unit]
+Description=Aster bridge (aster-api <-> OpenClaw)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=aster-bridge
+EnvironmentFile=/etc/aster-bridge/bridge.env
+ExecStart=/opt/aster-bridge/venv/bin/python -m aster_bridge run
+WorkingDirectory=/opt/aster-bridge
+Restart=always
+RestartSec=5
+# Exit status 3 means the phone revoked this machine: stay stopped until it is paired again.
+RestartPreventExitStatus=3
+# /run/aster-bridge/busy tells the nightly updater a job is running (0755 so claw can see it).
+RuntimeDirectory=aster-bridge
+RuntimeDirectoryMode=0755
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/aster-bridge
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

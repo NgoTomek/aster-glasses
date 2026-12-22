@@ -1,0 +1,75 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_app_day",
+  "files": [
+    "tt_app_day.png"
+  ],
+  "tests": "one-day app screenshot: dated entries only, never a weekly pattern",
+  "issued": "2026-10-07",
+  "at": "2026-10-07T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "7 Oct"
+    ]
+  },
+  "schedule": {
+    "label": "Wed 7 Oct",
+    "label_contains": [
+      "7 Oct"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-10-07",
+    "valid_to": "2026-10-07",
+    "week1_monday": null,
+    "week1_source": null,
+    "weekly_pattern": false,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Discrete Mathematics",
+        "location": "Quay Building S-2.18",
+        "weeks": null,
+        "kind": "Lecture",
+        "dates": [
+          "2026-10-07"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "11:00",
+        "end": "13:00",
+        "title": "Machine Learning",
+        "location": "Harland Building N0.01",
+        "weeks": null,
+        "kind": "Lecture",
+        "dates": [
+          "2026-10-07"
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Careers Talk: Internships",
+        "location": "Harland Building LT3",
+        "weeks": null,
+        "kind": "Talk",
+        "dates": [
+          "2026-10-07"
+        ]
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

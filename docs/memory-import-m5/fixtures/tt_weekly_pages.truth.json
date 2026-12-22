@@ -1,0 +1,184 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_weekly_pages",
+  "files": [
+    "tt_weekly_pages.pdf"
+  ],
+  "tests": "12 dated week pages x 15 classes (180 occurrences) collapse to 16 weekly entries; truncated never set",
+  "issued": "2027-01-04",
+  "at": "2027-01-04T13:05:00+00:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Spring"
+    ]
+  },
+  "schedule": {
+    "label": "Spring term 2027 timetable",
+    "label_contains": [
+      "Spring",
+      "2027"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2027-01-11",
+    "valid_to": "2027-04-02",
+    "week1_monday": "2027-01-11",
+    "week1_source": "printed",
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Anatomy",
+        "location": "Medical School LT1",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Anatomy Dissection",
+        "location": "Medical School D2",
+        "weeks": "1-12",
+        "kind": "Practical"
+      },
+      {
+        "weekday": 1,
+        "start": "14:00",
+        "end": "15:00",
+        "title": "Physiology",
+        "location": "Medical School LT1",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Biochemistry",
+        "location": "Medical School LT2",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 2,
+        "start": "11:00",
+        "end": "12:00",
+        "title": "Clinical Skills",
+        "location": "Skills Centre 1.04",
+        "weeks": "1-12",
+        "kind": "Practical"
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Problem-Based Learning",
+        "location": "Medical School 3.12",
+        "weeks": "1-12",
+        "kind": "Seminar"
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Physiology",
+        "location": "Medical School LT1",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Pharmacology",
+        "location": "Medical School LT2",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 3,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Histology Lab",
+        "location": "Medical School 4.01",
+        "weeks": "1-6",
+        "kind": "Lab"
+      },
+      {
+        "weekday": 3,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Microbiology Lab",
+        "location": "Medical School 4.02",
+        "weeks": "7-12",
+        "kind": "Lab"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Anatomy",
+        "location": "Medical School LT1",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 4,
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Clinical Communication",
+        "location": "Skills Centre 2.01",
+        "weeks": "1-12",
+        "kind": "Workshop"
+      },
+      {
+        "weekday": 4,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Biochemistry",
+        "location": "Medical School LT2",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 5,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Pharmacology",
+        "location": "Medical School LT2",
+        "weeks": "1-12",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Problem-Based Learning",
+        "location": "Medical School 3.12",
+        "weeks": "1-12",
+        "kind": "Seminar"
+      },
+      {
+        "weekday": 5,
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Professionalism",
+        "location": "Medical School 3.14",
+        "weeks": "1-12",
+        "kind": "Seminar"
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

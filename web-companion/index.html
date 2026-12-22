@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>aster</title>
+<meta name="description" content="Aster, your glasses’ assistant: unlock your workspace and pair your glasses.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121512" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="aster-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <div id="offline-slot" role="status" aria-live="polite"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="aster, home"><span aria-hidden="true">aster</span><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 3C34 22 42 30 61 32 42 34 34 42 32 61 30 42 22 34 3 32 22 30 30 22 32 3Z"/></svg></a>
+    <span id="header-action"></span>
+  </header>
+  <main id="main" class="screen" tabindex="-1">
+    <div class="first-paint" aria-live="polite">
+      <hr class="hair">
+      <p class="meta opening">Opening your workspace…</p>
+      <noscript><p class="body">Aster needs JavaScript turned on in this browser.</p></noscript>
+    </div>
+  </main>
+  <footer id="footer" class="site-footer"></footer>
+</div>
+<dialog id="dialog" class="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-body">
+  <form method="dialog">
+    <h2 class="dialog-title" id="dialog-title"></h2>
+    <p class="body" id="dialog-body"></p>
+    <div class="acts">
+      <button class="text" value="cancel" id="dialog-cancel" autofocus>Cancel</button>
+      <button class="text danger" value="ok" id="dialog-ok"></button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

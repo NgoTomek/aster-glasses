@@ -1,0 +1,59 @@
+{
+  "about": "A prices job that goes well (design 4.11 flight_prices): a STEP and a FOUND line, a browser tool event, then a final whose ASTER_RESULT is the cheapest direct flight. Used by the local end-to-end (machine/tests/test_e2e_standin.py) and fit for a desk rehearsal.",
+  "on_create": [
+    {
+      "after_ms": 150,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "state": "delta",
+          "deltaText": "STEP: Google Flights · reading fares\nFOUND: £84 Ryanair 07:10 STN\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 250,
+      "send": {
+        "type": "event",
+        "event": "session.tool",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "ts": 0,
+          "data": {
+            "name": "browser"
+          }
+        }
+      }
+    },
+    {
+      "after_ms": 400,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 2,
+          "state": "final",
+          "stopReason": "end_turn",
+          "message": {
+            "role": "assistant",
+            "content": [
+              {
+                "type": "text",
+                "text": "FOUND: £91 easyJet 9:40 LGW\nASTER_RESULT {\"hero\":\"£84\",\"label\":\"Ryanair · Mon 2 Nov 07:10 STN\",\"rows\":[{\"label\":\"easyJet 9:40 LGW\",\"value\":\"£91\"}],\"summary\":\"Cheapest direct: Ryanair 07:10 from Stansted, £84.\",\"sources\":[{\"name\":\"Google Flights\",\"url\":\"https://www.google.com/travel/flights\"}],\"confidence\":\"checked\",\"private\":false}"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

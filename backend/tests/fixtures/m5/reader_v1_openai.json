@@ -1,0 +1,21 @@
+{
+ "id": "resp_fixture",
+ "status": "completed",
+ "model": "gpt-5.6-luna",
+ "output": [
+  {
+   "type": "reasoning",
+   "summary": []
+  },
+  {
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "output_text",
+     "text": "{\"doc\": {\"ti\": \"Autumn term 2026 timetable\", \"kg\": \"timetable\", \"su\": \"Weekly class timetable for Autumn term 2026, Computer Science year 2, weeks 1-11.\", \"q\": \"ok\", \"lang\": \"en\"}, \"facts\": [{\"x\": \"Studies Computer Science at Northbridge University\", \"k\": \"fact\", \"p\": null, \"w\": null, \"ev\": \"BSc Computer Science\", \"r\": null}], \"sch\": {\"lb\": \"Autumn term 2026 timetable\", \"kd\": \"classes\", \"tz\": null, \"vf\": \"2026-09-28\", \"vt\": \"2026-12-11\", \"w1\": \"2026-09-28\", \"w1s\": \"printed\", \"wkd\": [], \"cyc\": null, \"ex\": [], \"rr\": null, \"wp\": true, \"tr\": false, \"en\": [{\"wd\": 1, \"s\": \"09:00\", \"e\": \"11:00\", \"t\": \"Algorithms and Data Structures\", \"st\": \"Algorithms\", \"k\": \"Lecture\", \"loc\": \"Harland Building S2.01\", \"g\": null, \"wk\": \"Wks 1\\u20135, 7\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Algorithms and Data  09:00-11:00\"}, {\"wd\": 1, \"s\": \"14:00\", \"e\": \"15:00\", \"t\": \"Algorithms Tutorial\", \"st\": null, \"k\": \"Tutorial\", \"loc\": \"Quay Building K0.18\", \"g\": null, \"wk\": \"Wks 2\\u20135, 7\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Algorithms Tutorial 14:00-15:00\"}, {\"wd\": 2, \"s\": \"10:00\", \"e\": \"12:00\", \"t\": \"Computer Systems\", \"st\": null, \"k\": \"Lecture\", \"loc\": \"Mercer Hall 1.70\", \"g\": null, \"wk\": \"Wks 1\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Computer Systems 10:00-12:00\"}, {\"wd\": 2, \"s\": \"13:00\", \"e\": \"15:00\", \"t\": \"Computer Systems Lab\", \"st\": null, \"k\": \"Lab\", \"loc\": \"Harland Building 6.10\", \"g\": null, \"wk\": \"Wks 1\\u20135, 7\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Computer Systems Lab 13:00-15:00\"}, {\"wd\": 3, \"s\": \"09:00\", \"e\": \"10:00\", \"t\": \"Discrete Mathematics\", \"st\": null, \"k\": \"Lecture\", \"loc\": \"Quay Building S-2.18\", \"g\": null, \"wk\": \"Wks 1\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Discrete Mathematics 09:00-10:00\"}, {\"wd\": 3, \"s\": \"11:00\", \"e\": \"13:00\", \"t\": \"Machine Learning\", \"st\": null, \"k\": \"Lecture\", \"loc\": \"Harland Building N0.01\", \"g\": null, \"wk\": \"Wks 1\\u20135, 7\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": false, \"ev\": \"Machine Learning 11:00-13:00\"}, {\"wd\": 4, \"s\": \"12:00\", \"e\": \"13:00\", \"t\": \"Discrete Mathematics - Seminar\", \"st\": \"Discrete Maths Sem\", \"k\": \"Seminar\", \"loc\": \"Mercer Hall 2.40\", \"g\": null, \"wk\": \"Wks 2\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Discrete Mathematics 12:00-13:00\"}, {\"wd\": 4, \"s\": \"15:00\", \"e\": \"17:00\", \"t\": \"Software Engineering Group Project\", \"st\": \"SE Group Project\", \"k\": \"Workshop\", \"loc\": \"Harland Building 4.04\", \"g\": null, \"wk\": \"Wks 1\\u20135, 7\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Software Engineering 15:00-17:00\"}, {\"wd\": 5, \"s\": \"10:00\", \"e\": \"11:00\", \"t\": \"Machine Learning Lab\", \"st\": null, \"k\": \"Lab\", \"loc\": \"Harland Building 6.01\", \"g\": null, \"wk\": \"Wks 3\\u20135, 7\\u201311\", \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": \"Machine Learning Lab 10:00-11:00\"}, {\"wd\": 5, \"s\": \"16:00\", \"e\": \"17:00\", \"t\": \"Library induction\", \"st\": null, \"k\": null, \"loc\": \"Main Library\", \"g\": null, \"wk\": null, \"cs\": null, \"dr\": null, \"dt\": null, \"tp\": true, \"ev\": null}]}}"
+    }
+   ]
+  }
+ ]
+}

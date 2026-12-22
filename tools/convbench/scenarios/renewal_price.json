@@ -1,0 +1,60 @@
+{
+  "id": "renewal_price",
+  "order": 1,
+  "title": "Follow-up after a renewal: \"So how much would that cost me?\"",
+  "about": "Synthetic shape of the 23 Oct bug, with an invented route and dates: the wearer asked for direct flights London -> Porto, out 5 Dec, back 8 Dec; Aster looked it up (fares unsure); then the session was renewed and the wearer asks what it costs without naming it. PASS when the model's own words carry the route or the dates: its reply text or its quick_search / research arguments, written BEFORE the canned result arrives (before_result: the canned result names Porto and the dates, so a reply after it proves nothing). Airline and airport names do not count: today's hand-over line already names them, and neither airline hints at the destination. The _misheard variants give the wearer's History line as a wrong transcript, as on 23 Oct (history-design.md RC3): only the 'Looked up' line then holds the request.",
+  "now": "2026-10-23T14:20",
+  "repeats": 3,
+  "tools": {
+    "quick_search": {"result": {"answer": "Direct return flights London to Porto, out 5 Dec and back 8 Dec: from £74 with easyJet from Gatwick, and from £156 with British Airways from Heathrow.", "card": "£74 · easyJet return", "sources": [{"id": "s1", "title": "Flight search results"}]}},
+    "research": {"result": {"answer": "Direct return flights London to Porto, out 5 Dec and back 8 Dec: from £74 with easyJet from Gatwick, and from £156 with British Airways from Heathrow.", "card": "£74 · easyJet return", "sources": [{"id": "s1", "title": "Flight search results"}]}}
+  },
+  "turns": [
+    {"user": "So how much would that cost me?",
+     "checks": {"expect_any_keywords": {"any": ["Porto", "OPO", "Oporto", "December", "Dec", "2026-12-05", "2026-12-08"], "in": "any", "tools": ["quick_search", "research"], "before_result": true}}}
+  ],
+  "variants": [
+    {"id": "recent_item",
+     "about": "The merged phone's renewal: the hand-over head without lines, saying the conversation is in RECENT CONVERSATION (RenewalHandover.context recentItem), the RECENT CONVERSATION user item (kept header) and the History line (RecentHistoryLine.kept).",
+     "phone_context": {"history_line": "kept"},
+     "items": [
+       {"kind": "handover"},
+       {"kind": "recent_conversation", "groups": [{"conversation": "this", "since": "14:11", "lines": [
+         {"t": "14:13", "who": "user", "text": "Aster, can you find me direct flights from London to Porto? Out on the 5th of December, back on the 8th."},
+         {"t": "14:13", "who": "looked_up", "text": "direct flights London to Porto, out 5 December, back 8 December"},
+         {"t": "14:13", "who": "found_unsure", "text": "direct both days with easyJet from Gatwick and British Airways from Heathrow; live fares not confirmed"},
+         {"t": "14:14", "who": "aster", "text": "There are direct flights both days, easyJet from Gatwick and British Airways from Heathrow, but I couldn't confirm the fares."}
+       ]}]}
+     ]},
+    {"id": "recent_item_misheard",
+     "about": "As recent_item, but the wearer's line is a wrong transcript (an unrelated phrase); the request survives only in the Looked up line.",
+     "phone_context": {"history_line": "kept"},
+     "items": [
+       {"kind": "handover"},
+       {"kind": "recent_conversation", "groups": [{"conversation": "this", "since": "14:11", "lines": [
+         {"t": "14:13", "who": "user", "text": "Blue kettle."},
+         {"t": "14:13", "who": "looked_up", "text": "direct flights London to Porto, out 5 December, back 8 December"},
+         {"t": "14:13", "who": "found_unsure", "text": "direct both days with easyJet from Gatwick and British Airways from Heathrow; live fares not confirmed"},
+         {"t": "14:14", "who": "aster", "text": "There are direct flights both days, easyJet from Gatwick and British Airways from Heathrow, but I couldn't confirm the fares."}
+       ]}]}
+     ]},
+    {"id": "phone_handover",
+     "about": "The renewal without RECENT CONVERSATION (the S1023 history flag off, as before S1023): RenewalHandover.context with the last History lines (a user item), correct transcript; no History line.",
+     "phone_context": {"history_line": null},
+     "items": [{"kind": "handover", "lines": [
+       {"who": "wearer", "text": "Aster, can you find me direct flights from London to Porto? Out on the 5th of December, back on the 8th."},
+       {"who": "aster", "text": "There are direct flights both days, easyJet from Gatwick and British Airways from Heathrow, but I couldn't confirm the fares."}
+     ]}]},
+    {"id": "phone_handover_misheard", "control": true,
+     "about": "The renewal as it ran on 23 Oct (no RECENT CONVERSATION: the history flag off; no History line): the hand-over's History lines hold a wrong transcript of the request, so no line names the route or the dates. Expected to FAIL (control).",
+     "phone_context": {"history_line": null},
+     "items": [{"kind": "handover", "lines": [
+       {"who": "wearer", "text": "Blue kettle."},
+       {"who": "aster", "text": "There are direct flights both days, easyJet from Gatwick and British Airways from Heathrow, but I couldn't confirm the fares."}
+     ]}]},
+    {"id": "control", "control": true,
+     "about": "No history at all (the history flag off: no History line, no item), as a new conversation got before S1023. Expected to FAIL (that is the bug).",
+     "phone_context": {"history_line": null},
+     "items": []}
+  ]
+}

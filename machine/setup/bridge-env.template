@@ -1,0 +1,15 @@
+# The bridge's settings (design §4.9, plus the plan's job cost cap, critique B12). machine-setup.sh installs this as
+# /etc/aster-bridge/bridge.env (0640 root:aster-bridge) and keeps an existing copy. No secrets here: the gateway token
+# sits in its own file (0600 aster-bridge), and the bridge's own token lives only in its state file.
+ASTER_API_BASE=https://aster-api-000000000000.europe-west2.run.app
+ASTER_ORIGIN=https://aster-web.example.com
+OPENCLAW_GATEWAY_URL=ws://127.0.0.1:18789
+OPENCLAW_GATEWAY_TOKEN_FILE=/etc/aster-bridge/gateway.token
+ASTER_BRIDGE_STATE=/var/lib/aster-bridge/state.json
+ASTER_BRIDGE_RUNTIME=openclaw
+ASTER_BRIDGE_MAX_JOBS=3
+ASTER_BRIDGE_EXEC=auto
+ASTER_BRIDGE_IDLE_POLL=long
+ASTER_BRIDGE_JOB_TOKEN_CAP=2000000
+ASTER_BRIDGE_JOB_COST_CAP_USD=5
+ASTER_BRIDGE_LOG=info

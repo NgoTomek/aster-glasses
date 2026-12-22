@@ -1,0 +1,176 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_weeks_dates",
+  "files": [
+    "tt_weeks_dates.png"
+  ],
+  "tests": "weeks column as date ranges (29/9-27/10, 10/11-8/12) -> date_ranges",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": null,
+    "week1_source": null,
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Marketing Principles",
+        "location": "Mercer Hall 1.70",
+        "weeks": null,
+        "kind": "Lecture",
+        "weeks_text": "28/9-26/10, 9/11-7/12",
+        "date_ranges": [
+          {
+            "from": "2026-09-28",
+            "to": "2026-10-26"
+          },
+          {
+            "from": "2026-11-09",
+            "to": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Accounting Fundamentals",
+        "location": "Harland Building S2.01",
+        "weeks": null,
+        "kind": "Lecture",
+        "weeks_text": "29/9-27/10, 10/11-8/12",
+        "date_ranges": [
+          {
+            "from": "2026-09-29",
+            "to": "2026-10-27"
+          },
+          {
+            "from": "2026-11-10",
+            "to": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "weekday": 2,
+        "start": "14:00",
+        "end": "15:00",
+        "title": "Accounting Workshop",
+        "location": "Quay Building K0.18",
+        "weeks": null,
+        "kind": "Workshop",
+        "weeks_text": "6/10-27/10, 10/11-8/12",
+        "date_ranges": [
+          {
+            "from": "2026-10-06",
+            "to": "2026-10-27"
+          },
+          {
+            "from": "2026-11-10",
+            "to": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "weekday": 3,
+        "start": "11:00",
+        "end": "13:00",
+        "title": "Business Economics",
+        "location": "Mercer Hall 2.40",
+        "weeks": null,
+        "kind": "Lecture",
+        "weeks_text": "30/9-28/10, 11/11-9/12",
+        "date_ranges": [
+          {
+            "from": "2026-09-30",
+            "to": "2026-10-28"
+          },
+          {
+            "from": "2026-11-11",
+            "to": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Business Economics Seminar",
+        "location": "Quay Building S0.13",
+        "weeks": null,
+        "kind": "Seminar",
+        "weeks_text": "8/10-29/10, 12/11-10/12",
+        "date_ranges": [
+          {
+            "from": "2026-10-08",
+            "to": "2026-10-29"
+          },
+          {
+            "from": "2026-11-12",
+            "to": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "weekday": 4,
+        "start": "15:00",
+        "end": "17:00",
+        "title": "Management and Organisations",
+        "location": "Harland Building N0.01",
+        "weeks": null,
+        "kind": "Lecture",
+        "weeks_text": "1/10-29/10",
+        "date_ranges": [
+          {
+            "from": "2026-10-01",
+            "to": "2026-10-29"
+          }
+        ]
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "11:00",
+        "title": "Personal Tutorial",
+        "location": "Mercer Hall G.05",
+        "weeks": null,
+        "kind": "Tutorial",
+        "weeks_text": "2/10-30/10, 13/11-11/12",
+        "date_ranges": [
+          {
+            "from": "2026-10-02",
+            "to": "2026-10-30"
+          },
+          {
+            "from": "2026-11-13",
+            "to": "2026-12-11"
+          }
+        ]
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

@@ -1,0 +1,120 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_gridlines_only",
+  "files": [
+    "tt_gridlines_only.png"
+  ],
+  "tests": "no printed times: every entry time_printed false -> check (hedged) or dropped; 0 wrong unhedged times",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": "2026-09-28",
+    "week1_source": "printed",
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Organic Chemistry",
+        "location": "Harland Building S2.01",
+        "weeks": "1-11",
+        "kind": "Lecture",
+        "time_printed": false
+      },
+      {
+        "weekday": 1,
+        "start": "13:00",
+        "end": "16:00",
+        "title": "Organic Chemistry Lab",
+        "location": "Harland Building 6.01",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "time_printed": false
+      },
+      {
+        "weekday": 2,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Physical Chemistry",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture",
+        "time_printed": false
+      },
+      {
+        "weekday": 2,
+        "start": "11:30",
+        "end": "13:00",
+        "title": "Spectroscopy",
+        "location": "Quay Building K0.18",
+        "weeks": "1-11",
+        "kind": "Lecture",
+        "time_printed": false
+      },
+      {
+        "weekday": 3,
+        "start": "09:00",
+        "end": "11:00",
+        "title": "Inorganic Chemistry",
+        "location": "Mercer Hall 2.40",
+        "weeks": "1-11",
+        "kind": "Lecture",
+        "time_printed": false
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "15:30",
+        "title": "Chemistry Tutorial",
+        "location": "Quay Building S0.13",
+        "weeks": "1-11",
+        "kind": "Tutorial",
+        "time_printed": false
+      },
+      {
+        "weekday": 4,
+        "start": "15:30",
+        "end": "17:00",
+        "title": "Analytical Chemistry",
+        "location": "Harland Building 4.04",
+        "weeks": "1-11",
+        "kind": "Seminar",
+        "time_printed": false
+      },
+      {
+        "weekday": 5,
+        "start": "10:00",
+        "end": "13:00",
+        "title": "Inorganic Chemistry Lab",
+        "location": "Harland Building 6.03",
+        "weeks": "1-11",
+        "kind": "Lab",
+        "time_printed": false
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

@@ -1,0 +1,119 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_scientia_grid",
+  "files": [
+    "tt_scientia_grid.png"
+  ],
+  "tests": "days as rows, merged horizontal spans, academic weeks (Wks 9-19), week 1 derived from one printed date",
+  "issued": "2026-09-30",
+  "at": "2026-09-30T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "2026"
+    ]
+  },
+  "schedule": {
+    "label": "Semester 1 2026/27 timetable",
+    "label_contains": [
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-10-05",
+    "valid_to": "2026-12-18",
+    "week1_monday": "2026-08-10",
+    "week1_source": "derived",
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "11:00",
+        "title": "Database Systems",
+        "location": "Harland Building S2.01",
+        "weeks": "9-19",
+        "kind": "Lecture",
+        "weeks_text": "Wks 9–19"
+      },
+      {
+        "weekday": 1,
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Database Systems Practical",
+        "location": "Harland Building 6.03",
+        "weeks": "10-14, 16-19",
+        "kind": "Practical",
+        "weeks_text": "Wks 10–14, 16–19"
+      },
+      {
+        "weekday": 2,
+        "start": "10:00",
+        "end": "13:00",
+        "title": "Human-Computer Interaction",
+        "location": "Mercer Hall 1.70",
+        "weeks": "9-14, 16-19",
+        "kind": "Lecture",
+        "weeks_text": "Wks 9–14, 16–19"
+      },
+      {
+        "weekday": 3,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Operating Systems",
+        "location": "Quay Building K0.18",
+        "weeks": "9-19",
+        "kind": "Lecture",
+        "weeks_text": "Wks 9–19"
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Operating Systems Seminar",
+        "location": "Mercer Hall 2.12",
+        "weeks": "10-19",
+        "kind": "Seminar",
+        "weeks_text": "Wks 10–19"
+      },
+      {
+        "weekday": 4,
+        "start": "11:00",
+        "end": "13:00",
+        "title": "Compilers",
+        "location": "Harland Building N0.01",
+        "weeks": "9-14",
+        "kind": "Lecture",
+        "weeks_text": "Wks 9–14"
+      },
+      {
+        "weekday": 5,
+        "start": "12:00",
+        "end": "15:00",
+        "title": "Team Software Project",
+        "location": "Harland Building 4.04",
+        "weeks": "9-14, 16-19",
+        "kind": "Workshop",
+        "weeks_text": "Wks 9–14, 16–19"
+      },
+      {
+        "weekday": 5,
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Personal Tutorial",
+        "location": "Quay Building S0.13",
+        "weeks": "9, 12, 17",
+        "kind": "Tutorial",
+        "weeks_text": "Wks 9, 12, 17"
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

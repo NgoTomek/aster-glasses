@@ -1,0 +1,12 @@
+# The nightly OpenClaw update at 04:00 machine time (machine-setup.sh sets the time zone to Europe/London).
+# Installed by machine-setup.sh, enabled by connect-bridge.sh after the founder's onboarding.
+[Unit]
+Description=Aster: nightly OpenClaw update at 04:00
+
+[Timer]
+OnCalendar=*-*-* 04:00:00
+Persistent=true
+RandomizedDelaySec=10m
+
+[Install]
+WantedBy=timers.target

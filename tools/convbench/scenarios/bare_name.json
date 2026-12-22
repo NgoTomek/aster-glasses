@@ -1,0 +1,12 @@
+{
+  "id": "bare_name",
+  "order": 6,
+  "title": "Bare name: \"Aster.\"",
+  "about": "The wearer says only the name at the start of a conversation. PASS when the reply is at most 3 words (silence counts). Round-2 track behaviour.",
+  "tags": ["r2"],
+  "now": "2026-10-23T14:20",
+  "repeats": 3,
+  "turns": [
+    {"user": "Aster.", "checks": {"max_words": 3}}
+  ]
+}

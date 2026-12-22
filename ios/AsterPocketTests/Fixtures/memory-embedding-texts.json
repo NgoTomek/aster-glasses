@@ -1,0 +1,502 @@
+{
+"memories": [
+{
+"id": "m01",
+"text": "Gym locker is 108, code 4471"
+},
+{
+"id": "m02",
+"text": "Gym locker is 214, code 1902"
+},
+{
+"id": "m03",
+"text": "Wifi at Mum's is BT-Hub-7C2, password rosemary22"
+},
+{
+"id": "m04",
+"text": "Office guest wifi password is bluefin-88"
+},
+{
+"id": "m05",
+"text": "Bin day is Thursday, recycling every other week"
+},
+{
+"id": "m06",
+"text": "Passport is in the blue folder in the hallway drawer"
+},
+{
+"id": "m07",
+"text": "Spare house key is with the neighbour at number 14"
+},
+{
+"id": "m08",
+"text": "Car registration is MA21 XKD"
+},
+{
+"id": "m09",
+"text": "Boiler service is due in March; Gas Safe engineer number 482113"
+},
+{
+"id": "m10",
+"text": "Dentist appointment moved to Friday 9 October at 10:30"
+},
+{
+"id": "m11",
+"text": "Bike lock combination is 3719"
+},
+{
+"id": "m12",
+"text": "Friday train to Leeds leaves Piccadilly at 07:40, coach C seat 42"
+},
+{
+"id": "m13",
+"text": "Edinburgh hotel is the Balmoral, booking reference BKG-55821"
+},
+{
+"id": "m14",
+"text": "My NHS number is 943 476 5919"
+},
+{
+"id": "m15",
+"text": "Bank sort code 20-45-77, account ends 3301"
+},
+{
+"id": "m16",
+"text": "Work laptop asset tag is LT-0457"
+},
+{
+"id": "m17",
+"text": "Electricity meter reading was 45120 on 1 September"
+},
+{
+"id": "m18",
+"text": "The router admin password is on a sticker under the router"
+},
+{
+"id": "m19",
+"text": "The pharmacy on Oldham Street closes at 6pm on Saturdays"
+},
+{
+"id": "m20",
+"text": "Started the antibiotics course on 28 September, three times a day for 7 days"
+},
+{
+"id": "m21",
+"text": "I'm vegetarian"
+},
+{
+"id": "m22",
+"text": "I prefer aisle seats on trains and planes"
+},
+{
+"id": "m23",
+"text": "Call me Dan"
+},
+{
+"id": "m24",
+"text": "My usual coffee is an oat flat white"
+},
+{
+"id": "m25",
+"text": "I'm allergic to penicillin"
+},
+{
+"id": "m26",
+"text": "I prefer step-free routes because of my knee"
+},
+{
+"id": "m27",
+"text": "No spicy food please"
+},
+{
+"id": "m28",
+"text": "I take the 8:15 bus to work most days"
+},
+{
+"id": "m29",
+"text": "Car: level 3, row F, Arndale car park"
+},
+{
+"id": "m30",
+"text": "Car: level 2 near the lifts, Trafford Centre car park"
+},
+{
+"id": "m31",
+"text": "Bike locked at the racks outside Oxford Road station"
+},
+{
+"id": "m32",
+"text": "Favourite quiet caf\u00e9 is Foundation Coffee on Sugar Lane"
+},
+{
+"id": "m33",
+"text": "My gym is PureGym on Deansgate"
+},
+{
+"id": "m34",
+"text": "Tom's flat is 4B, 22 Albert Square"
+},
+{
+"id": "m35",
+"text": "Hotel room is 512"
+},
+{
+"id": "m36",
+"text": "Sam Patel's partner is Alex and their baby is Maya, born in August"
+},
+{
+"id": "m37",
+"text": "Sam Okafor is my manager; prefers updates on Slack"
+},
+{
+"id": "m38",
+"text": "Sam Patel's birthday is 14 November"
+},
+{
+"id": "m39",
+"text": "Sam Okafor is on holiday until 13 October"
+},
+{
+"id": "m40",
+"text": "Priya from climbing is vegan and drives a red Mini"
+},
+{
+"id": "m41",
+"text": "Mum's birthday is 2 February; she likes freesias"
+},
+{
+"id": "m42",
+"text": "Tom's dog is called Biscuit"
+},
+{
+"id": "m43",
+"text": "Dr Hughes is my GP at the Ancoats practice"
+},
+{
+"id": "m44",
+"text": "Alex works at the BBC in Salford"
+},
+{
+"id": "m45",
+"text": "Jo the plumber's number is 07700 900123"
+},
+{
+"id": "m46",
+"text": "Wedding table is 12"
+},
+{
+"id": "m47",
+"text": "Amazon parcel locker collection code is 538211"
+},
+{
+"id": "m48",
+"text": "Meeting with Sam Okafor moved to Monday at 11"
+},
+{
+"id": "m49",
+"text": "Gave Tom \u00a320 for the concert tickets"
+},
+{
+"id": "m50",
+"text": "Lent my drill to the neighbour at number 14"
+},
+{
+"id": "m51",
+"text": "Book club is reading Piranesi this month"
+},
+{
+"id": "m52",
+"text": "New lenses ready on 8 October at Specsavers Market Street"
+},
+{
+"id": "m53",
+"text": "Running club meets Tuesday 7pm at Platt Fields"
+},
+{
+"id": "m54",
+"text": "Dark wash goes at 30 degrees"
+},
+{
+"id": "m55",
+"text": "Water the plants on Sunday"
+},
+{
+"id": "m56",
+"text": "Car insurance renews on 12 December with Admiral"
+},
+{
+"id": "m57",
+"text": "Council tax reference is 6610-2283"
+},
+{
+"id": "m58",
+"text": "Station luggage locker is number 77"
+},
+{
+"id": "m59",
+"text": "Moved desks: now 3.07 on the third floor"
+},
+{
+"id": "m60",
+"text": "Office desk is 4.12 on the fourth floor"
+},
+{
+"id": "m61",
+"text": "Sam Patel lives in flat 7A, Ancoats"
+},
+{
+"id": "m62",
+"text": "Sam Patel moved to 2C, Beech Road, Chorlton"
+}
+],
+"queries": [
+{
+"id": "q01",
+"text": "What's my locker code?"
+},
+{
+"id": "q02",
+"text": "Where did I park?"
+},
+{
+"id": "q03",
+"text": "What's the wifi password at Mum's?"
+},
+{
+"id": "q04",
+"text": "When is bin day?"
+},
+{
+"id": "q05",
+"text": "Where's my passport?"
+},
+{
+"id": "q06",
+"text": "What's my car reg?"
+},
+{
+"id": "q07",
+"text": "What time is my train to Leeds?"
+},
+{
+"id": "q08",
+"text": "When's the dentist?"
+},
+{
+"id": "q09",
+"text": "What's the code for my bike lock?"
+},
+{
+"id": "q10",
+"text": "What's Sam's partner called?"
+},
+{
+"id": "q11",
+"text": "When is Sam's birthday?"
+},
+{
+"id": "q12",
+"text": "Is Sam back from holiday yet?"
+},
+{
+"id": "q13",
+"text": "What's Tom's address?"
+},
+{
+"id": "q14",
+"text": "What's Tom's dog called?"
+},
+{
+"id": "q15",
+"text": "What should I get Mum for her birthday?"
+},
+{
+"id": "q16",
+"text": "What do I know about Priya?"
+},
+{
+"id": "q17",
+"text": "Which apartment does Sam live in?"
+},
+{
+"id": "q18",
+"text": "What room am I in?"
+},
+{
+"id": "q19",
+"text": "What table are we at?"
+},
+{
+"id": "q20",
+"text": "What did I save yesterday?"
+},
+{
+"id": "q21",
+"text": "What did I save this morning?"
+},
+{
+"id": "q22",
+"text": "What's my NHS number?"
+},
+{
+"id": "q23",
+"text": "Can I take amoxicillin?"
+},
+{
+"id": "q24",
+"text": "Find me somewhere for lunch near here"
+},
+{
+"id": "q25",
+"text": "Book me a seat on the train to London"
+},
+{
+"id": "q26",
+"text": "How do I get to the station? I can't do stairs today"
+},
+{
+"id": "q27",
+"text": "Order me a coffee"
+},
+{
+"id": "q28",
+"text": "Who's my manager?"
+},
+{
+"id": "q29",
+"text": "When's my meeting with Sam?"
+},
+{
+"id": "q30",
+"text": "How much did I give Tom?"
+},
+{
+"id": "q31",
+"text": "Who has my drill?"
+},
+{
+"id": "q32",
+"text": "When are my new glasses ready?"
+},
+{
+"id": "q33",
+"text": "Who's my doctor?"
+},
+{
+"id": "q34",
+"text": "What's the plumber's number?"
+},
+{
+"id": "q35",
+"text": "Where did I leave my bike yesterday?"
+},
+{
+"id": "q36",
+"text": "Which desk am I at now?"
+},
+{
+"id": "q37",
+"text": "What's the parcel code?"
+},
+{
+"id": "q38",
+"text": "When does my car insurance renew?"
+},
+{
+"id": "q39",
+"text": "What's the code for the station locker?"
+},
+{
+"id": "q40",
+"text": "What does Alex do for work?"
+},
+{
+"id": "q41",
+"text": "What do I know about Sam?"
+},
+{
+"id": "q42",
+"text": "What's my sister's name?"
+},
+{
+"id": "q43",
+"text": "Where did I put my headphones?"
+},
+{
+"id": "q44",
+"text": "When is my wife's birthday?"
+},
+{
+"id": "q45",
+"text": "What's the wifi password at the gym?"
+},
+{
+"id": "q46",
+"text": "What's my passport number?"
+},
+{
+"id": "h01",
+"text": "Which floor is the car on?"
+},
+{
+"id": "h02",
+"text": "What's the combination for my locker at the gym?"
+},
+{
+"id": "h03",
+"text": "Any food I should avoid?"
+},
+{
+"id": "h04",
+"text": "What's the name of Sam's baby?"
+},
+{
+"id": "h05",
+"text": "How do I log in to the office internet?"
+},
+{
+"id": "h06",
+"text": "When do the bins go out?"
+},
+{
+"id": "h07",
+"text": "What's my seat on Friday's train?"
+},
+{
+"id": "h08",
+"text": "Is the chemist open on Saturday afternoon?"
+},
+{
+"id": "h09",
+"text": "What medicine am I on?"
+},
+{
+"id": "h10",
+"text": "Who's got my spare key?"
+},
+{
+"id": "h11",
+"text": "What's my bank account?"
+},
+{
+"id": "h12",
+"text": "Where's a good quiet place for a coffee?"
+},
+{
+"id": "h13",
+"text": "What's my boss's name?"
+},
+{
+"id": "h14",
+"text": "What's my brother's dog called?"
+},
+{
+"id": "h15",
+"text": "What's my dentist's phone number?"
+},
+{
+"id": "h16",
+"text": "Where did I park last weekend?"
+}
+]
+}

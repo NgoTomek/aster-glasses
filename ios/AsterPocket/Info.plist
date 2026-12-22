@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Aster Pocket</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+
+	<!-- URL scheme: Meta AI app calls back into asterpocket:// after registration / permission flows. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>asterpocket</string>
+			</array>
+		</dict>
+	</array>
+
+	<!-- Meta Wearables Device Access Toolkit. Empty MetaAppID / ClientToken = Developer Mode (no attestation). -->
+	<key>MWDAT</key>
+	<dict>
+		<key>AppLinkURLScheme</key>
+		<string>asterpocket://</string>
+		<key>MetaAppID</key>
+		<string></string>
+		<key>ClientToken</key>
+		<string></string>
+		<key>TeamID</key>
+		<string>$(DEVELOPMENT_TEAM)</string>
+	</dict>
+
+	<!-- Live Activity: the mic indicator on the Lock Screen / Dynamic Island (LENS_EXPERIENCE.md §11.3). -->
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>bluetooth-central</string>
+		<string>bluetooth-peripheral</string>
+		<string>external-accessory</string>
+		<string>processing</string>
+	</array>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>app.aster.pocket.maintenance</string>
+	</array>
+	<key>UISupportedExternalAccessoryProtocols</key>
+	<array>
+		<string>com.meta.ar.wearable</string>
+	</array>
+
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Aster listens through your glasses or phone microphone while a voice session is running, so it can answer you.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Aster uses Bluetooth to connect to your Meta glasses and show cards on the lens.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Aster doesn't use your iPhone's camera. When you ask, it takes one photo with your glasses camera, using the permission you give in Meta AI.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Aster uses your location on this iPhone for Nearby answers (only your city name is sent to Aster, so answers about "near here" make sense) and, with Time to leave on, to work out travel time to your next event with Apple Maps and TfL.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>With Time to leave on, Aster can check travel time to your next event while your iPhone is locked in your pocket, for example during a glasses conversation, so the leave time on the lens and in alerts stays right. Your location never goes to Aster's server.</string>
+	<key>NSLocationTemporaryUsageDescriptionDictionary</key>
+	<dict>
+		<key>LeaveNow</key>
+		<string>Time to leave needs your precise location to work out walking time to your next event.</string>
+	</dict>
+	<key>NSMotionUsageDescription</key>
+	<string>Aster uses motion to choose the lens layout: the whole lens when you are still, the top kept clear while you walk. Motion stays on this iPhone.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Aster shows your next events on the glasses lens and adds events you ask it to add from what you're looking at. During a voice conversation, event titles, times and places are also sent to the voice model (OpenAI) so Aster can answer questions about your day.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Aster shows your next events on the glasses lens and adds events you ask it to add from what you're looking at. During a voice conversation, event titles, times and places are also sent to the voice model (OpenAI) so Aster can answer questions about your day.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Aster adds the reminders you ask for from what you're looking at with your glasses.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>While you record a voice memo, Aster listens on this iPhone for "stop recording" (this listening sends no audio anywhere), so you can stop it by voice. If you turn it on, it also transcribes your voice memos on this iPhone; the transcript is then sent to Aster's server to be summarised.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Aster asks for Face ID before it forgets everything it remembers, so nobody else can wipe your memory.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Aster uses the local network to reach your glasses over Wi-Fi and, if you choose, a development server on your network.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_bonjour._tcp</string>
+	</array>
+
+	<!-- ATS: HTTPS everywhere; plain HTTP only to local-network hosts (LAN dev server). -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+</dict>
+</plist>

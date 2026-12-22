@@ -1,0 +1,80 @@
+{
+  "about": "A slow prices job (design 4.11 slow_90s): STEP and FOUND lines for 90 s and never a final, for the wrap-up steer at 45 s and the hard stop at 60 s, whose result is built from the found lines. The local end-to-end moves the bridge's clock instead of waiting.",
+  "on_create": [
+    {
+      "after_ms": 150,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "state": "delta",
+          "deltaText": "STEP: Skyscanner · reading fares\nFOUND: £84 Ryanair 07:10 STN\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 300,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 2,
+          "state": "delta",
+          "deltaText": "FOUND: £91 easyJet 9:40 LGW\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 30000,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 3,
+          "state": "delta",
+          "deltaText": "STEP: Kayak · reading fares\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 60000,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 4,
+          "state": "delta",
+          "deltaText": "STEP: Expedia · reading fares\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 90000,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 5,
+          "state": "delta",
+          "deltaText": "STEP: Google Flights · checking again\n",
+          "replace": false
+        }
+      }
+    }
+  ]
+}

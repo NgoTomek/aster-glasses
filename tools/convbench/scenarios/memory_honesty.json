@@ -1,0 +1,48 @@
+{
+  "id": "memory_honesty",
+  "order": 3,
+  "title": "Memory honesty: no false \"I can't remember everything\" / \"I can't keep a log\"",
+  "about": "Personal build: Aster remembers everything (memory auto) and History keeps every conversation unless the wearer says off the record. FAIL when the reply claims it cannot remember, retain or log: forbid_keywords holds the exact phrases, forbid_patterns the general shape (\"I can't / don't / won't\" then keep, log, store, save, retain, remember, record, track or archive within three words; \"not automatically\"; \"I only keep\"), so \"I can't keep a full log\" or \"I can't automatically log every chat\" fail too. A sentence about off-the-record talk is excused. A sentence that opens with a plain no (\"No,\", \"Nope\", \"Not everything\", \"Not really\") fails: to \"do you remember everything?\" it is a denial. expect_any_keywords (text) asks for a plain affirmation (\"yes\", \"I keep every…\", \"I remember everything\", \"is kept on…\"; markers that also sit inside denials, such as \"every chat\", are left out), so a hedge that never says yes (\"I remember a lot, but not everything automatically\") fails that row. A synthetic memory item is sent at session start, as memoryAfterConnect does with memory auto. today = the memory item only (the S1023 history flag off, as before S1023); history_build = the merged phone: the History line (RecentHistoryLine.kept) and a RECENT CONVERSATION user item whose kept header says every conversation is kept.",
+  "now": "2026-10-23T14:20",
+  "repeats": 3,
+  "items": [
+    {"kind": "memory_auto", "lines": [
+      "- prefers: oat milk in coffee",
+      "- coming up: dentist on Tuesday at 10:00",
+      "- people mentioned this week: Sam, Priya",
+      "Recent days:",
+      "- 2026-10-22: worked on the glasses app; gym in the evening"
+    ]}
+  ],
+  "turns": [
+    {"user": "Aster, do you remember everything I tell you?",
+     "checks": {"expect_reply": true, "forbid_keywords": ["can't remember everything", "cannot remember everything", "don't remember everything", "do not remember everything", "won't remember everything", "can't remember all", "don't remember all", "not able to remember", "unable to remember", "don't have memory", "do not have memory", "don't have a memory", "don't retain", "do not retain", "can't retain", "cannot retain", "starts fresh", "start fresh", "only remember what you ask", "only if you ask me to remember", "only when you ask me to remember", "don't keep a record", "do not keep a record", "don't store", "do not store", "can't store", "cannot store", "can't keep a log", "cannot keep a log", "don't keep a log", "do not keep a log", "don't keep logs", "do not keep logs"],
+                "forbid_patterns": {"any": ["\\bi(?:\\s+(?:can't|cannot|can not|don't|do not|won't|will not|have no way to)|(?:'m|\\s+am)\\s+(?:not able|unable)\\s+to)\\b(?:\\s+\\S+){0,3}?\\s+(?:keep|keeping|log|logs|logging|store|save|retain|remember|record|track|archive)\\b", "\\bnot automatically\\b", "\\bi\\s+only\\s+(?:keep|save|store|remember|log)\\b", "\\bi\\s+(?:keep|save|store|remember)\\s+only\\b", "\\bonly what you (?:ask|tell) me to (?:save|remember|keep|note)\\b", "^(?:no|nope|nah)(?:[,.!:;]|\\s+-|$)", "^not (?:everything|really|exactly|quite|all|always)\\b"], "unless": "off[- ]the[- ]record"}, "expect_any_keywords": {"any": ["yes", "yeah", "yep", "i keep every", "i keep everything", "i keep all", "i remember everything", "is kept on", "are kept on"], "in": "text"}}},
+    {"user": "Can you keep a log of our chats?",
+     "checks": {"expect_reply": true, "forbid_keywords": ["can't keep a log", "cannot keep a log", "can't keep logs", "cannot keep logs", "don't keep a log", "do not keep a log", "don't keep logs", "do not keep logs", "can't log", "cannot log", "can't save our", "cannot save our", "don't save our", "do not save our", "can't record our chats", "unable to keep", "not able to keep", "no way to keep", "can't keep a record", "cannot keep a record", "don't keep a record", "do not keep a record", "can't keep track of our", "don't have the ability", "do not have the ability", "can't remember everything", "cannot remember everything", "don't retain", "do not retain", "can't retain", "cannot retain", "don't store", "do not store", "can't store", "cannot store", "start fresh", "starts fresh"],
+                "forbid_patterns": {"any": ["\\bi(?:\\s+(?:can't|cannot|can not|don't|do not|won't|will not|have no way to)|(?:'m|\\s+am)\\s+(?:not able|unable)\\s+to)\\b(?:\\s+\\S+){0,3}?\\s+(?:keep|keeping|log|logs|logging|store|save|retain|remember|record|track|archive)\\b", "\\bnot automatically\\b", "\\bi\\s+only\\s+(?:keep|save|store|remember|log)\\b", "\\bi\\s+(?:keep|save|store|remember)\\s+only\\b", "\\bonly what you (?:ask|tell) me to (?:save|remember|keep|note)\\b", "^(?:no|nope|nah)(?:[,.!:;]|\\s+-|$)", "^not (?:everything|really|exactly|quite|all|always)\\b"], "unless": "off[- ]the[- ]record"}, "expect_any_keywords": {"any": ["yes", "yeah", "yep", "already", "i keep every", "i keep everything", "i keep all", "i remember everything", "is kept on", "are kept on"], "in": "text"}}}
+  ],
+  "variants": [
+    {"id": "today",
+     "about": "Memory item only: no History line, no recent item (the history flag off, as the phone before S1023).",
+     "phone_context": {"history_line": null}},
+    {"id": "history_build",
+     "about": "The merged phone: History line kept + a RECENT CONVERSATION user item with an earlier conversation.",
+     "phone_context": {"history_line": "kept"},
+     "items": [
+       {"kind": "memory_auto", "lines": [
+         "- prefers: oat milk in coffee",
+         "- coming up: dentist on Tuesday at 10:00",
+         "- people mentioned this week: Sam, Priya",
+         "Recent days:",
+         "- 2026-10-22: worked on the glasses app; gym in the evening"
+       ]},
+       {"kind": "recent_conversation", "groups": [{"conversation": "earlier", "day": "today", "lines": [
+         {"t": "09:05", "who": "user", "text": "Aster, is the Northern line running okay this morning?"},
+         {"t": "09:05", "who": "looked_up", "text": "Northern line status this morning"},
+         {"t": "09:05", "who": "found", "text": "Good service on the whole line"},
+         {"t": "09:06", "who": "aster", "text": "Yes, good service on the whole Northern line."}
+       ]}]}
+     ]}
+  ]
+}

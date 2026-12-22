@@ -1,0 +1,147 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_week_ab",
+  "files": [
+    "tt_week_ab.png"
+  ],
+  "tests": "week A/B cycle, no printed anchor (hedged until set)",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": null,
+    "week1_source": null,
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "cycle": {
+      "length": 2,
+      "labels": [
+        "A",
+        "B"
+      ]
+    },
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "11:00",
+        "title": "Contract Law",
+        "location": "Law Building 1.01",
+        "weeks": null,
+        "kind": "Lecture",
+        "cycle_slot": 0
+      },
+      {
+        "weekday": 2,
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Contract Law Seminar",
+        "location": "Law Building 2.05",
+        "weeks": null,
+        "kind": "Seminar",
+        "cycle_slot": 0
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Criminal Law",
+        "location": "Law Building 1.01",
+        "weeks": null,
+        "kind": "Lecture",
+        "cycle_slot": 0
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Legal Skills",
+        "location": "Mercer Hall 2.40",
+        "weeks": null,
+        "kind": "Workshop",
+        "cycle_slot": 0
+      },
+      {
+        "weekday": 5,
+        "start": "11:00",
+        "end": "12:00",
+        "title": "Criminal Law Seminar",
+        "location": "Law Building 2.07",
+        "weeks": null,
+        "kind": "Seminar",
+        "cycle_slot": 0
+      },
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "11:00",
+        "title": "Public Law",
+        "location": "Law Building 1.01",
+        "weeks": null,
+        "kind": "Lecture",
+        "cycle_slot": 1
+      },
+      {
+        "weekday": 2,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Public Law Seminar",
+        "location": "Law Building 2.05",
+        "weeks": null,
+        "kind": "Seminar",
+        "cycle_slot": 1
+      },
+      {
+        "weekday": 3,
+        "start": "10:00",
+        "end": "12:00",
+        "title": "Tort Law",
+        "location": "Law Building 1.02",
+        "weeks": null,
+        "kind": "Lecture",
+        "cycle_slot": 1
+      },
+      {
+        "weekday": 4,
+        "start": "09:00",
+        "end": "10:00",
+        "title": "Moot Court Practice",
+        "location": "Law Building G.10",
+        "weeks": null,
+        "kind": "Workshop",
+        "cycle_slot": 1
+      },
+      {
+        "weekday": 5,
+        "start": "14:00",
+        "end": "15:00",
+        "title": "Tort Law Seminar",
+        "location": "Law Building 2.07",
+        "weeks": null,
+        "kind": "Seminar",
+        "cycle_slot": 1
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

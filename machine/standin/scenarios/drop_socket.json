@@ -1,0 +1,57 @@
+{
+  "about": "The gateway drops the bridge mid-job (design 4.11 drop_socket): two STEP lines, then the run ends while the socket is closed. After the reconnect the session row says it ended and chat.history holds the final, so the result still arrives.",
+  "on_create": [
+    {
+      "after_ms": 150,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "state": "delta",
+          "deltaText": "STEP: Google Flights · reading fares\nFOUND: £84 Ryanair 07:10 STN\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 300,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 2,
+          "state": "delta",
+          "deltaText": "STEP: Skyscanner · comparing\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 400,
+      "history": [
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "STEP: Skyscanner · comparing\nASTER_RESULT {\"hero\":\"£84\",\"label\":\"Ryanair · Mon 2 Nov 07:10 STN\",\"rows\":[{\"label\":\"easyJet 9:40 LGW\",\"value\":\"£91\"}],\"summary\":\"Cheapest direct: Ryanair 07:10 from Stansted, £84.\",\"sources\":[{\"name\":\"Google Flights\",\"url\":\"https://www.google.com/travel/flights\"}],\"confidence\":\"checked\",\"private\":false}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "after_ms": 400,
+      "status": "done"
+    },
+    {
+      "after_ms": 450,
+      "close_socket": true
+    }
+  ]
+}

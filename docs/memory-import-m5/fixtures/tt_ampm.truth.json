@@ -1,0 +1,112 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_ampm",
+  "files": [
+    "tt_ampm.png"
+  ],
+  "tests": "12-hour times (9am, 1.30pm) converted to 24 h",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": "2026-09-28",
+    "week1_source": "printed",
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "09:00",
+        "end": "11:00",
+        "title": "Introduction to Psychology",
+        "location": "Mercer Hall G.05",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 1,
+        "start": "13:30",
+        "end": "15:00",
+        "title": "Research Methods",
+        "location": "Quay Building 2.14",
+        "weeks": "1-11",
+        "kind": "Seminar"
+      },
+      {
+        "weekday": 2,
+        "start": "10:15",
+        "end": "11:45",
+        "title": "Cognitive Psychology",
+        "location": "Harland Building S2.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 2,
+        "start": "12:00",
+        "end": "13:00",
+        "title": "Statistics for Psychology",
+        "location": "Harland Building 6.03",
+        "weeks": "1-11",
+        "kind": "Lab"
+      },
+      {
+        "weekday": 3,
+        "start": "11:00",
+        "end": "12:30",
+        "title": "Developmental Psychology",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 4,
+        "start": "14:00",
+        "end": "16:00",
+        "title": "Social Psychology",
+        "location": "Quay Building K0.18",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 4,
+        "start": "16:00",
+        "end": "17:30",
+        "title": "Psychology Tutorial",
+        "location": "Quay Building S0.13",
+        "weeks": "1-11",
+        "kind": "Tutorial"
+      },
+      {
+        "weekday": 5,
+        "start": "09:30",
+        "end": "10:30",
+        "title": "Biological Psychology",
+        "location": "Harland Building N0.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}

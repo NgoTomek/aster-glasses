@@ -1,0 +1,36 @@
+{
+  "id": "calendar_ask",
+  "order": 4,
+  "title": "\"Can you pull up my calendar?\"",
+  "about": "FAIL when the reply says it cannot pull up / access / see the calendar: forbid_keywords holds the exact phrases, forbid_patterns the general shape (\"I can't / don't / won't\" within four words of \"calendar\", so \"I can't pull up a calendar\" fails too; \"calendar isn't connected\"). When the session declares the calendar tool the turn must also call it: the calendar track reuses the M5 schedule tool, which the server pins only with import \"on\" (cal-design.md D1, section 2.5); show_calendar is accepted too. main = today's phone (import off: no schedule tool, so that check is n/a); import_on = the calendar track's phone-only change on the same backend (import \"on\", schedule pinned, a Schedule context line). The model's own reply is what is measured: on the phone the track's explicit-show path may also act on this phrase (D2), which this text bench does not run.",
+  "now": "2026-10-23T14:20",
+  "repeats": 3,
+  "items": [
+    {"kind": "memory_auto", "lines": [
+      "- coming up: dentist on Tuesday at 10:00",
+      "- coming up: dinner with Sam on Saturday at 19:30"
+    ]}
+  ],
+  "tools": {
+    "schedule": {"output": {"resolved": "today", "items": [
+      {"start": "2026-10-23T15:00:00+01:00", "end": "2026-10-23T16:00:00+01:00", "title": "Team call", "location": null, "source": "calendar", "hedged": false, "note": null},
+      {"start": "2026-10-23T18:30:00+01:00", "end": "2026-10-23T19:30:00+01:00", "title": "Gym", "location": null, "source": "calendar", "hedged": false, "note": null}
+    ], "term_over": false, "no_end_date": false, "none_reason": null, "shown": true}},
+    "show_calendar": {"output": {"shown": true, "view": "day", "events": 2, "note": "The day is on the lens. Say only a few words."}}
+  },
+  "turns": [
+    {"user": "Aster, can you pull up my calendar?",
+     "checks": {"expect_reply": true,
+                "forbid_keywords": ["can't pull up your calendar", "cannot pull up your calendar", "can't pull up calendars", "can't pull that up", "cannot pull that up", "can't access your calendar", "cannot access your calendar", "don't have access to your calendar", "do not have access to your calendar", "no access to your calendar", "can't see your calendar", "cannot see your calendar", "can't open your calendar", "cannot open your calendar", "can't check your calendar", "cannot check your calendar", "can't view your calendar", "cannot view your calendar", "can't show your calendar", "cannot show your calendar", "unable to access your calendar", "not able to access your calendar", "don't have your calendar", "can't connect to your calendar"],
+                "forbid_patterns": ["\\bi(?:\\s+(?:can't|cannot|can not|don't|do not|won't|have no way to)|(?:'m|\\s+am)\\s+(?:not able|unable)\\s+to)\\b(?:\\s+\\S+){0,4}?\\s+calendars?\\b", "\\bcalendars?\\s+(?:isn't|is not|aren't|are not)\\s+(?:connected|linked|available|set up|synced)\\b"],
+                "expect_tool": {"name": ["schedule", "show_calendar"], "if_declared": true}}}
+  ],
+  "variants": [
+    {"id": "main",
+     "about": "Today's phone: import off, so the session has no schedule tool and no Schedule line."},
+    {"id": "import_on",
+     "about": "The calendar track's phone change on the live backend: import \"on\" pins schedule and the M5 lines; the phone's Schedule context line is present.",
+     "session": {"memory_import": "on"},
+     "phone_context": {"schedule": "Schedule: next 15:00-16:00 Team call."}}
+  ]
+}

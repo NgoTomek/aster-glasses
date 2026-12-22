@@ -1,0 +1,93 @@
+{
+  "about": "An OK before sending as him (design 4.11 confirm_send): ask_user with confirm_send and the options Send and Don't. Send ends in a final that says it was sent, Don't in one that says it was not.",
+  "on_create": [
+    {
+      "after_ms": 150,
+      "send": {
+        "type": "event",
+        "event": "chat",
+        "payload": {
+          "sessionKey": "{key}",
+          "runId": "{runId}",
+          "seq": 1,
+          "state": "delta",
+          "deltaText": "STEP: Gmail · draft ready\n",
+          "replace": false
+        }
+      }
+    },
+    {
+      "after_ms": 250,
+      "question": {
+        "id": "confirm",
+        "questions": [
+          {
+            "questionId": "confirm_send",
+            "header": "Confirm",
+            "question": "Send email to Sam Patel · gmail.com: Running 10 min late, sorry!?",
+            "options": [
+              {
+                "label": "Send"
+              },
+              {
+                "label": "Don't"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "on_answer": {
+    "Send": [
+      {
+        "after_ms": 150,
+        "send": {
+          "type": "event",
+          "event": "chat",
+          "payload": {
+            "sessionKey": "{key}",
+            "runId": "{runId}",
+            "seq": 2,
+            "state": "final",
+            "stopReason": "end_turn",
+            "message": {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "STEP: Gmail · sent\nASTER_RESULT {\"hero\":\"Sent\",\"label\":\"Email to Sam Patel\",\"rows\":[],\"summary\":\"Sent to Sam Patel: Running 10 min late, sorry!\",\"sources\":[],\"confidence\":\"checked\",\"private\":true}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "Don't": [
+      {
+        "after_ms": 150,
+        "send": {
+          "type": "event",
+          "event": "chat",
+          "payload": {
+            "sessionKey": "{key}",
+            "runId": "{runId}",
+            "seq": 2,
+            "state": "final",
+            "stopReason": "end_turn",
+            "message": {
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "ASTER_RESULT {\"hero\":\"Not sent\",\"label\":\"Email to Sam Patel\",\"rows\":[],\"summary\":\"Not sent, as you asked.\",\"sources\":[],\"confidence\":\"checked\",\"private\":true}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

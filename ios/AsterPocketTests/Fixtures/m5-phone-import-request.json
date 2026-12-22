@@ -1,0 +1,32 @@
+{
+ "job": "4f9c2e1a-7b3d-4c8e-9a10-2b3c4d5e6f70",
+ "origin": "share",
+ "timezone": "Europe/London",
+ "at": "2026-10-05T09:00:00+01:00",
+ "parts": [
+  {
+   "type": "text",
+   "text": "Line one\nLine two 😀"
+  }
+ ],
+ "hint": null,
+ "notes": [
+  "Seminar moved to Harland"
+ ],
+ "schedules": [
+  {
+   "ref": "s1",
+   "label": "My Cal",
+   "kind": "classes",
+   "valid_from": null,
+   "valid_to": "2027-01-25",
+   "weekdays": [
+    1,
+    3
+   ],
+   "titles": [
+    "Lab Group A"
+   ]
+  }
+ ]
+}

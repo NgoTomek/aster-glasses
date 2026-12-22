@@ -1,0 +1,2953 @@
+{
+ "wire": "hands-wire-v1",
+ "doc": "docs/cloud-bridge/WIRE.md",
+ "about": "Synthetic examples of every body on the hands wire (contract v1): one made-up day of machine jobs on 24 Oct 2026. Names, places and sites are the design's own examples. Nothing here is real data, and none of it has run on the VM, the phone or the glasses. The down stream shows each job event as the bridge first fetches it; the server empties its heard when the bridge posts started.",
+ "limits": {
+  "create": {
+   "requestMin": 8,
+   "request": 1200,
+   "label": 20,
+   "understood": 40,
+   "heard": 2,
+   "heardLine": 300,
+   "timezone": 64,
+   "city": 60
+  },
+  "decide": {
+   "text": 300
+  },
+  "steer": {
+   "text": 300
+  },
+  "started": {
+   "sessionLabel": 120
+  },
+  "progress": {
+   "step": 40,
+   "found": 3,
+   "foundLine": 40,
+   "minIntervalSec": 3
+  },
+  "question": {
+   "header": 12,
+   "question": 160,
+   "optionsMin": 0,
+   "optionsMax": 4,
+   "option": 40
+  },
+  "confirm": {
+   "title": 24,
+   "target": 60,
+   "recipients": 5,
+   "recipient": 60,
+   "preview": 280,
+   "decideWithinSec": 120,
+   "expiryMarginSec": 5
+  },
+  "result": {
+   "hero": 14,
+   "label": 40,
+   "rows": 3,
+   "rowLabel": 16,
+   "rowValue": 10,
+   "summary": 300,
+   "sources": 5,
+   "sourceName": 40,
+   "sourceUrl": 300
+  },
+  "failed": {
+   "text": 120
+  },
+  "notice": {
+   "header": 40
+  },
+  "log": {
+   "text": 200,
+   "perJob": 50
+  },
+  "jobs": {
+   "maxOpen": 5,
+   "maxRunning": 3,
+   "upEventsPerJob": 600
+  },
+  "kinds": {
+   "prices": {
+    "softSec": 20,
+    "wrapSec": 45,
+    "hardSec": 60,
+    "extendedWrapSec": 165,
+    "extendedHardSec": 180,
+    "whenOffline": "refuse",
+    "queuedMaxSec": null
+   },
+   "lookup": {
+    "softSec": 20,
+    "wrapSec": 45,
+    "hardSec": 60,
+    "extendedWrapSec": 165,
+    "extendedHardSec": 180,
+    "whenOffline": "refuse",
+    "queuedMaxSec": null
+   },
+   "errand": {
+    "softSec": null,
+    "wrapSec": 570,
+    "hardSec": 600,
+    "extendedWrapSec": 870,
+    "extendedHardSec": 900,
+    "whenOffline": "queue",
+    "queuedMaxSec": 21600
+   },
+   "other": {
+    "softSec": null,
+    "wrapSec": 270,
+    "hardSec": 300,
+    "extendedWrapSec": 450,
+    "extendedHardSec": 480,
+    "whenOffline": "queue",
+    "queuedMaxSec": 21600
+   }
+  },
+  "clocks": {
+   "backstopGraceSec": 30,
+   "pendingGraceSec": 30,
+   "cancelWithoutBridgeSec": 60,
+   "laneLossSec": 60,
+   "heartbeatSec": 20,
+   "onlineWithinSec": 60,
+   "stalledAfterSec": 90
+  },
+  "poll": {
+   "deviceWaitMaxSec": 20,
+   "bridgeWaitMaxSec": 25,
+   "pageMax": 100,
+   "deviceRereadSec": 1.5,
+   "bridgeRereadSec": 2.0,
+   "waitSlots": 8,
+   "busyRetryAfterMs": 1000
+  },
+  "bodies": {
+   "deviceBytes": 16384,
+   "bridgeEventsBytes": 65536,
+   "bridgeEvents": 20,
+   "bridgeOtherBytes": 4096
+  },
+  "bridge": {
+   "name": 40,
+   "version": 20,
+   "runtimeVersion": 40,
+   "warnings": 5,
+   "warning": 80,
+   "flushMinIntervalSec": 1,
+   "outboxMax": 500
+  },
+  "retention": {
+   "closedJobSec": 86400,
+   "openJobSec": 604800,
+   "pairingAfterExpirySec": 600,
+   "sweepEverySec": 600,
+   "sweepBatch": 200,
+   "seenIds": 64
+  },
+  "pairing": {
+   "codeDigits": 6,
+   "expiresSec": 600,
+   "words": 4,
+   "codeRetries": 5
+  },
+  "rates": {
+   "createPerHour": 30,
+   "actionsPerMinute": 60,
+   "readsPerMinute": 60,
+   "bridgeEventsPerMinute": 120,
+   "heartbeatsPerMinute": 10,
+   "pairStartsPerHour": 10,
+   "pairClaimsPerHour": 10
+  }
+ },
+ "routes": [
+  {
+   "side": "device",
+   "name": "status",
+   "method": "GET",
+   "path": "/api/device/hands/status",
+   "examples": [
+    {
+     "query": null,
+     "body": null,
+     "status": 200,
+     "reply": {
+      "lane": 1,
+      "halted": false,
+      "open": 1,
+      "upSeq": 2,
+      "machine": {
+       "state": "online",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T08:12:00.100Z"
+      },
+      "limits": {
+       "maxOpen": 5,
+       "maxRunning": 3
+      }
+     }
+    },
+    {
+     "query": null,
+     "body": null,
+     "status": 200,
+     "reply": {
+      "lane": 1,
+      "halted": false,
+      "open": 0,
+      "upSeq": 0,
+      "machine": {
+       "state": "never",
+       "bridgeId": null,
+       "name": null,
+       "runtime": null,
+       "version": null,
+       "runtimeVersion": null,
+       "gateway": "unknown",
+       "admin": null,
+       "update": null,
+       "updateAt": null,
+       "lastSeen": null
+      },
+      "limits": {
+       "maxOpen": 5,
+       "maxRunning": 3
+      }
+     }
+    },
+    {
+     "query": null,
+     "body": null,
+     "status": 200,
+     "reply": {
+      "lane": 1,
+      "halted": false,
+      "open": 0,
+      "upSeq": 42,
+      "machine": {
+       "state": "offline",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T12:29:50.000Z"
+      },
+      "limits": {
+       "maxOpen": 5,
+       "maxRunning": 3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "create",
+   "method": "POST",
+   "path": "/api/device/hands/jobs",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "clientJobId": "6f1c2a4e-9b3d-4c7e-8a15-2d4f6b8e0c13",
+      "kind": "prices",
+      "label": "Flights WAW",
+      "understood": "LON → WAW · Mon 2 Nov · direct",
+      "request": "Find the cheapest direct flight from London to Warsaw on Monday 2 November 2026 for one adult. Any London airport. Report the three cheapest fares with airline, departure time and airport.",
+      "heard": [
+       "find me the cheapest direct flight to Warsaw on the 2nd"
+      ],
+      "context": {
+       "timezone": "Europe/London",
+       "local": "2026-10-24T09:12:05+01:00",
+       "city": "London"
+      },
+      "offRecord": false
+     },
+     "status": 201,
+     "reply": {
+      "job": {
+       "jobId": "j_3f9a2c7b1d4e5f60",
+       "no": 1,
+       "state": "queued",
+       "kind": "prices",
+       "label": "Flights WAW",
+       "understood": "LON → WAW · Mon 2 Nov · direct",
+       "createdAt": "2026-10-24T08:12:05.200Z",
+       "startedAt": null,
+       "closedAt": null,
+       "lastStep": null,
+       "found": [],
+       "pending": null,
+       "result": null,
+       "error": null,
+       "limits": {
+        "softSec": 20,
+        "wrapSec": 45,
+        "hardSec": 60,
+        "extended": false
+       }
+      },
+      "machine": {
+       "state": "online",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T08:12:00.100Z"
+      }
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "clientJobId": "6f1c2a4e-9b3d-4c7e-8a15-2d4f6b8e0c13",
+      "kind": "prices",
+      "label": "Flights WAW",
+      "understood": "LON → WAW · Mon 2 Nov · direct",
+      "request": "Find the cheapest direct flight from London to Warsaw on Monday 2 November 2026 for one adult. Any London airport. Report the three cheapest fares with airline, departure time and airport.",
+      "heard": [
+       "find me the cheapest direct flight to Warsaw on the 2nd"
+      ],
+      "context": {
+       "timezone": "Europe/London",
+       "local": "2026-10-24T09:12:05+01:00",
+       "city": "London"
+      },
+      "offRecord": false
+     },
+     "status": 200,
+     "reply": {
+      "job": {
+       "jobId": "j_3f9a2c7b1d4e5f60",
+       "no": 1,
+       "state": "running",
+       "kind": "prices",
+       "label": "Flights WAW",
+       "understood": "LON → WAW · Mon 2 Nov · direct",
+       "createdAt": "2026-10-24T08:12:05.200Z",
+       "startedAt": "2026-10-24T08:12:06.020Z",
+       "closedAt": null,
+       "lastStep": null,
+       "found": [],
+       "pending": null,
+       "result": null,
+       "error": null,
+       "limits": {
+        "softSec": 20,
+        "wrapSec": 45,
+        "hardSec": 60,
+        "extended": false
+       }
+      },
+      "machine": {
+       "state": "online",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T08:12:00.100Z"
+      }
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "clientJobId": "b1d3f5a7-9c0e-4a2b-b6dc-4c6e8a0c2d74",
+      "kind": "errand",
+      "label": "Gym trial",
+      "understood": "Gym trial sign-up form",
+      "request": "Prepare a free trial day sign-up at the cheapest gym near Islington, up to the submit button.",
+      "heard": [
+       "sign me up for a free trial at that gym"
+      ],
+      "context": {
+       "timezone": "Europe/London",
+       "local": "2026-10-24T14:00:00+01:00",
+       "city": "London"
+      },
+      "offRecord": false
+     },
+     "status": 201,
+     "reply": {
+      "job": {
+       "jobId": "j_a58c2f17e3d09b46",
+       "no": 8,
+       "state": "queued",
+       "kind": "errand",
+       "label": "Gym trial",
+       "understood": "Gym trial sign-up form",
+       "createdAt": "2026-10-24T13:00:00.000Z",
+       "startedAt": null,
+       "closedAt": null,
+       "lastStep": null,
+       "found": [],
+       "pending": null,
+       "result": null,
+       "error": null,
+       "limits": {
+        "softSec": null,
+        "wrapSec": 570,
+        "hardSec": 600,
+        "extended": false
+       }
+      },
+      "machine": {
+       "state": "offline",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T12:29:50.000Z"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "jobs",
+   "method": "GET",
+   "path": "/api/device/hands/jobs",
+   "examples": [
+    {
+     "query": {
+      "open": "1"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "jobs": [
+       {
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "no": 1,
+        "state": "needs_you",
+        "kind": "prices",
+        "label": "Flights WAW",
+        "understood": "LON → WAW · Mon 2 Nov · direct",
+        "createdAt": "2026-10-24T08:12:05.200Z",
+        "startedAt": "2026-10-24T08:12:06.020Z",
+        "closedAt": null,
+        "lastStep": "Google Flights · opening search",
+        "found": [],
+        "pending": {
+         "ref": "q_8c41d2e9a7b3",
+         "header": "Airports",
+         "question": "Which London airports are OK?",
+         "options": [
+          "Any",
+          "Heathrow only",
+          "Not Luton",
+          "Gatwick only"
+         ],
+         "multi": false,
+         "other": true,
+         "expiresAt": "2026-10-24T08:27:14.000Z",
+         "kind": "question",
+         "decided": false
+        },
+        "result": null,
+        "error": null,
+        "limits": {
+         "softSec": 20,
+         "wrapSec": 45,
+         "hardSec": 60,
+         "extended": false
+        }
+       }
+      ],
+      "upSeq": 3
+     }
+    },
+    {
+     "query": {
+      "open": "0"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "jobs": [
+       {
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "no": 1,
+        "state": "done",
+        "kind": "prices",
+        "label": "Flights WAW",
+        "understood": "LON → WAW · Mon 2 Nov · direct",
+        "createdAt": "2026-10-24T08:12:05.200Z",
+        "startedAt": "2026-10-24T08:12:06.020Z",
+        "closedAt": "2026-10-24T08:12:38.640Z",
+        "lastStep": "Google Flights · comparing fares",
+        "found": [
+         "£84 Ryanair 07:10 STN",
+         "£91 easyJet 9:40 LGW"
+        ],
+        "pending": null,
+        "result": {
+         "hero": "£84",
+         "label": "Ryanair · Mon 2 Nov 07:10 STN",
+         "rows": [
+          {
+           "label": "easyJet 9:40 LGW",
+           "value": "£91"
+          },
+          {
+           "label": "Ryanair 18:25",
+           "value": "£99"
+          }
+         ],
+         "summary": "Cheapest direct: Ryanair 07:10 from Stansted, £84. Assumed one adult with a cabin bag.",
+         "sources": [
+          {
+           "name": "Google Flights",
+           "url": "https://www.google.com/travel/flights?q=flights%20from%20London%20to%20Warsaw%20on%202026-11-02"
+          }
+         ],
+         "checkedAt": "2026-10-24T08:12:37.900Z",
+         "confidence": "checked",
+         "private": false,
+         "stoppedAt": null
+        },
+        "error": null,
+        "limits": {
+         "softSec": 20,
+         "wrapSec": 45,
+         "hardSec": 60,
+         "extended": false
+        }
+       },
+       {
+        "jobId": "j_5b7e19c3a8d2f041",
+        "no": 2,
+        "state": "done",
+        "kind": "errand",
+        "label": "Email Sam",
+        "understood": "Email Sam: running 10 min late",
+        "createdAt": "2026-10-24T08:20:00.100Z",
+        "startedAt": "2026-10-24T08:20:01.050Z",
+        "closedAt": "2026-10-24T08:20:31.450Z",
+        "lastStep": "Gmail · writing the draft",
+        "found": [],
+        "pending": null,
+        "result": {
+         "hero": "Sent",
+         "label": "Email to Sam Patel",
+         "rows": [],
+         "summary": "Sent from Gmail at 09:20: Running 10 min late, sorry!",
+         "sources": [],
+         "checkedAt": "2026-10-24T08:20:31.300Z",
+         "confidence": "checked",
+         "private": true,
+         "stoppedAt": null
+        },
+        "error": null,
+        "limits": {
+         "softSec": null,
+         "wrapSec": 570,
+         "hardSec": 600,
+         "extended": false
+        }
+       },
+       {
+        "jobId": "j_9d04a6e2c1b8f357",
+        "no": 3,
+        "state": "done",
+        "kind": "errand",
+        "label": "Pret review",
+        "understood": "Review Pret on Google Maps",
+        "createdAt": "2026-10-24T08:40:10.000Z",
+        "startedAt": "2026-10-24T08:40:11.020Z",
+        "closedAt": "2026-10-24T08:42:27.800Z",
+        "lastStep": null,
+        "found": [],
+        "pending": null,
+        "result": {
+         "hero": "Not posted",
+         "label": "Review kept as a draft",
+         "rows": [],
+         "summary": "No OK came within 2 minutes, so the review was not posted. The draft is saved on the machine.",
+         "sources": [],
+         "checkedAt": "2026-10-24T08:42:27.700Z",
+         "confidence": "checked",
+         "private": false,
+         "stoppedAt": null
+        },
+        "error": null,
+        "limits": {
+         "softSec": null,
+         "wrapSec": 570,
+         "hardSec": 600,
+         "extended": false
+        }
+       },
+       {
+        "jobId": "j_c3e8f10a7b6d2945",
+        "no": 4,
+        "state": "cancelled",
+        "kind": "other",
+        "label": "Tidy promotions",
+        "understood": "Delete old promotion emails",
+        "createdAt": "2026-10-24T09:05:00.000Z",
+        "startedAt": "2026-10-24T09:05:01.100Z",
+        "closedAt": "2026-10-24T09:05:41.300Z",
+        "lastStep": null,
+        "found": [],
+        "pending": null,
+        "result": null,
+        "error": null,
+        "limits": {
+         "softSec": null,
+         "wrapSec": 270,
+         "hardSec": 300,
+         "extended": false
+        }
+       },
+       {
+        "jobId": "j_e7a2b5d9c0f41863",
+        "no": 5,
+        "state": "done",
+        "kind": "lookup",
+        "label": "Gym prices",
+        "understood": "3 cheapest gyms · Islington",
+        "createdAt": "2026-10-24T10:00:00.000Z",
+        "startedAt": "2026-10-24T10:00:01.000Z",
+        "closedAt": "2026-10-24T10:01:16.300Z",
+        "lastStep": "Comparing gym prices",
+        "found": [
+         "£24 a month, 0.6 mi",
+         "£27 a month, 1.4 mi"
+        ],
+        "pending": null,
+        "result": {
+         "hero": "£24",
+         "label": "Cheapest gym near Islington",
+         "rows": [
+          {
+           "label": "Second gym",
+           "value": "£27"
+          }
+         ],
+         "summary": "Best found in a minute: £24 a month, 0.6 mi; £27 a month, 1.4 mi.",
+         "sources": [],
+         "checkedAt": "2026-10-24T10:01:16.200Z",
+         "confidence": "estimate",
+         "private": false,
+         "stoppedAt": 60
+        },
+        "error": null,
+        "limits": {
+         "softSec": 20,
+         "wrapSec": 45,
+         "hardSec": 60,
+         "extended": false
+        }
+       },
+       {
+        "jobId": "j_0a4d7c2e9b5f1368",
+        "no": 6,
+        "state": "stopped",
+        "kind": "prices",
+        "label": "Tickets AM",
+        "understood": "2 cinema tickets · Sun morning",
+        "createdAt": "2026-10-24T11:30:00.000Z",
+        "startedAt": "2026-10-24T11:30:01.000Z",
+        "closedAt": "2026-10-24T11:30:52.100Z",
+        "lastStep": "Cinema site · reading times",
+        "found": [
+         "£9.50 11:10 Screen 2"
+        ],
+        "pending": null,
+        "result": null,
+        "error": null,
+        "limits": {
+         "softSec": 20,
+         "wrapSec": 165,
+         "hardSec": 180,
+         "extended": true
+        }
+       },
+       {
+        "jobId": "j_71b3e6f0c8a2d495",
+        "no": 7,
+        "state": "failed",
+        "kind": "prices",
+        "label": "Flights BIO",
+        "understood": "LON → BIO · next weekend · direct",
+        "createdAt": "2026-10-24T12:10:00.000Z",
+        "startedAt": "2026-10-24T12:10:01.000Z",
+        "closedAt": "2026-10-24T12:10:14.000Z",
+        "lastStep": "Skyscanner · opening search",
+        "found": [],
+        "pending": null,
+        "result": null,
+        "error": {
+         "code": "blocked",
+         "text": "Skyscanner blocked the machine"
+        },
+        "limits": {
+         "softSec": 20,
+         "wrapSec": 45,
+         "hardSec": 60,
+         "extended": false
+        }
+       },
+       {
+        "jobId": "j_a58c2f17e3d09b46",
+        "no": 8,
+        "state": "failed",
+        "kind": "errand",
+        "label": "Gym trial",
+        "understood": "Gym trial sign-up form",
+        "createdAt": "2026-10-24T13:00:00.000Z",
+        "startedAt": null,
+        "closedAt": "2026-10-24T19:00:00.500Z",
+        "lastStep": null,
+        "found": [],
+        "pending": null,
+        "result": null,
+        "error": {
+         "code": "machine_offline",
+         "text": "Your machine was offline for 6 hours, so the job never started."
+        },
+        "limits": {
+         "softSec": null,
+         "wrapSec": 570,
+         "hardSec": 600,
+         "extended": false
+        }
+       }
+      ],
+      "upSeq": 42
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "events",
+   "method": "GET",
+   "path": "/api/device/hands/events",
+   "examples": [
+    {
+     "query": {
+      "after": "3",
+      "wait": "20"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "events": [
+       {
+        "seq": 4,
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "type": "resolved",
+        "at": "2026-10-24T08:12:22.060Z",
+        "bridgeAt": "2026-10-24T08:12:21.980Z",
+        "body": {
+         "ref": "q_8c41d2e9a7b3",
+         "outcome": "answered",
+         "by": "aster"
+        }
+       },
+       {
+        "seq": 5,
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "type": "progress",
+        "at": "2026-10-24T08:12:26.510Z",
+        "bridgeAt": "2026-10-24T08:12:26.400Z",
+        "body": {
+         "step": "Google Flights · reading fares",
+         "found": [
+          "£84 Ryanair 07:10 STN"
+         ],
+         "slot": "running"
+        }
+       },
+       {
+        "seq": 6,
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "type": "log",
+        "at": "2026-10-24T08:12:27.030Z",
+        "bridgeAt": "2026-10-24T08:12:26.900Z",
+        "body": {
+         "text": "Opened google.com/travel/flights"
+        }
+       },
+       {
+        "seq": 7,
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "type": "progress",
+        "at": "2026-10-24T08:12:31.820Z",
+        "bridgeAt": "2026-10-24T08:12:31.700Z",
+        "body": {
+         "step": "Google Flights · comparing fares",
+         "found": [
+          "£84 Ryanair 07:10 STN",
+          "£91 easyJet 9:40 LGW"
+         ],
+         "slot": "running"
+        }
+       },
+       {
+        "seq": 8,
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "type": "result",
+        "at": "2026-10-24T08:12:38.640Z",
+        "bridgeAt": "2026-10-24T08:12:38.500Z",
+        "body": {
+         "hero": "£84",
+         "label": "Ryanair · Mon 2 Nov 07:10 STN",
+         "rows": [
+          {
+           "label": "easyJet 9:40 LGW",
+           "value": "£91"
+          },
+          {
+           "label": "Ryanair 18:25",
+           "value": "£99"
+          }
+         ],
+         "summary": "Cheapest direct: Ryanair 07:10 from Stansted, £84. Assumed one adult with a cabin bag.",
+         "sources": [
+          {
+           "name": "Google Flights",
+           "url": "https://www.google.com/travel/flights?q=flights%20from%20London%20to%20Warsaw%20on%202026-11-02"
+          }
+         ],
+         "checkedAt": "2026-10-24T08:12:37.900Z",
+         "confidence": "checked",
+         "private": false,
+         "stoppedAt": null
+        }
+       }
+      ],
+      "next": 8,
+      "resync": false,
+      "halted": false,
+      "machine": {
+       "state": "online",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T08:12:20.000Z"
+      },
+      "retryAfterMs": null
+     }
+    },
+    {
+     "query": {
+      "after": "8",
+      "wait": "20"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "events": [],
+      "next": 8,
+      "resync": false,
+      "halted": false,
+      "machine": {
+       "state": "online",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T08:12:40.000Z"
+      },
+      "retryAfterMs": 1000
+     }
+    },
+    {
+     "query": {
+      "after": "120",
+      "wait": "20"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "events": [],
+      "next": 42,
+      "resync": true,
+      "halted": false,
+      "machine": {
+       "state": "offline",
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine",
+       "runtime": "openclaw",
+       "version": "1.0.0",
+       "runtimeVersion": "2026.10.6",
+       "gateway": "up",
+       "admin": true,
+       "update": "ok",
+       "updateAt": "2026-10-24T03:02:11.000Z",
+       "lastSeen": "2026-10-24T12:29:50.000Z"
+      },
+      "retryAfterMs": null
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "decide",
+   "method": "POST",
+   "path": "/api/device/hands/decide",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "jobId": "j_3f9a2c7b1d4e5f60",
+      "ref": "q_8c41d2e9a7b3",
+      "kind": "question",
+      "choice": 1,
+      "text": null,
+      "source": "lens",
+      "clientId": "2a4c6e8f-0b1d-4e73-9f15-7a9c1e3b5d86"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "jobId": "j_e7a2b5d9c0f41863",
+      "ref": "q_1b9f6c3d8e24",
+      "kind": "question",
+      "choice": null,
+      "text": "within two miles",
+      "source": "voice",
+      "clientId": "7e9a1c3d-5f2b-4d86-a0c4-2e6a8c0e4f53"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "jobId": "j_5b7e19c3a8d2f041",
+      "ref": "c_2d9e4b71f0a6",
+      "kind": "confirm",
+      "decision": "approve",
+      "source": "lens",
+      "shownMs": 2400,
+      "clientId": "5d2b8e41-7a3c-4f09-b6e2-1c8a4d7f3e95"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "steer",
+   "method": "POST",
+   "path": "/api/device/hands/steer",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "jobId": "j_0a4d7c2e9b5f1368",
+      "text": "keep looking, also check Saturday",
+      "extend": true,
+      "clientId": "9a1c3e5f-7b2d-4f60-b8d2-4a6c8e0a2b97"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true,
+      "hardSec": 180
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "cancel",
+   "method": "POST",
+   "path": "/api/device/hands/cancel",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "jobId": "j_c3e8f10a7b6d2945",
+      "clientId": "e2a4c6e8-0f1b-4d35-9c7a-3b5d7f9a1c42"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true,
+      "state": "cancelling"
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "stop_all",
+   "method": "POST",
+   "path": "/api/device/hands/stop_all",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "clientId": "3b5d7f9a-1c2e-4a84-9e06-8c0e2a4c6e18",
+      "source": "voice"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true,
+      "jobs": 1,
+      "halted": true
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "resume",
+   "method": "POST",
+   "path": "/api/device/hands/resume",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "clientId": "7f9b1d3e-5a6c-4e08-94fa-2a4c6e8a0b52"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true,
+      "halted": false
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "pair_claim",
+   "method": "POST",
+   "path": "/api/device/hands/pair/claim",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "code": "482913"
+     },
+     "status": 200,
+     "reply": {
+      "name": "aster-machine",
+      "runtime": "openclaw",
+      "version": "1.0.0",
+      "words": "maple river candle north",
+      "replaces": "mac-standin",
+      "expiresIn": 512
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "pair_approve",
+   "method": "POST",
+   "path": "/api/device/hands/pair/approve",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "code": "482913",
+      "approve": true
+     },
+     "status": 200,
+     "reply": {
+      "bridge": {
+       "bridgeId": "b_6a1c9e3f0d27",
+       "name": "aster-machine"
+      },
+      "declined": false
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "code": "482913",
+      "approve": false
+     },
+     "status": 200,
+     "reply": {
+      "bridge": null,
+      "declined": true
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "bridges",
+   "method": "GET",
+   "path": "/api/device/hands/bridges",
+   "examples": [
+    {
+     "query": null,
+     "body": null,
+     "status": 200,
+     "reply": {
+      "bridges": [
+       {
+        "bridgeId": "b_6a1c9e3f0d27",
+        "name": "aster-machine",
+        "runtime": "openclaw",
+        "pairedAt": "2026-10-24T07:55:40.000Z",
+        "lastSeen": "2026-10-24T08:12:00.100Z",
+        "state": "online"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "side": "device",
+   "name": "revoke",
+   "method": "POST",
+   "path": "/api/device/hands/bridges/revoke",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "bridgeId": "b_6a1c9e3f0d27"
+     },
+     "status": 200,
+     "reply": {
+      "ok": true
+     }
+    }
+   ]
+  },
+  {
+   "side": "bridge",
+   "name": "pair_start",
+   "method": "POST",
+   "path": "/api/bridge/pair/start",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "name": "aster-machine",
+      "runtime": "openclaw",
+      "version": "1.0.0",
+      "tokenHash": "8e5205f488fbcf9ad9532808107bdd989b6895064e89f80e03716f0bd8646935"
+     },
+     "status": 200,
+     "reply": {
+      "code": "482913",
+      "words": "maple river candle north",
+      "expiresIn": 600
+     }
+    }
+   ]
+  },
+  {
+   "side": "bridge",
+   "name": "pair_poll",
+   "method": "POST",
+   "path": "/api/bridge/pair/poll",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "code": "482913"
+     },
+     "status": 200,
+     "reply": {
+      "status": "pending",
+      "bridgeId": null,
+      "fromSeq": null
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "code": "482913"
+     },
+     "status": 200,
+     "reply": {
+      "status": "approved",
+      "bridgeId": "b_6a1c9e3f0d27",
+      "fromSeq": 0
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "code": "482913"
+     },
+     "status": 200,
+     "reply": {
+      "status": "declined",
+      "bridgeId": null,
+      "fromSeq": null
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "code": "482913"
+     },
+     "status": 200,
+     "reply": {
+      "status": "expired",
+      "bridgeId": null,
+      "fromSeq": null
+     }
+    }
+   ]
+  },
+  {
+   "side": "bridge",
+   "name": "inbox",
+   "method": "GET",
+   "path": "/api/bridge/inbox",
+   "examples": [
+    {
+     "query": {
+      "after": "0",
+      "wait": "25"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "events": [
+       {
+        "seq": 1,
+        "jobId": "j_3f9a2c7b1d4e5f60",
+        "type": "job",
+        "at": "2026-10-24T08:12:05.200Z",
+        "body": {
+         "no": 1,
+         "request": "Find the cheapest direct flight from London to Warsaw on Monday 2 November 2026 for one adult. Any London airport. Report the three cheapest fares with airline, departure time and airport.",
+         "label": "Flights WAW",
+         "understood": "LON → WAW · Mon 2 Nov · direct",
+         "kind": "prices",
+         "heard": [
+          "find me the cheapest direct flight to Warsaw on the 2nd"
+         ],
+         "context": {
+          "timezone": "Europe/London",
+          "local": "2026-10-24T09:12:05+01:00",
+          "city": "London"
+         },
+         "limits": {
+          "softSec": 20,
+          "wrapSec": 45,
+          "hardSec": 60,
+          "extended": false
+         },
+         "offRecord": false
+        }
+       }
+      ],
+      "next": 1,
+      "halted": false,
+      "retryAfterMs": null
+     }
+    },
+    {
+     "query": {
+      "after": "14",
+      "wait": "25"
+     },
+     "body": null,
+     "status": 200,
+     "reply": {
+      "events": [
+       {
+        "seq": 15,
+        "jobId": "j_0a4d7c2e9b5f1368",
+        "type": "approve",
+        "at": "2026-10-24T11:30:50.000Z",
+        "body": {
+         "ref": "c_93d0f6a2b4e8",
+         "decision": "deny",
+         "voided": "stop_all"
+        }
+       },
+       {
+        "seq": 16,
+        "jobId": null,
+        "type": "stop_all",
+        "at": "2026-10-24T11:30:50.500Z",
+        "body": {}
+       }
+      ],
+      "next": 16,
+      "halted": true,
+      "retryAfterMs": null
+     }
+    }
+   ]
+  },
+  {
+   "side": "bridge",
+   "name": "bridge_events",
+   "method": "POST",
+   "path": "/api/bridge/events",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "events": [
+       {
+        "id": "4c6e8a0b-2d3f-4b95-a1c7-9d1f3b5d7e29",
+        "jobId": "j_0a4d7c2e9b5f1368",
+        "type": "resolved",
+        "bridgeAt": "2026-10-24T11:30:51.900Z",
+        "body": {
+         "ref": "c_93d0f6a2b4e8",
+         "outcome": "denied",
+         "by": "timeout"
+        }
+       },
+       {
+        "id": "5d7f9b1c-3e4a-4ca6-b2d8-0e2a4c6e8f30",
+        "jobId": "j_0a4d7c2e9b5f1368",
+        "type": "cancelled",
+        "bridgeAt": "2026-10-24T11:30:51.950Z",
+        "body": {
+         "by": "stop_all"
+        }
+       },
+       {
+        "id": "6e8a0c2d-4f5b-4db7-83e9-1f3b5d7f9a41",
+        "jobId": null,
+        "type": "notice",
+        "bridgeAt": "2026-10-24T11:30:52.000Z",
+        "body": {
+         "code": "halted",
+         "header": null,
+         "aborted": 1,
+         "cronPaused": 1
+        }
+       }
+      ]
+     },
+     "status": 200,
+     "reply": {
+      "accepted": 3,
+      "duplicates": 0,
+      "closed": [],
+      "upSeq": 36
+     }
+    },
+    {
+     "query": null,
+     "body": {
+      "events": [
+       {
+        "id": "8f0a2c4e-6b1d-4a93-b5c7-9e1f3a5b7d20",
+        "jobId": "j_c3e8f10a7b6d2945",
+        "type": "log",
+        "bridgeAt": "2026-10-24T09:05:41.900Z",
+        "body": {
+         "text": "Closed the Promotions tab"
+        }
+       }
+      ]
+     },
+     "status": 200,
+     "reply": {
+      "accepted": 0,
+      "duplicates": 0,
+      "closed": [
+       "j_c3e8f10a7b6d2945"
+      ],
+      "upSeq": 21
+     }
+    }
+   ]
+  },
+  {
+   "side": "bridge",
+   "name": "heartbeat",
+   "method": "POST",
+   "path": "/api/bridge/heartbeat",
+   "examples": [
+    {
+     "query": null,
+     "body": {
+      "version": "1.0.0",
+      "runtime": "openclaw",
+      "runtimeVersion": "2026.10.6",
+      "gateway": "up",
+      "running": 1,
+      "queued": 0,
+      "admin": true,
+      "update": "ok",
+      "updateAt": "2026-10-24T03:02:11.000Z",
+      "warnings": []
+     },
+     "status": 200,
+     "reply": {
+      "ok": true,
+      "halted": false,
+      "serverTime": "2026-10-24T08:12:20.050Z"
+     }
+    }
+   ]
+  }
+ ],
+ "up": [
+  {
+   "seq": 1,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "started",
+   "at": "2026-10-24T08:12:06.020Z",
+   "bridgeAt": "2026-10-24T08:12:05.950Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Flights WAW · j_3f9a2c7b1d4e5f60"
+   }
+  },
+  {
+   "seq": 2,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "progress",
+   "at": "2026-10-24T08:12:09.410Z",
+   "bridgeAt": "2026-10-24T08:12:09.300Z",
+   "body": {
+    "step": "Google Flights · opening search",
+    "found": [],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 3,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "question",
+   "at": "2026-10-24T08:12:14.120Z",
+   "bridgeAt": "2026-10-24T08:12:14.000Z",
+   "body": {
+    "ref": "q_8c41d2e9a7b3",
+    "header": "Airports",
+    "question": "Which London airports are OK?",
+    "options": [
+     "Any",
+     "Heathrow only",
+     "Not Luton",
+     "Gatwick only"
+    ],
+    "multi": false,
+    "other": true,
+    "expiresAt": "2026-10-24T08:27:14.000Z"
+   }
+  },
+  {
+   "seq": 4,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "resolved",
+   "at": "2026-10-24T08:12:22.060Z",
+   "bridgeAt": "2026-10-24T08:12:21.980Z",
+   "body": {
+    "ref": "q_8c41d2e9a7b3",
+    "outcome": "answered",
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 5,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "progress",
+   "at": "2026-10-24T08:12:26.510Z",
+   "bridgeAt": "2026-10-24T08:12:26.400Z",
+   "body": {
+    "step": "Google Flights · reading fares",
+    "found": [
+     "£84 Ryanair 07:10 STN"
+    ],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 6,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "log",
+   "at": "2026-10-24T08:12:27.030Z",
+   "bridgeAt": "2026-10-24T08:12:26.900Z",
+   "body": {
+    "text": "Opened google.com/travel/flights"
+   }
+  },
+  {
+   "seq": 7,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "progress",
+   "at": "2026-10-24T08:12:31.820Z",
+   "bridgeAt": "2026-10-24T08:12:31.700Z",
+   "body": {
+    "step": "Google Flights · comparing fares",
+    "found": [
+     "£84 Ryanair 07:10 STN",
+     "£91 easyJet 9:40 LGW"
+    ],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 8,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "result",
+   "at": "2026-10-24T08:12:38.640Z",
+   "bridgeAt": "2026-10-24T08:12:38.500Z",
+   "body": {
+    "hero": "£84",
+    "label": "Ryanair · Mon 2 Nov 07:10 STN",
+    "rows": [
+     {
+      "label": "easyJet 9:40 LGW",
+      "value": "£91"
+     },
+     {
+      "label": "Ryanair 18:25",
+      "value": "£99"
+     }
+    ],
+    "summary": "Cheapest direct: Ryanair 07:10 from Stansted, £84. Assumed one adult with a cabin bag.",
+    "sources": [
+     {
+      "name": "Google Flights",
+      "url": "https://www.google.com/travel/flights?q=flights%20from%20London%20to%20Warsaw%20on%202026-11-02"
+     }
+    ],
+    "checkedAt": "2026-10-24T08:12:37.900Z",
+    "confidence": "checked",
+    "private": false,
+    "stoppedAt": null
+   }
+  },
+  {
+   "seq": 9,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "started",
+   "at": "2026-10-24T08:20:01.050Z",
+   "bridgeAt": "2026-10-24T08:20:00.960Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Email Sam · j_5b7e19c3a8d2f041"
+   }
+  },
+  {
+   "seq": 10,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "progress",
+   "at": "2026-10-24T08:20:04.200Z",
+   "bridgeAt": "2026-10-24T08:20:04.090Z",
+   "body": {
+    "step": "Gmail · writing the draft",
+    "found": [],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 11,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "confirm",
+   "at": "2026-10-24T08:20:09.330Z",
+   "bridgeAt": "2026-10-24T08:20:09.200Z",
+   "body": {
+    "ref": "c_2d9e4b71f0a6",
+    "verb": "send",
+    "title": "Send email?",
+    "target": "Sam Patel · gmail.com",
+    "recipients": [
+     "Sam Patel"
+    ],
+    "preview": "Running 10 min late, sorry!",
+    "risk": "external",
+    "source": "ask_user",
+    "expiresAt": "2026-10-24T08:22:09.200Z"
+   }
+  },
+  {
+   "seq": 12,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "resolved",
+   "at": "2026-10-24T08:20:23.100Z",
+   "bridgeAt": "2026-10-24T08:20:22.990Z",
+   "body": {
+    "ref": "c_2d9e4b71f0a6",
+    "outcome": "approved",
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 13,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "result",
+   "at": "2026-10-24T08:20:31.450Z",
+   "bridgeAt": "2026-10-24T08:20:31.320Z",
+   "body": {
+    "hero": "Sent",
+    "label": "Email to Sam Patel",
+    "rows": [],
+    "summary": "Sent from Gmail at 09:20: Running 10 min late, sorry!",
+    "sources": [],
+    "checkedAt": "2026-10-24T08:20:31.300Z",
+    "confidence": "checked",
+    "private": true,
+    "stoppedAt": null
+   }
+  },
+  {
+   "seq": 14,
+   "jobId": "j_9d04a6e2c1b8f357",
+   "type": "started",
+   "at": "2026-10-24T08:40:11.020Z",
+   "bridgeAt": "2026-10-24T08:40:10.940Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Pret review · j_9d04a6e2c1b8f357"
+   }
+  },
+  {
+   "seq": 15,
+   "jobId": "j_9d04a6e2c1b8f357",
+   "type": "confirm",
+   "at": "2026-10-24T08:40:20.400Z",
+   "bridgeAt": "2026-10-24T08:40:20.300Z",
+   "body": {
+    "ref": "c_7a1f3c9e5b20",
+    "verb": "post",
+    "title": "Post publicly?",
+    "target": "Google Maps",
+    "recipients": [],
+    "preview": "Great flat white, friendly staff.",
+    "risk": "public",
+    "source": "ask_user",
+    "expiresAt": "2026-10-24T08:42:20.300Z"
+   }
+  },
+  {
+   "seq": 16,
+   "jobId": "j_9d04a6e2c1b8f357",
+   "type": "resolved",
+   "at": "2026-10-24T08:42:20.450Z",
+   "bridgeAt": "2026-10-24T08:42:20.320Z",
+   "body": {
+    "ref": "c_7a1f3c9e5b20",
+    "outcome": "denied",
+    "by": "timeout"
+   }
+  },
+  {
+   "seq": 17,
+   "jobId": "j_9d04a6e2c1b8f357",
+   "type": "result",
+   "at": "2026-10-24T08:42:27.800Z",
+   "bridgeAt": "2026-10-24T08:42:27.710Z",
+   "body": {
+    "hero": "Not posted",
+    "label": "Review kept as a draft",
+    "rows": [],
+    "summary": "No OK came within 2 minutes, so the review was not posted. The draft is saved on the machine.",
+    "sources": [],
+    "checkedAt": "2026-10-24T08:42:27.700Z",
+    "confidence": "checked",
+    "private": false,
+    "stoppedAt": null
+   }
+  },
+  {
+   "seq": 18,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "started",
+   "at": "2026-10-24T09:05:01.100Z",
+   "bridgeAt": "2026-10-24T09:05:01.000Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Tidy promotions · j_c3e8f10a7b6d2945"
+   }
+  },
+  {
+   "seq": 19,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "confirm",
+   "at": "2026-10-24T09:05:12.500Z",
+   "bridgeAt": "2026-10-24T09:05:12.400Z",
+   "body": {
+    "ref": "c_4e6b8d02a9f1",
+    "verb": "delete",
+    "title": "Delete 3 emails?",
+    "target": "Promotions · 3 emails",
+    "recipients": [],
+    "preview": "3 shop emails older than 30 days",
+    "risk": "destructive",
+    "source": "ask_user",
+    "expiresAt": "2026-10-24T09:07:12.400Z"
+   }
+  },
+  {
+   "seq": 20,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "resolved",
+   "at": "2026-10-24T09:05:31.050Z",
+   "bridgeAt": "2026-10-24T09:05:30.950Z",
+   "body": {
+    "ref": "c_4e6b8d02a9f1",
+    "outcome": "denied",
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 21,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "cancelled",
+   "at": "2026-10-24T09:05:41.300Z",
+   "bridgeAt": "2026-10-24T09:05:41.200Z",
+   "body": {
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 22,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "started",
+   "at": "2026-10-24T10:00:01.000Z",
+   "bridgeAt": "2026-10-24T10:00:00.910Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Gym prices · j_e7a2b5d9c0f41863"
+   }
+  },
+  {
+   "seq": 23,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "question",
+   "at": "2026-10-24T10:00:08.200Z",
+   "bridgeAt": "2026-10-24T10:00:08.100Z",
+   "body": {
+    "ref": "q_1b9f6c3d8e24",
+    "header": "Area",
+    "question": "How far from Islington counts as near?",
+    "options": [
+     "Within 1 mile"
+    ],
+    "multi": false,
+    "other": true,
+    "expiresAt": "2026-10-24T10:15:08.100Z"
+   }
+  },
+  {
+   "seq": 24,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "resolved",
+   "at": "2026-10-24T10:00:15.800Z",
+   "bridgeAt": "2026-10-24T10:00:15.700Z",
+   "body": {
+    "ref": "q_1b9f6c3d8e24",
+    "outcome": "rejected",
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 25,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "resolved",
+   "at": "2026-10-24T10:00:24.900Z",
+   "bridgeAt": "2026-10-24T10:00:24.800Z",
+   "body": {
+    "ref": "q_1b9f6c3d8e24",
+    "outcome": "answered",
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 26,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "progress",
+   "at": "2026-10-24T10:00:40.300Z",
+   "bridgeAt": "2026-10-24T10:00:40.200Z",
+   "body": {
+    "step": "Comparing gym prices",
+    "found": [
+     "£24 a month, 0.6 mi",
+     "£27 a month, 1.4 mi"
+    ],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 27,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "result",
+   "at": "2026-10-24T10:01:16.300Z",
+   "bridgeAt": "2026-10-24T10:01:16.210Z",
+   "body": {
+    "hero": "£24",
+    "label": "Cheapest gym near Islington",
+    "rows": [
+     {
+      "label": "Second gym",
+      "value": "£27"
+     }
+    ],
+    "summary": "Best found in a minute: £24 a month, 0.6 mi; £27 a month, 1.4 mi.",
+    "sources": [],
+    "checkedAt": "2026-10-24T10:01:16.200Z",
+    "confidence": "estimate",
+    "private": false,
+    "stoppedAt": 60
+   }
+  },
+  {
+   "seq": 28,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "started",
+   "at": "2026-10-24T11:30:01.000Z",
+   "bridgeAt": "2026-10-24T11:30:00.930Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Tickets AM · j_0a4d7c2e9b5f1368"
+   }
+  },
+  {
+   "seq": 29,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "question",
+   "at": "2026-10-24T11:30:06.000Z",
+   "bridgeAt": "2026-10-24T11:30:05.900Z",
+   "body": {
+    "ref": "q_5e2a7c0f9d31",
+    "header": "Time",
+    "question": "What time should the show start?",
+    "options": [],
+    "multi": false,
+    "other": true,
+    "expiresAt": "2026-10-24T11:45:06.000Z"
+   }
+  },
+  {
+   "seq": 30,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "resolved",
+   "at": "2026-10-24T11:30:15.900Z",
+   "bridgeAt": "2026-10-24T11:30:15.800Z",
+   "body": {
+    "ref": "q_5e2a7c0f9d31",
+    "outcome": "answered",
+    "by": "aster"
+   }
+  },
+  {
+   "seq": 31,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "progress",
+   "at": "2026-10-24T11:30:22.000Z",
+   "bridgeAt": "2026-10-24T11:30:21.900Z",
+   "body": {
+    "step": "Cinema site · reading times",
+    "found": [
+     "£9.50 11:10 Screen 2"
+    ],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 32,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "notice",
+   "at": "2026-10-24T11:30:30.000Z",
+   "bridgeAt": "2026-10-24T11:30:29.900Z",
+   "body": {
+    "code": "payment_denied",
+    "header": null,
+    "aborted": null,
+    "cronPaused": null
+   }
+  },
+  {
+   "seq": 33,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "confirm",
+   "at": "2026-10-24T11:30:41.000Z",
+   "bridgeAt": "2026-10-24T11:30:40.900Z",
+   "body": {
+    "ref": "c_93d0f6a2b4e8",
+    "verb": "allow",
+    "title": "Allow this?",
+    "target": "Ticket site plugin",
+    "recipients": [],
+    "preview": "Wants to open a new browser profile for the ticket site.",
+    "risk": "other",
+    "source": "plugin",
+    "expiresAt": "2026-10-24T11:32:40.900Z"
+   }
+  },
+  {
+   "seq": 34,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "resolved",
+   "at": "2026-10-24T11:30:52.100Z",
+   "bridgeAt": "2026-10-24T11:30:51.900Z",
+   "body": {
+    "ref": "c_93d0f6a2b4e8",
+    "outcome": "denied",
+    "by": "timeout"
+   }
+  },
+  {
+   "seq": 35,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "cancelled",
+   "at": "2026-10-24T11:30:52.100Z",
+   "bridgeAt": "2026-10-24T11:30:51.950Z",
+   "body": {
+    "by": "stop_all"
+   }
+  },
+  {
+   "seq": 36,
+   "jobId": null,
+   "type": "notice",
+   "at": "2026-10-24T11:30:52.100Z",
+   "bridgeAt": "2026-10-24T11:30:52.000Z",
+   "body": {
+    "code": "halted",
+    "header": null,
+    "aborted": 1,
+    "cronPaused": 1
+   }
+  },
+  {
+   "seq": 37,
+   "jobId": null,
+   "type": "notice",
+   "at": "2026-10-24T11:35:01.200Z",
+   "bridgeAt": "2026-10-24T11:35:01.100Z",
+   "body": {
+    "code": "resumed",
+    "header": null,
+    "aborted": null,
+    "cronPaused": null
+   }
+  },
+  {
+   "seq": 38,
+   "jobId": "j_71b3e6f0c8a2d495",
+   "type": "started",
+   "at": "2026-10-24T12:10:01.000Z",
+   "bridgeAt": "2026-10-24T12:10:00.920Z",
+   "body": {
+    "runtime": "openclaw",
+    "sessionLabel": "Aster · Flights BIO · j_71b3e6f0c8a2d495"
+   }
+  },
+  {
+   "seq": 39,
+   "jobId": "j_71b3e6f0c8a2d495",
+   "type": "progress",
+   "at": "2026-10-24T12:10:04.500Z",
+   "bridgeAt": "2026-10-24T12:10:04.400Z",
+   "body": {
+    "step": "Skyscanner · opening search",
+    "found": [],
+    "slot": "running"
+   }
+  },
+  {
+   "seq": 40,
+   "jobId": "j_71b3e6f0c8a2d495",
+   "type": "notice",
+   "at": "2026-10-24T12:10:09.000Z",
+   "bridgeAt": "2026-10-24T12:10:08.900Z",
+   "body": {
+    "code": "secret_requested",
+    "header": "GITHUB_TOKEN",
+    "aborted": null,
+    "cronPaused": null
+   }
+  },
+  {
+   "seq": 41,
+   "jobId": "j_71b3e6f0c8a2d495",
+   "type": "failed",
+   "at": "2026-10-24T12:10:14.000Z",
+   "bridgeAt": "2026-10-24T12:10:13.900Z",
+   "body": {
+    "code": "blocked",
+    "text": "Skyscanner blocked the machine"
+   }
+  },
+  {
+   "seq": 42,
+   "jobId": "j_a58c2f17e3d09b46",
+   "type": "failed",
+   "at": "2026-10-24T19:00:00.500Z",
+   "bridgeAt": null,
+   "body": {
+    "code": "machine_offline",
+    "text": "Your machine was offline for 6 hours, so the job never started."
+   }
+  }
+ ],
+ "down": [
+  {
+   "seq": 1,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "job",
+   "at": "2026-10-24T08:12:05.200Z",
+   "body": {
+    "no": 1,
+    "request": "Find the cheapest direct flight from London to Warsaw on Monday 2 November 2026 for one adult. Any London airport. Report the three cheapest fares with airline, departure time and airport.",
+    "label": "Flights WAW",
+    "understood": "LON → WAW · Mon 2 Nov · direct",
+    "kind": "prices",
+    "heard": [
+     "find me the cheapest direct flight to Warsaw on the 2nd"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T09:12:05+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": 20,
+     "wrapSec": 45,
+     "hardSec": 60,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 2,
+   "jobId": "j_3f9a2c7b1d4e5f60",
+   "type": "answer",
+   "at": "2026-10-24T08:12:21.300Z",
+   "body": {
+    "ref": "q_8c41d2e9a7b3",
+    "choice": 1,
+    "label": "Any",
+    "text": null
+   }
+  },
+  {
+   "seq": 3,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "job",
+   "at": "2026-10-24T08:20:00.100Z",
+   "body": {
+    "no": 2,
+    "request": "Email Sam Patel from my Gmail: running 10 minutes late, sorry. Keep it short.",
+    "label": "Email Sam",
+    "understood": "Email Sam: running 10 min late",
+    "kind": "errand",
+    "heard": [
+     "email Sam that I'm running ten minutes late"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T09:20:00+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": null,
+     "wrapSec": 570,
+     "hardSec": 600,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 4,
+   "jobId": "j_5b7e19c3a8d2f041",
+   "type": "approve",
+   "at": "2026-10-24T08:20:22.010Z",
+   "body": {
+    "ref": "c_2d9e4b71f0a6",
+    "decision": "allow-once",
+    "voided": null
+   }
+  },
+  {
+   "seq": 5,
+   "jobId": "j_9d04a6e2c1b8f357",
+   "type": "job",
+   "at": "2026-10-24T08:40:10.000Z",
+   "body": {
+    "no": 3,
+    "request": "Post a short review of Pret on Google Maps: great flat white, friendly staff.",
+    "label": "Pret review",
+    "understood": "Review Pret on Google Maps",
+    "kind": "errand",
+    "heard": [
+     "post a review of Pret on Google Maps saying great flat white"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T09:40:10+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": null,
+     "wrapSec": 570,
+     "hardSec": 600,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 6,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "job",
+   "at": "2026-10-24T09:05:00.000Z",
+   "body": {
+    "no": 4,
+    "request": "Delete the shop promotion emails older than 30 days from my Gmail Promotions tab.",
+    "label": "Tidy promotions",
+    "understood": "Delete old promotion emails",
+    "kind": "other",
+    "heard": [
+     "delete the old promotion emails"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T10:05:00+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": null,
+     "wrapSec": 270,
+     "hardSec": 300,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 7,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "approve",
+   "at": "2026-10-24T09:05:30.200Z",
+   "body": {
+    "ref": "c_4e6b8d02a9f1",
+    "decision": "deny",
+    "voided": null
+   }
+  },
+  {
+   "seq": 8,
+   "jobId": "j_c3e8f10a7b6d2945",
+   "type": "cancel",
+   "at": "2026-10-24T09:05:40.000Z",
+   "body": {}
+  },
+  {
+   "seq": 9,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "job",
+   "at": "2026-10-24T10:00:00.000Z",
+   "body": {
+    "no": 5,
+    "request": "Compare the monthly prices of the three cheapest gyms near Islington.",
+    "label": "Gym prices",
+    "understood": "3 cheapest gyms · Islington",
+    "kind": "lookup",
+    "heard": [
+     "compare the three cheapest gyms near Islington"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T11:00:00+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": 20,
+     "wrapSec": 45,
+     "hardSec": 60,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 10,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "answer",
+   "at": "2026-10-24T10:00:15.000Z",
+   "body": {
+    "ref": "q_1b9f6c3d8e24",
+    "choice": 1,
+    "label": "Within 1 mile",
+    "text": null
+   }
+  },
+  {
+   "seq": 11,
+   "jobId": "j_e7a2b5d9c0f41863",
+   "type": "answer",
+   "at": "2026-10-24T10:00:24.000Z",
+   "body": {
+    "ref": "q_1b9f6c3d8e24",
+    "choice": null,
+    "label": null,
+    "text": "within two miles"
+   }
+  },
+  {
+   "seq": 12,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "job",
+   "at": "2026-10-24T11:30:00.000Z",
+   "body": {
+    "no": 6,
+    "request": "Find the two cheapest cinema tickets for a morning show near Islington tomorrow.",
+    "label": "Tickets AM",
+    "understood": "2 cinema tickets · Sun morning",
+    "kind": "prices",
+    "heard": [
+     "find two cinema tickets for tomorrow morning"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T12:30:00+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": 20,
+     "wrapSec": 45,
+     "hardSec": 60,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 13,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "answer",
+   "at": "2026-10-24T11:30:15.000Z",
+   "body": {
+    "ref": "q_5e2a7c0f9d31",
+    "choice": null,
+    "label": null,
+    "text": "around 11 in the morning"
+   }
+  },
+  {
+   "seq": 14,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "steer",
+   "at": "2026-10-24T11:30:35.000Z",
+   "body": {
+    "text": "keep looking, also check Saturday",
+    "extend": true,
+    "limits": {
+     "softSec": 20,
+     "wrapSec": 165,
+     "hardSec": 180,
+     "extended": true
+    }
+   }
+  },
+  {
+   "seq": 15,
+   "jobId": "j_0a4d7c2e9b5f1368",
+   "type": "approve",
+   "at": "2026-10-24T11:30:50.000Z",
+   "body": {
+    "ref": "c_93d0f6a2b4e8",
+    "decision": "deny",
+    "voided": "stop_all"
+   }
+  },
+  {
+   "seq": 16,
+   "jobId": null,
+   "type": "stop_all",
+   "at": "2026-10-24T11:30:50.500Z",
+   "body": {}
+  },
+  {
+   "seq": 17,
+   "jobId": null,
+   "type": "resume",
+   "at": "2026-10-24T11:35:00.000Z",
+   "body": {}
+  },
+  {
+   "seq": 18,
+   "jobId": "j_71b3e6f0c8a2d495",
+   "type": "job",
+   "at": "2026-10-24T12:10:00.000Z",
+   "body": {
+    "no": 7,
+    "request": "Check Skyscanner for the cheapest direct return flight from London to Bilbao next weekend.",
+    "label": "Flights BIO",
+    "understood": "LON → BIO · next weekend · direct",
+    "kind": "prices",
+    "heard": [
+     "check Skyscanner for flights to Bilbao next weekend"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T13:10:00+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": 20,
+     "wrapSec": 45,
+     "hardSec": 60,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  },
+  {
+   "seq": 19,
+   "jobId": "j_a58c2f17e3d09b46",
+   "type": "job",
+   "at": "2026-10-24T13:00:00.000Z",
+   "body": {
+    "no": 8,
+    "request": "Prepare a free trial day sign-up at the cheapest gym near Islington, up to the submit button.",
+    "label": "Gym trial",
+    "understood": "Gym trial sign-up form",
+    "kind": "errand",
+    "heard": [
+     "sign me up for a free trial at that gym"
+    ],
+    "context": {
+     "timezone": "Europe/London",
+     "local": "2026-10-24T14:00:00+01:00",
+     "city": "London"
+    },
+    "limits": {
+     "softSec": null,
+     "wrapSec": 570,
+     "hardSec": 600,
+     "extended": false
+    },
+    "offRecord": false
+   }
+  }
+ ],
+ "unknown": {
+  "up": {
+   "seq": 43,
+   "jobId": "j_71b3e6f0c8a2d495",
+   "type": "screenshot",
+   "at": "2026-10-24T12:10:10.000Z",
+   "bridgeAt": "2026-10-24T12:10:09.950Z",
+   "body": {
+    "blobId": "s_1d2c3b4a5f6e"
+   }
+  },
+  "down": {
+   "seq": 20,
+   "jobId": null,
+   "type": "power",
+   "at": "2026-10-24T12:11:00.000Z",
+   "body": {
+    "action": "restart"
+   }
+  }
+ },
+ "errors": [
+  {
+   "status": 404,
+   "code": "not_found",
+   "server": "lane",
+   "routes": [
+    "*"
+   ],
+   "reply": {
+    "error": {
+     "code": "not_found",
+     "message": "That resource is not available."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "device_scope",
+   "server": "no_lane_code",
+   "routes": [
+    "create",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "revoke"
+   ],
+   "reply": {
+    "error": {
+     "code": "device_scope",
+     "message": "This device connection cannot use companion tools."
+    }
+   }
+  },
+  {
+   "status": 401,
+   "code": "auth_required",
+   "server": "no_lane_code",
+   "routes": [
+    "pair_start",
+    "pair_poll",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "auth_required",
+     "message": "Enter your access code on the companion to continue."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "invalid_token",
+   "server": "no_lane_code",
+   "routes": [
+    "pair_start",
+    "pair_poll",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "invalid_token",
+     "message": "The app session changed. Refresh the page and try again."
+    }
+   }
+  },
+  {
+   "status": 400,
+   "code": "invalid_request",
+   "server": "lane",
+   "routes": [
+    "*"
+   ],
+   "reply": {
+    "error": {
+     "code": "invalid_request",
+     "message": "The machine request is invalid."
+    }
+   }
+  },
+  {
+   "status": 401,
+   "code": "bridge_unknown",
+   "server": "lane",
+   "routes": [
+    "pair_poll",
+    "inbox",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "bridge_unknown",
+     "message": "This machine is not paired. Run aster-bridge pair."
+    }
+   }
+  },
+  {
+   "status": 401,
+   "code": "bridge_revoked",
+   "server": "lane",
+   "routes": [
+    "inbox",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "bridge_revoked",
+     "message": "This machine was removed. Run aster-bridge pair to connect it again."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "native_only",
+   "server": "lane",
+   "routes": [
+    "status",
+    "create",
+    "jobs",
+    "events",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "bridges",
+    "revoke"
+   ],
+   "reply": {
+    "error": {
+     "code": "native_only",
+     "message": "Your machine is available only from the Aster phone app."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "device_scope",
+   "server": "lane",
+   "routes": [
+    "status",
+    "create",
+    "jobs",
+    "events",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "bridges",
+    "revoke"
+   ],
+   "reply": {
+    "error": {
+     "code": "device_scope",
+     "message": "Use only the approved phone connection for your machine."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "device_required",
+   "server": "lane",
+   "routes": [
+    "status",
+    "create",
+    "jobs",
+    "events",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "bridges",
+    "revoke"
+   ],
+   "reply": {
+    "error": {
+     "code": "device_required",
+     "message": "Connect this view with a new code."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "assistant_pair_required",
+   "server": "lane",
+   "routes": [
+    "status",
+    "create",
+    "jobs",
+    "events",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "bridges",
+    "revoke"
+   ],
+   "reply": {
+    "error": {
+     "code": "assistant_pair_required",
+     "message": "Pair again and approve assistant access on the glasses."
+    }
+   }
+  },
+  {
+   "status": 401,
+   "code": "device_disconnected",
+   "server": "lane",
+   "routes": [
+    "status",
+    "create",
+    "jobs",
+    "events",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "bridges",
+    "revoke"
+   ],
+   "reply": {
+    "error": {
+     "code": "device_disconnected",
+     "message": "This device is disconnected. Pair again on the companion."
+    }
+   }
+  },
+  {
+   "status": 403,
+   "code": "bridge_scope",
+   "server": "lane",
+   "routes": [
+    "pair_start",
+    "pair_poll",
+    "inbox",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "bridge_scope",
+     "message": "Use only the machine's own connection for these routes."
+    }
+   }
+  },
+  {
+   "status": 404,
+   "code": "job_not_found",
+   "server": "lane",
+   "routes": [
+    "decide",
+    "steer",
+    "cancel"
+   ],
+   "reply": {
+    "error": {
+     "code": "job_not_found",
+     "message": "That machine job is not here any more."
+    }
+   }
+  },
+  {
+   "status": 404,
+   "code": "ref_not_found",
+   "server": "lane",
+   "routes": [
+    "decide"
+   ],
+   "reply": {
+    "error": {
+     "code": "ref_not_found",
+     "message": "That question is not open on this job."
+    }
+   }
+  },
+  {
+   "status": 404,
+   "code": "pairing_not_found",
+   "server": "lane",
+   "routes": [
+    "pair_claim",
+    "pair_approve",
+    "pair_poll"
+   ],
+   "reply": {
+    "error": {
+     "code": "pairing_not_found",
+     "message": "That pairing code is not valid."
+    }
+   }
+  },
+  {
+   "status": 409,
+   "code": "hands_halted",
+   "server": "lane",
+   "routes": [
+    "create",
+    "decide"
+   ],
+   "reply": {
+    "error": {
+     "code": "hands_halted",
+     "message": "Your machine is stopped. Resume it on your phone first."
+    }
+   }
+  },
+  {
+   "status": 409,
+   "code": "machine_not_paired",
+   "server": "lane",
+   "routes": [
+    "create"
+   ],
+   "reply": {
+    "error": {
+     "code": "machine_not_paired",
+     "message": "No machine is paired yet."
+    }
+   }
+  },
+  {
+   "status": 409,
+   "code": "machine_offline",
+   "server": "lane",
+   "routes": [
+    "create"
+   ],
+   "reply": {
+    "error": {
+     "code": "machine_offline",
+     "message": "Your machine is offline right now."
+    }
+   }
+  },
+  {
+   "status": 409,
+   "code": "too_many_jobs",
+   "server": "lane",
+   "routes": [
+    "create"
+   ],
+   "reply": {
+    "error": {
+     "code": "too_many_jobs",
+     "message": "Your machine already has 5 open jobs."
+    }
+   }
+  },
+  {
+   "status": 409,
+   "code": "already_resolved",
+   "server": "lane",
+   "routes": [
+    "decide"
+   ],
+   "reply": {
+    "error": {
+     "code": "already_resolved",
+     "message": "That was already answered."
+    }
+   }
+  },
+  {
+   "status": 409,
+   "code": "job_closed",
+   "server": "lane",
+   "routes": [
+    "decide",
+    "steer",
+    "cancel"
+   ],
+   "reply": {
+    "error": {
+     "code": "job_closed",
+     "message": "That machine job has already finished."
+    }
+   }
+  },
+  {
+   "status": 410,
+   "code": "ref_expired",
+   "server": "lane",
+   "routes": [
+    "decide"
+   ],
+   "reply": {
+    "error": {
+     "code": "ref_expired",
+     "message": "That question expired."
+    }
+   }
+  },
+  {
+   "status": 410,
+   "code": "pairing_expired",
+   "server": "lane",
+   "routes": [
+    "pair_claim",
+    "pair_approve"
+   ],
+   "reply": {
+    "error": {
+     "code": "pairing_expired",
+     "message": "That pairing code expired. Start pairing again on the machine."
+    }
+   }
+  },
+  {
+   "status": 411,
+   "code": "length_required",
+   "server": "lane",
+   "routes": [
+    "create",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "revoke",
+    "pair_start",
+    "pair_poll",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "length_required",
+     "message": "Send one valid Content-Length header."
+    }
+   }
+  },
+  {
+   "status": 413,
+   "code": "request_too_large",
+   "server": "lane",
+   "routes": [
+    "create",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "revoke",
+    "pair_start",
+    "pair_poll",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "request_too_large",
+     "message": "This request is too large."
+    }
+   }
+  },
+  {
+   "status": 415,
+   "code": "invalid_content_type",
+   "server": "lane",
+   "routes": [
+    "create",
+    "decide",
+    "steer",
+    "cancel",
+    "stop_all",
+    "resume",
+    "pair_claim",
+    "pair_approve",
+    "revoke",
+    "pair_start",
+    "pair_poll",
+    "bridge_events",
+    "heartbeat"
+   ],
+   "reply": {
+    "error": {
+     "code": "invalid_content_type",
+     "message": "Send JSON for this request."
+    }
+   }
+  },
+  {
+   "status": 429,
+   "code": "hands_rate_limited",
+   "server": "lane",
+   "routes": [
+    "*"
+   ],
+   "reply": {
+    "error": {
+     "code": "hands_rate_limited",
+     "message": "Too many machine requests. Try again in a minute."
+    }
+   }
+  },
+  {
+   "status": 429,
+   "code": "pair_rate_limited",
+   "server": "lane",
+   "routes": [
+    "pair_start",
+    "pair_claim"
+   ],
+   "reply": {
+    "error": {
+     "code": "pair_rate_limited",
+     "message": "Too many pairing attempts. Wait a minute and try again."
+    }
+   }
+  },
+  {
+   "status": 503,
+   "code": "connection_unavailable",
+   "server": "lane",
+   "routes": [
+    "*"
+   ],
+   "reply": {
+    "error": {
+     "code": "connection_unavailable",
+     "message": "The connection is temporarily unavailable. Try again shortly."
+    }
+   }
+  }
+ ]
+}

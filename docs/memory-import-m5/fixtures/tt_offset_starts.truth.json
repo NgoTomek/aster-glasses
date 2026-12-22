@@ -1,0 +1,112 @@
+{
+  "fixture": "synthetic; Northbridge University and everything on it is invented",
+  "id": "tt_offset_starts",
+  "files": [
+    "tt_offset_starts.png"
+  ],
+  "tests": ":05 / :10 starts",
+  "issued": "2026-09-21",
+  "at": "2026-09-21T13:05:00+01:00",
+  "document": {
+    "kind_guess": "timetable",
+    "title_contains": [
+      "Autumn"
+    ]
+  },
+  "schedule": {
+    "label": "Autumn term 2026 timetable",
+    "label_contains": [
+      "Autumn",
+      "2026"
+    ],
+    "kind": "classes",
+    "timezone": "Europe/London",
+    "valid_from": "2026-09-28",
+    "valid_to": "2026-12-11",
+    "week1_monday": "2026-09-28",
+    "week1_source": "printed",
+    "weekly_pattern": true,
+    "has_parallel": false,
+    "truncated": false,
+    "entries": [
+      {
+        "weekday": 1,
+        "start": "09:05",
+        "end": "09:55",
+        "title": "Linear Algebra",
+        "location": "Harland Building S2.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 1,
+        "start": "11:10",
+        "end": "12:00",
+        "title": "Linear Algebra Problems Class",
+        "location": "Quay Building K0.18",
+        "weeks": "2-11",
+        "kind": "Tutorial"
+      },
+      {
+        "weekday": 2,
+        "start": "10:05",
+        "end": "11:55",
+        "title": "Probability and Statistics",
+        "location": "Mercer Hall 1.70",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 3,
+        "start": "13:10",
+        "end": "14:00",
+        "title": "Calculus II",
+        "location": "Harland Building N0.01",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 3,
+        "start": "14:05",
+        "end": "15:55",
+        "title": "Calculus II Workshop",
+        "location": "Harland Building 4.04",
+        "weeks": "1-5, 7-11",
+        "kind": "Workshop"
+      },
+      {
+        "weekday": 4,
+        "start": "09:05",
+        "end": "10:55",
+        "title": "Numerical Methods",
+        "location": "Quay Building S0.13",
+        "weeks": "1-11",
+        "kind": "Lecture"
+      },
+      {
+        "weekday": 4,
+        "start": "15:10",
+        "end": "16:00",
+        "title": "Numerical Methods Lab",
+        "location": "Harland Building 6.01",
+        "weeks": "3-11",
+        "kind": "Lab"
+      },
+      {
+        "weekday": 5,
+        "start": "12:05",
+        "end": "12:55",
+        "title": "Mathematical Modelling",
+        "location": "Mercer Hall 2.40",
+        "weeks": "1-11",
+        "kind": "Seminar"
+      }
+    ]
+  },
+  "facts_must_include_any_of": [
+    [
+      "Northbridge University"
+    ]
+  ],
+  "must_not_appear_unsealed_in_model_bound_text": []
+}
